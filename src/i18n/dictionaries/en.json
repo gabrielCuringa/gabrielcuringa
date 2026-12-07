@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Gabriel Curinga · Mobile & web software engineer",
+    "description": "Custom mobile apps, websites and business software, designed and built in Corsica and remotely."
+  },
+  "nav": {
+    "primary": "Main navigation",
+    "home": "Gabriel Curinga, back to top",
+    "services": "Services",
+    "method": "Method",
+    "projects": "Work",
+    "contact": "Get in touch",
+    "language": "Language"
+  },
+  "brand": {
+    "tagline": "Software engineer · mobile & web"
+  },
+  "hero": {
+    "kicker": "Independent software engineer",
+    "title": [
+      "Design",
+      "Build",
+      "Support"
+    ],
+    "lead": "Mobile and web apps, from first idea to launch.",
+    "cta": "Let’s talk about your project",
+    "status": "Corsica and remote",
+    "clientsLabel": "Trusted by",
+    "visual": {
+      "label": "A complete product team in a single contact: agile methodology, web, iOS and Android apps, business software and SaaS, e-commerce, audit and redesign, integration.",
+      "kicker": "Your product team",
+      "title": "Every skill, a single contact.",
+      "center": "1 contact",
+      "chips": [
+        "Agile methodology",
+        "Web, iOS and Android apps",
+        "Business software & SaaS",
+        "E-commerce",
+        "Audit & Redesign",
+        "Integration"
+      ],
+      "stats": [
+        {
+          "value": "200,000+",
+          "label": "daily users"
+        },
+        {
+          "value": "8+ years",
+          "label": "of mobile & web experience"
+        }
+      ]
+    }
+  },
+  "services": {
+    "kicker": "Services",
+    "title": "What I do for you",
+    "lead": "Reliable, lasting applications that grow with you.",
+    "listLabel": "What I offer",
+    "position": "Service {current} / {total}",
+    "agile": "Agile methodology: short cycles and a demo at every step",
+    "items": [
+      {
+        "title": "Web, iOS and Android apps",
+        "summary": "A custom app for your customers or your teams, published on the stores.",
+        "lead": "One app, designed around your users and available everywhere: on iPhone, on Android and in the browser.",
+        "benefits": [
+          "User journeys and screen design",
+          "Publishing on the App Store and Google Play",
+          "Support and updates after launch"
+        ]
+      },
+      {
+        "title": "Business software & SaaS",
+        "summary": "Management tools, customer portals and cloud-hosted platforms.",
+        "lead": "Tools shaped around your processes: internal management, a customer portal or a SaaS platform you offer to your own clients.",
+        "benefits": [
+          "Dashboards and access management",
+          "Cloud hosting, available anywhere",
+          "Updates at the pace of your business"
+        ]
+      },
+      {
+        "title": "E-commerce",
+        "summary": "Online stores and configurators connected to your logistics.",
+        "lead": "An online store that sells: a smooth checkout, product configurators and a direct link to your logistics.",
+        "benefits": [
+          "Catalogue, cart and online payment",
+          "Custom product configurators",
+          "Connection to your stock and management software"
+        ]
+      },
+      {
+        "title": "Audit & Redesign",
+        "summary": "A review of what exists, modernisation and migration without downtime.",
+        "lead": "Is your app ageing or slowing down? I review what you have and propose a roadmap to modernise it, without interrupting your business.",
+        "benefits": [
+          "Technical and usability audit",
+          "Prioritised redesign plan",
+          "Gradual migration, without downtime"
+        ]
+      },
+      {
+        "title": "Integration",
+        "summary": "Connecting your tools, your payment solutions and AI assistants.",
+        "lead": "Your tools work together: I connect your app to your software, your payment methods and artificial intelligence assistants.",
+        "benefits": [
+          "Connection to your management software and your store",
+          "Secure online payment",
+          "AI assistants to automate your tasks"
+        ]
+      }
+    ]
+  },
+  "method": {
+    "kicker": "Method",
+    "title": "An agile method, clear steps",
+    "intro": "Every step ends with a concrete deliverable you sign off. You watch your application take shape and stay in control of priorities.",
+    "deliverableLabel": "Deliverable",
+    "steps": [
+      {
+        "title": "Scoping",
+        "description": "Discovery workshop: your goals, your users, your constraints.",
+        "deliverable": "Functional scope and quote",
+        "duration": "1–2 weeks"
+      },
+      {
+        "title": "Design",
+        "description": "User journeys and interactive mockups, tested before a line of code is written.",
+        "deliverable": "Approved mockups and prioritised backlog",
+        "duration": "2–4 weeks"
+      },
+      {
+        "title": "Development",
+        "description": "Short cycles, each ending with a demo and a test build.",
+        "deliverable": "A usable version every cycle",
+        "duration": "2-week cycles"
+      },
+      {
+        "title": "Launch",
+        "description": "Testing, app store publishing and production deployment.",
+        "deliverable": "Live application and documentation",
+        "duration": "1–2 weeks"
+      },
+      {
+        "title": "Support & growth",
+        "description": "Maintenance, monitoring and new features driven by your feedback.",
+        "deliverable": "Long-term support",
+        "duration": "Ongoing"
+      }
+    ],
+    "principles": [
+      {
+        "title": "One point of contact",
+        "description": "From the first call to maintenance."
+      },
+      {
+        "title": "Transparency",
+        "description": "Shared backlog and regular demos."
+      },
+      {
+        "title": "Your code",
+        "description": "Maintainable, documented, and yours to keep."
+      }
+    ]
+  },
+  "projects": {
+    "kicker": "Work",
+    "title": "Applications people use every day",
+    "carouselLabel": "Projects",
+    "slideLabel": "{current} of {total}",
+    "previous": "Previous project",
+    "next": "Next project",
+    "contextLabel": "The need",
+    "contributionLabel": "What I built",
+    "items": {
+      "vancelian": {
+        "client": "Vancelian",
+        "visualAlt": "Three Vancelian app screens: home with balance, savings project and simulator",
+        "support": "Mobile & web",
+        "domain": "Finance",
+        "context": "A consumer banking app, extended every week without ever interrupting service.",
+        "contribution": "Built the accounts, savings, crypto and digital-asset journeys, plus the savings simulators, on mobile and web.",
+        "impact": "100,000+ users"
+      },
+      "pro-btp": {
+        "client": "PRO BTP",
+        "visualAlt": "Home and health screens from the PRO BTP, Audiens and MSEE apps",
+        "support": "Mobile",
+        "domain": "Social protection",
+        "context": "Major social protection providers each want a health-insurance app in their own colours.",
+        "contribution": "A shared foundation turned into dedicated apps (member area, health) for PRO BTP, Audiens, Eiffage and Vinci.",
+        "impact": "One foundation, several apps"
+      },
+      "oscaro-power": {
+        "client": "Oscaro Power",
+        "visualAlt": "Solar kit product page on the Oscaro Power store and two screens of the monitoring app",
+        "support": "Web & mobile",
+        "domain": "Solar energy",
+        "context": "Sell solar kits tailored to each installation, then keep customers engaged once the panels are running.",
+        "contribution": "Online store with a custom kit configurator, and a mobile app to follow production and consumption in real time."
+      },
+      "cgsi": {
+        "client": "CGSI",
+        "visualAlt": "ixbat management software dashboard and the mobile app’s purchasing catalogue",
+        "support": "Mobile",
+        "domain": "Construction",
+        "context": "Let site managers order their equipment straight from the building site.",
+        "contribution": "Mobile app connected to the ixbat management software: catalogue and orders from the depot or suppliers."
+      },
+      "pote-match": {
+        "client": "Pote&Match",
+        "visualAlt": "Pote&Match club dashboard and trophies page of the fan app",
+        "support": "Mobile & web",
+        "domain": "Sport",
+        "context": "Bring games, predictions and rewards to fans, and show clubs how engaged their community is.",
+        "contribution": "New features in the fan app and in the clubs’ dashboard."
+      }
+    }
+  },
+  "contact": {
+    "title": "Got an app project in mind?",
+    "lead": "Let’s have a first conversation, no strings attached.",
+    "footer": "© Gabriel Curinga · Mobile & web software engineer"
+  },
+  "notFound": {
+    "title": "This page doesn’t exist.",
+    "back": "Back to home"
+  }
+}

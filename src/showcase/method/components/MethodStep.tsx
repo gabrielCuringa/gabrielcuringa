@@ -1,6 +1,6 @@
 import { Clock } from "lucide-react";
 import { Reveal } from "@/common/components/Reveal";
-import type { Dictionary } from "@/content/types";
+import type { Dictionary } from "@/i18n/types";
 
 /** Spans 5 rows of the parent grid (subgrid) so titles and deliverables line up across cards. */
 export function MethodStep({

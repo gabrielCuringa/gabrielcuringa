@@ -7,7 +7,8 @@ const NAME = "gabriel curinga";
 
 /**
  * Animated logo: a text cursor blinks, types "gabriel curinga", then turns into the semicolon.
- * Plays once on mount (about 2.6 s). Pass `loopEvery` (ms) to replay it, e.g. for a preview.
+ * The intro plays once on mount (about 2.6 s); the semicolon then beats every 10 s (see globals.css).
+ * Pass `loopEvery` (ms) to replay the intro, e.g. for a preview.
  * Size it with a font size on `className`; visitors who reduce motion get the static logo.
  */
 export function LogoAnimation({ className, loopEvery }: { className?: string; loopEvery?: number }) {

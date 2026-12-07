@@ -2,11 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { buttonVariants } from "@/common/components/ui/button";
-import type { Dictionary } from "@/content/types";
+import type { Dictionary } from "@/i18n/types";
 import { localePath, type Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
-import { Logo } from "./Brand";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { LogoAnimation } from "./LogoAnimation";
 
 export function Header({
   locale,
@@ -43,9 +43,12 @@ export function Header({
         <a
           href={localePath(locale, "#hero")}
           aria-label={nav.home}
-          className="rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+          className="flex flex-col rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
-          <Logo tagline={tagline} />
+          <LogoAnimation className="text-[26px]" />
+          <span className="font-heading text-xs font-medium text-muted-foreground">
+            {tagline}
+          </span>
         </a>
         <div className="flex items-center gap-4 lg:gap-8">
           <nav aria-label={nav.primary} className="hidden lg:block">
@@ -65,7 +68,10 @@ export function Header({
           <LanguageSwitcher locale={locale} label={nav.language} />
           <a
             href={localePath(locale, "#contact")}
-            className={cn(buttonVariants({ size: "lg" }), "hidden h-10 rounded-[14px] rounded-bl-none px-4 sm:inline-flex")}
+            className={cn(
+              buttonVariants({ size: "lg" }),
+              "hidden h-10 rounded-[14px] rounded-bl-none px-4 sm:inline-flex",
+            )}
           >
             {nav.contact}
           </a>

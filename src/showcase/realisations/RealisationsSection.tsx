@@ -1,7 +1,7 @@
+import { Carousel } from "@/common/components/Carousel";
 import { Reveal } from "@/common/components/Reveal";
 import { projectVisuals } from "@/content/shared";
-import type { Dictionary } from "@/content/types";
-import { ProjectCarousel } from "./components/ProjectCarousel";
+import type { Dictionary } from "@/i18n/types";
 import { ProjectSlide } from "./components/ProjectSlide";
 
 export function RealisationsSection({ projects }: { projects: Dictionary["projects"] }) {
@@ -24,12 +24,14 @@ export function RealisationsSection({ projects }: { projects: Dictionary["projec
           </h2>
         </Reveal>
         <Reveal delay={1}>
-          <ProjectCarousel
+          <Carousel
             slides={slides}
-            label={projects.carouselLabel}
-            slideLabel={projects.slideLabel}
-            previous={projects.previous}
-            next={projects.next}
+            labels={{
+              region: projects.carouselLabel,
+              slide: projects.slideLabel,
+              previous: projects.previous,
+              next: projects.next,
+            }}
           />
         </Reveal>
       </div>

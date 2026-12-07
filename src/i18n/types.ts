@@ -1,5 +1,14 @@
-export type ServiceId = "custom" | "audit" | "integration";
 export type ProjectId = "vancelian" | "pro-btp" | "oscaro-power" | "cgsi" | "pote-match";
+
+/** A service in the services list; selecting it swaps the section copy for its detail. */
+export type Prestation = {
+  title: string;
+  /** One line under the title in the list. */
+  summary: string;
+  /** Replaces the hero lead when the service is selected. */
+  lead: string;
+  benefits: string[];
+};
 
 export type Dictionary = {
   meta: { title: string; description: string };
@@ -15,19 +24,34 @@ export type Dictionary = {
   brand: { tagline: string };
   hero: {
     kicker: string;
-    title: string;
+    /** One line each; joined with commas. */
+    title: string[];
     lead: string;
-    proof: string;
     cta: string;
-    secondary: string;
     status: string;
-    figure: { label: string; source: string; ai: string };
+    clientsLabel: string;
+    /** The "one contact, every skill" panel next to the slogan. */
+    visual: {
+      /** Text alternative for the whole panel. */
+      label: string;
+      kicker: string;
+      title: string;
+      center: string;
+      /** Six skills, in the order of `heroSkills` in content/shared.ts. */
+      chips: string[];
+      stats: { value: string; label: string }[];
+    };
   };
   services: {
     kicker: string;
     title: string;
-    footnote: string;
-    items: { id: ServiceId; title: string; description: string; points: string[] }[];
+    /** Shown under the title while no service is selected. */
+    lead: string;
+    listLabel: string;
+    /** "{current}" and "{total}" are replaced at render time. */
+    position: string;
+    agile: string;
+    items: Prestation[];
   };
   method: {
     kicker: string;

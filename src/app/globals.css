@@ -157,7 +157,11 @@
   scroll-margin-top: var(--header-h);
 }
 
-/* Logo animation: a text cursor blinks, types the name, then turns into the semicolon. */
+/*
+ * Logo animation.
+ * 1. Intro, once on load: a text cursor blinks, types the name, then turns into the semicolon (~2.6 s).
+ * 2. Idle, every 10 s: the dot hops and the comma absorbs its landing (~0.9 s at the end of each cycle).
+ */
 @layer components {
   .logo-anim {
     display: inline-flex;
@@ -193,7 +197,10 @@
     border-radius: 9999px;
     background: var(--muted-foreground);
     opacity: 0;
-    animation: logo-drop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 2.05s forwards;
+    transform-origin: 50% 100%;
+    animation:
+      logo-drop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 2.05s forwards,
+      logo-idle-dot 10s linear 2.6s infinite;
   }
 
   .logo-anim__comma {
@@ -206,7 +213,9 @@
     background: var(--ink);
     animation:
       logo-blink 0.75s step-end 0s 1,
-      logo-morph 0.45s cubic-bezier(0.65, 0, 0.35, 1) 1.75s forwards;
+      logo-morph 0.45s cubic-bezier(0.65, 0, 0.35, 1) 1.75s forwards,
+      logo-idle-comma 10s linear 2.6s infinite;
+    transform-origin: 50% 100%;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -249,6 +258,50 @@
     height: 0.35em;
     border-radius: 0.27em 0.27em 0.27em 0;
     background: var(--muted-foreground);
+  }
+}
+
+/* Idle beat: still for 91% of the cycle, then a hop, a squash on landing and a small settle. */
+@keyframes logo-idle-dot {
+  0%,
+  91% {
+    translate: 0 0;
+    scale: 1;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  94.5% {
+    translate: 0 -0.42em;
+    scale: 0.92 1.08;
+    animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.5);
+  }
+  97% {
+    translate: 0 0;
+    scale: 1.18 0.82;
+    animation-timing-function: ease-out;
+  }
+  98.6% {
+    scale: 0.96 1.04;
+  }
+  100% {
+    translate: 0 0;
+    scale: 1;
+  }
+}
+
+@keyframes logo-idle-comma {
+  0%,
+  96.6% {
+    scale: 1;
+    animation-timing-function: ease-out;
+  }
+  97.6% {
+    scale: 1.06 0.8;
+  }
+  99% {
+    scale: 0.98 1.04;
+  }
+  100% {
+    scale: 1;
   }
 }
 

@@ -13,7 +13,7 @@ export default async function Home() {
       <Header locale={locale} nav={dict.nav} tagline={dict.brand.tagline} />
       <main className="flex-1">
         <HeroSection hero={dict.hero} locale={locale} />
-        <ServicesSection services={dict.services} />
+        <ServicesSection services={dict.services} cta={dict.hero.cta} locale={locale} />
         <MethodSection method={dict.method} />
         <RealisationsSection projects={dict.projects} />
         <ContactSection contact={dict.contact} />

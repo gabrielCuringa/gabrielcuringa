@@ -12,7 +12,7 @@ const inter = Inter({
 const leagueSpartan = League_Spartan({
   variable: "--font-league-spartan",
   subsets: ["latin"],
-  weight: ["500", "600"],
+  weight: ["500", "600", "700", "800", "900"],
 });
 
 export function generateStaticParams() {
@@ -37,7 +37,10 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
   const locale = await getLocale();
   return (
-    <html lang={locale} className={`${inter.variable} ${leagueSpartan.variable} h-full antialiased`}>
+    <html
+      lang={locale}
+      className={`${inter.variable} ${leagueSpartan.variable} h-full antialiased`}
+    >
       <body className="flex min-h-full flex-col">{children}</body>
     </html>
   );

@@ -1,5 +1,5 @@
 import { Reveal } from "@/common/components/Reveal";
-import type { Dictionary } from "@/content/types";
+import type { Dictionary } from "@/i18n/types";
 import { MethodPrinciples } from "./components/MethodPrinciples";
 import { MethodStep } from "./components/MethodStep";
 

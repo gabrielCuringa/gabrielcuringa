@@ -1,6 +1,6 @@
 import { TrendingUp } from "lucide-react";
 import type { ProjectVisual as ProjectVisualData } from "@/content/shared";
-import type { Dictionary } from "@/content/types";
+import type { Dictionary } from "@/i18n/types";
 import { ProjectVisual } from "./ProjectVisual";
 
 type Labels = Pick<Dictionary["projects"], "contextLabel" | "contributionLabel">;

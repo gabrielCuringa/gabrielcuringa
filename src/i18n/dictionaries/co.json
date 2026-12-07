@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Gabriel Curinga · Ingegneru di prugrammi mobile & web",
+    "description": "Cuncezzione è sviluppu d’applicazioni mobile, siti è prugrammi prufessiunali fatti à misura, in Corsica è à distanza."
+  },
+  "nav": {
+    "primary": "Navigazione principale",
+    "home": "Gabriel Curinga, ritornu in cima di a pagina",
+    "services": "Servizii",
+    "method": "Metoda",
+    "projects": "Rializazioni",
+    "contact": "Cuntattami",
+    "language": "Lingua"
+  },
+  "brand": {
+    "tagline": "Ingegneru di prugrammi · mobile & web"
+  },
+  "hero": {
+    "kicker": "Ingegneru di prugrammi indipendente",
+    "title": [
+      "Cuncepisce",
+      "Sviluppà",
+      "Accumpagnà"
+    ],
+    "lead": "Applicazioni mobile è web, da l’idea à a messa in linea.",
+    "cta": "Parlemu di u vostru prughjettu",
+    "status": "Corsica è à distanza",
+    "clientsLabel": "M’anu fattu fiducia",
+    "visual": {
+      "label": "Una squadra di pruduttu sana in un solu interlocutore : metodulugia agile, applicazioni web, iOS è Android, prugramma prufessiunale è SaaS, cummerciu in linea, auditu è rifondita, integrazione.",
+      "kicker": "A vostra squadra di pruduttu",
+      "title": "Tutte e cumpetenze, un solu interlocutore.",
+      "center": "1 interlocutore",
+      "chips": [
+        "Metodulugia Agile",
+        "Applicazione Web, iOS è Android",
+        "Prugramma prufessiunale & SaaS",
+        "Cummerciu in linea",
+        "Auditu & Rifondita",
+        "Integrazione"
+      ],
+      "stats": [
+        {
+          "value": "+200 000",
+          "label": "utilizatori ogni ghjornu"
+        },
+        {
+          "value": "8+ anni",
+          "label": "d’esperienza mobile & web"
+        }
+      ]
+    }
+  },
+  "services": {
+    "kicker": "Servizii",
+    "title": "Ciò ch’e facciu per voi",
+    "lead": "Applicazioni affidabili, durevuli è evulutive.",
+    "listLabel": "I mo servizii",
+    "position": "Serviziu {current} / {total}",
+    "agile": "Metodulugia Agile : cicli corti è dimustrazione à ogni tappa",
+    "items": [
+      {
+        "title": "Applicazioni Web, iOS è Android",
+        "summary": "Un’applicazione à misura per i vostri clienti o e vostre squadre, publicata nant’à i stores.",
+        "lead": "Una sola applicazione, pensata per i vostri utilizatori è dispunibule dapertuttu : nant’à iPhone, nant’à Android è in u navigatore.",
+        "benefits": [
+          "Cuncezzione di i percorsi è di i screni",
+          "Publicazione nant’à l’App Store è Google Play",
+          "Seguitu è evuluzioni dopu à a messa in linea"
+        ]
+      },
+      {
+        "title": "Prugramma prufessiunale & SaaS",
+        "summary": "Arnesi di gestione, spazii clienti è piattaforme alluggiate in u cloud.",
+        "lead": "Arnesi fatti per i vostri prucessi : gestione interna, spaziu cliente o piattaforma SaaS pruposta à i vostri clienti.",
+        "benefits": [
+          "Tavule di bordu è gestione di l’accessi",
+          "Alloghju in u cloud, accessibule dapertuttu",
+          "Evuluzioni à u ritmu di a vostra attività"
+        ]
+      },
+      {
+        "title": "Cummerciu in linea",
+        "summary": "Butteghe in linea è cunfiguratori ligati à a vostra logistica.",
+        "lead": "Una buttega in linea chì vende : percorsu di compra fluidu, cunfiguratori di prudutti è ligame direttu cù a vostra logistica.",
+        "benefits": [
+          "Catalogu, paneru è pagamentu in linea",
+          "Cunfiguratori di prudutti à misura",
+          "Cunnessione à i vostri stocks è à u vostru prugramma di gestione"
+        ]
+      },
+      {
+        "title": "Auditu & Rifondita",
+        "summary": "Diagnosticu di l’esistente, mudernizazione è migrazione senza rumpitura di serviziu.",
+        "lead": "A vostra applicazione invechja o rallenta ? Analizeghju l’esistente è vi prupongu una strada per mudernizalla, senza interrompe a vostra attività.",
+        "benefits": [
+          "Auditu tecnicu è ergonomicu",
+          "Pianu di rifondita priurizatu",
+          "Migrazione prugressiva, senza rumpitura di serviziu"
+        ]
+      },
+      {
+        "title": "Integrazione",
+        "summary": "Cunnessione à i vostri arnesi, à e vostre soluzioni di pagamentu è à assistenti IA.",
+        "lead": "I vostri arnesi travaglianu inseme : ligu a vostra applicazione à i vostri prugrammi, à i vostri mezi di pagamentu è à assistenti d’intelligenza artificiale.",
+        "benefits": [
+          "Cunnessione à u vostru prugramma di gestione è à a vostra buttega",
+          "Pagamentu in linea sicuru",
+          "Assistenti IA per automatizà i vostri travagli"
+        ]
+      }
+    ]
+  },
+  "method": {
+    "kicker": "Metoda",
+    "title": "Una metoda agile, tappe chjare",
+    "intro": "Ogni tappa si compie cù un risultatu cuncretu chì voi cunvalidate. Vidite avanzà a vostra applicazione è tenite a manu annantu à e priorità.",
+    "deliverableLabel": "Risultatu",
+    "steps": [
+      {
+        "title": "Quadru",
+        "description": "Attellu di scuperta : i vostri scopi, i vostri utilizatori, e vostre custrizzioni.",
+        "deliverable": "Perimetru funziunale è preventivu",
+        "duration": "1 à 2 settimane"
+      },
+      {
+        "title": "Cuncezzione",
+        "description": "Percorsi d’utilizatori è maquette interattive, pruvate nanzu di scrive una linea di codice.",
+        "deliverable": "Maquette cunvalidate è backlog urdinatu",
+        "duration": "2 à 4 settimane"
+      },
+      {
+        "title": "Sviluppu",
+        "description": "Cicli corti chì si compienu cù una dimustrazione è una versione di prova.",
+        "deliverable": "Una versione utilizevule à ogni ciclu",
+        "duration": "Cicli di 2 settimane"
+      },
+      {
+        "title": "Messa in linea",
+        "description": "Prove, publicazione nant’à i store è messa in pruduzzione.",
+        "deliverable": "Applicazione in linea è ducumentazione",
+        "duration": "1 à 2 settimane"
+      },
+      {
+        "title": "Seguitu & evuluzione",
+        "description": "Mantenimentu, survegliu è funzioni nove secondu i vostri ritorni.",
+        "deliverable": "Accumpagnamentu à longu andà",
+        "duration": "In cuntinuu"
+      }
+    ],
+    "principles": [
+      {
+        "title": "Un solu interlucutore",
+        "description": "Da u primu scambiu à u mantenimentu."
+      },
+      {
+        "title": "Trasparenza",
+        "description": "Backlog spartutu è dimustrazioni regulare."
+      },
+      {
+        "title": "Codice vostru",
+        "description": "Mantenibile, ducumentatu, è ne site i pruprietarii."
+      }
+    ]
+  },
+  "projects": {
+    "kicker": "Rializazioni",
+    "title": "Applicazioni aduprate ogni ghjornu",
+    "carouselLabel": "Rializazioni",
+    "slideLabel": "{current} nant’à {total}",
+    "previous": "Rializazione precedente",
+    "next": "Rializazione seguente",
+    "contextLabel": "U bisognu",
+    "contributionLabel": "U mo cuntributu",
+    "items": {
+      "vancelian": {
+        "client": "Vancelian",
+        "visualAlt": "Trè screni di l’applicazione Vancelian : accolta cù u saldu, prughjettu di sparagnu è simulatore",
+        "support": "Mobile & web",
+        "domain": "Finanza",
+        "context": "Un’applicazione bancaria per u grande publicu, arricchita ogni settimana senza mai interrompe u serviziu.",
+        "contribution": "Sviluppu di i percorsi conti, sparagnu, cripto è attivi numerichi, è di i simulatori di sparagnu, nant’à mobile è web.",
+        "impact": "Più di 100 000 utilizatori"
+      },
+      "pro-btp": {
+        "client": "PRO BTP",
+        "visualAlt": "Screni d’accolta è di salute di l’applicazioni PRO BTP, Audiens è MSEE",
+        "support": "Mobile",
+        "domain": "Prutezzione suciale",
+        "context": "Grandi attori di a prutezzione suciale volenu ognunu un’applicazione di mutuale à i so culori.",
+        "contribution": "Una basa cumuna declinata in applicazioni dedicate (spaziu aderente, salute) per PRO BTP, Audiens, Eiffage è Vinci.",
+        "impact": "Una basa, parechje applicazioni"
+      },
+      "oscaro-power": {
+        "client": "Oscaro Power",
+        "visualAlt": "Pagina pruduttu d’un kit sulare nant’à a buttea Oscaro Power è dui screni di l’applicazione di seguitu",
+        "support": "Web & mobile",
+        "domain": "Energia sulare",
+        "context": "Vende kit sulari adattati à ogni stallazione, po seguità i clienti una volta i pannelli in serviziu.",
+        "contribution": "Buttea in linea cù un cunfiguratore di kit à misura, è un’applicazione mobile per seguità a pruduzzione è u cunsumu in tempu reale."
+      },
+      "cgsi": {
+        "client": "CGSI",
+        "visualAlt": "Tavulinu di bordu di u prugramma ixbat è catalogu di cumpre di l’applicazione mobile",
+        "support": "Mobile",
+        "domain": "Custruzzione",
+        "context": "Permette à i capi di cantiere di cummandà u so materiale direttamente da u terrenu.",
+        "contribution": "Applicazione mobile ligata à u prugramma di gestione ixbat : catalogu è cumande à u depositu o ind’è i furnitori."
+      },
+      "pote-match": {
+        "client": "Pote&Match",
+        "visualAlt": "Tavulinu di bordu di club Pote&Match è pagina trofei di l’applicazione di i tifosi",
+        "support": "Mobile & web",
+        "domain": "Sport",
+        "context": "Fà campà ghjochi, prunostichi è ricumpense à i tifosi, è mustrà à i club l’impegnu di a so cumunità.",
+        "contribution": "Funzioni nove nant’à l’applicazione di i tifosi è nant’à u tavulinu di bordu di i club."
+      }
+    }
+  },
+  "contact": {
+    "title": "Avete un prughjettu d’applicazione ?",
+    "lead": "Femu un primu scambiu, senza impegnu.",
+    "footer": "© Gabriel Curinga · Ingegneru di prugrammi mobile & web"
+  },
+  "notFound": {
+    "title": "Sta pagina ùn esiste micca.",
+    "back": "Ritornu à l’accolta"
+  }
+}

@@ -1,4 +1,4 @@
-import type { ProjectId } from "./types";
+import type { ProjectId } from "@/i18n/types";
 
 export const contact = {
   email: "gabriel@curinga.corsica",
@@ -38,6 +38,9 @@ const phone = (name: string, left: number, top = -1.7, size = 42.2): Mockup => (
 /** Three phones side by side. */
 const phoneRow = (names: [string, string, string]) => names.map((name, i) => phone(name, [-1.4, 29.2, 59.75][i]));
 
+/** Clients named under the hero. */
+export const clients = ["Vancelian", "PRO BTP", "Audiens", "Oscaro Power", "CGSI", "Pote&Match"];
+
 /** Visuals and non-translated data, in display order. */
 export const projectVisuals: ProjectVisual[] = [
   {
@@ -76,3 +79,16 @@ export const projectVisuals: ProjectVisual[] = [
     stack: [],
   },
 ];
+
+/**
+ * Skills orbiting the semicolon in the hero panel, in the order of the dictionary's `hero.visual.chips`.
+ * `x`/`y` place each chip's centre, in % of the panel (540 × 640 in the design).
+ */
+export const heroSkills = [
+  { icon: "repeat", x: 19.6, y: 33.6 },
+  { icon: "smartphone", x: 73.4, y: 35 },
+  { icon: "monitor", x: 20.9, y: 51.6 },
+  { icon: "shopping-cart", x: 81.2, y: 51.6 },
+  { icon: "scan-search", x: 19.6, y: 68.3 },
+  { icon: "plug", x: 80.5, y: 68.3, highlight: true },
+] as const;

@@ -1,6 +1,6 @@
 import { FileCode2, Eye, UserRound } from "lucide-react";
 import { Reveal } from "@/common/components/Reveal";
-import type { Dictionary } from "@/content/types";
+import type { Dictionary } from "@/i18n/types";
 
 const icons = [UserRound, Eye, FileCode2];
 

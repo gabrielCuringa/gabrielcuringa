@@ -1,6 +1,6 @@
 import { IconChip } from "@/common/components/Brand";
 import { Reveal } from "@/common/components/Reveal";
-import type { Dictionary } from "@/content/types";
+import type { Dictionary } from "@/i18n/types";
 import { ContactLinks } from "./components/ContactLinks";
 
 export function ContactSection({ contact }: { contact: Dictionary["contact"] }) {

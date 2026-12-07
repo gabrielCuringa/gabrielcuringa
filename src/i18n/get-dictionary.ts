@@ -1,13 +1,15 @@
 import { notFound } from "next/navigation";
 import { lang } from "next/root-params";
 import { hasLocale, type Locale } from "./config";
-import type { Dictionary } from "@/content/fr";
+import type { Dictionary } from "./types";
 
-const dictionaries: Record<Locale, () => Promise<Dictionary>> = {
-  fr: () => import("@/content/fr").then((m) => m.fr),
-  en: () => import("@/content/en").then((m) => m.en),
-  co: () => import("@/content/co").then((m) => m.co),
-};
+/** Translations live in ./dictionaries/<locale>.json; `satisfies` checks each file against `Dictionary`. */
+const dictionaries = {
+  fr: () => import("./dictionaries/fr.json").then((m) => m.default),
+  en: () => import("./dictionaries/en.json").then((m) => m.default),
+  // TODO: relire — traduction corse à faire valider par un locuteur natif avant publication.
+  co: () => import("./dictionaries/co.json").then((m) => m.default),
+} satisfies Record<Locale, () => Promise<Dictionary>>;
 
 /** Current locale from the `[lang]` root segment; 404 for anything unsupported. */
 export async function getLocale(): Promise<Locale> {
