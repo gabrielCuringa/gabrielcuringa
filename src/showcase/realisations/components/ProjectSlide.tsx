@@ -3,7 +3,7 @@ import type { ProjectVisual as ProjectVisualData } from "@/content/shared";
 import type { Dictionary } from "@/content/types";
 import { ProjectVisual } from "./ProjectVisual";
 
-type Labels = Pick<Dictionary["projects"], "contextLabel" | "contributionLabel" | "alts">;
+type Labels = Pick<Dictionary["projects"], "contextLabel" | "contributionLabel">;
 
 export function ProjectSlide({
   project,
@@ -16,7 +16,7 @@ export function ProjectSlide({
 }) {
   return (
     <div className="group grid items-center gap-6 md:gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14">
-      <ProjectVisual visual={visual} alts={labels.alts} />
+      <ProjectVisual visual={visual} alt={project.visualAlt} />
       <article className="flex flex-col gap-4">
         <div className="flex flex-col gap-1">
           <p className="text-sm font-semibold text-muted-foreground">

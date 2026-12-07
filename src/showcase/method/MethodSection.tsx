@@ -6,7 +6,7 @@ import { MethodStep } from "./components/MethodStep";
 export function MethodSection({ method }: { method: Dictionary["method"] }) {
   return (
     <section id="methode" aria-labelledby="methode-title" className="screen-section flex flex-col justify-center">
-      <div className="mx-auto flex w-full max-w-6xl flex-col gap-10 px-6 py-20 md:px-10">
+      <div className="mx-auto flex w-full max-w-7xl flex-col gap-10 px-5 py-20 md:px-8">
         <Reveal className="grid gap-4 lg:grid-cols-[1fr_1fr] lg:items-end lg:gap-16">
           <div className="flex flex-col gap-2">
             <p className="font-heading text-sm font-semibold text-muted-foreground">{method.kicker}</p>

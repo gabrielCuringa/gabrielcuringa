@@ -107,6 +107,7 @@ export const en = {
     items: {
       vancelian: {
         client: "Vancelian",
+        visualAlt: "Three Vancelian app screens: home with balance, savings project and simulator",
         support: "Mobile & web",
         domain: "Finance",
         context: "A consumer banking app, extended every week without ever interrupting service.",
@@ -116,6 +117,7 @@ export const en = {
       },
       "pro-btp": {
         client: "PRO BTP",
+        visualAlt: "Home and health screens from the PRO BTP, Audiens and MSEE apps",
         support: "Mobile",
         domain: "Social protection",
         context: "Major social protection providers each want a health-insurance app in their own colours.",
@@ -125,6 +127,7 @@ export const en = {
       },
       "oscaro-power": {
         client: "Oscaro Power",
+        visualAlt: "Solar kit product page on the Oscaro Power store and two screens of the monitoring app",
         support: "Web & mobile",
         domain: "Solar energy",
         context: "Sell solar kits tailored to each installation, then keep customers engaged once the panels are running.",
@@ -133,6 +136,7 @@ export const en = {
       },
       cgsi: {
         client: "CGSI",
+        visualAlt: "ixbat management software dashboard and the mobile app’s purchasing catalogue",
         support: "Mobile",
         domain: "Construction",
         context: "Let site managers order their equipment straight from the building site.",
@@ -141,26 +145,12 @@ export const en = {
       },
       "pote-match": {
         client: "Pote&Match",
+        visualAlt: "Pote&Match club dashboard and trophies page of the fan app",
         support: "Mobile & web",
         domain: "Sport",
         context: "Bring games, predictions and rewards to fans, and show clubs how engaged their community is.",
         contribution: "New features in the fan app and in the clubs’ dashboard.",
       },
-    },
-    alts: {
-      "/realisations/vancelian-accueil-full.png": "Vancelian home screen with total balance and accounts",
-      "/realisations/vancelian-epargne-full.png": "Vancelian savings project screen",
-      "/realisations/vancelian-simulateur-full.png": "Vancelian savings simulator",
-      "/realisations/probtp.png": "PRO BTP app home screen",
-      "/realisations/audiens-screen.jpg": "“My health” screen in the Audiens app",
-      "/realisations/msee-screen-v2.png": "Member area in the MSEE app",
-      "/realisations/oscaro-kit.png": "Solar kit product page on the Oscaro Power store",
-      "/realisations/oscaro-app-screen.png": "Home screen of the solar monitoring app",
-      "/realisations/oscaro-app-suivi.png": "Live solar production tracking",
-      "/realisations/ixbat-web.png": "ixbat management software dashboard",
-      "/realisations/ixbat-screen-v3.png": "Purchasing catalogue in the ixbat app",
-      "/realisations/potematch-dashboard.png": "Club statistics dashboard on Pote&Match",
-      "/realisations/potematch-trophees.png": "Trophies and shop page in the Pote&Match app",
     },
   },
   contact: {

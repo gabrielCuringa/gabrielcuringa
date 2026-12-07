@@ -112,6 +112,7 @@ export const co = {
     items: {
       vancelian: {
         client: "Vancelian",
+        visualAlt: "Trè screni di l’applicazione Vancelian : accolta cù u saldu, prughjettu di sparagnu è simulatore",
         support: "Mobile & web",
         domain: "Finanza",
         context: "Un’applicazione bancaria per u grande publicu, arricchita ogni settimana senza mai interrompe u serviziu.",
@@ -121,6 +122,7 @@ export const co = {
       },
       "pro-btp": {
         client: "PRO BTP",
+        visualAlt: "Screni d’accolta è di salute di l’applicazioni PRO BTP, Audiens è MSEE",
         support: "Mobile",
         domain: "Prutezzione suciale",
         context: "Grandi attori di a prutezzione suciale volenu ognunu un’applicazione di mutuale à i so culori.",
@@ -130,6 +132,7 @@ export const co = {
       },
       "oscaro-power": {
         client: "Oscaro Power",
+        visualAlt: "Pagina pruduttu d’un kit sulare nant’à a buttea Oscaro Power è dui screni di l’applicazione di seguitu",
         support: "Web & mobile",
         domain: "Energia sulare",
         context: "Vende kit sulari adattati à ogni stallazione, po seguità i clienti una volta i pannelli in serviziu.",
@@ -138,6 +141,7 @@ export const co = {
       },
       cgsi: {
         client: "CGSI",
+        visualAlt: "Tavulinu di bordu di u prugramma ixbat è catalogu di cumpre di l’applicazione mobile",
         support: "Mobile",
         domain: "Custruzzione",
         context: "Permette à i capi di cantiere di cummandà u so materiale direttamente da u terrenu.",
@@ -146,26 +150,12 @@ export const co = {
       },
       "pote-match": {
         client: "Pote&Match",
+        visualAlt: "Tavulinu di bordu di club Pote&Match è pagina trofei di l’applicazione di i tifosi",
         support: "Mobile & web",
         domain: "Sport",
         context: "Fà campà ghjochi, prunostichi è ricumpense à i tifosi, è mustrà à i club l’impegnu di a so cumunità.",
         contribution: "Funzioni nove nant’à l’applicazione di i tifosi è nant’à u tavulinu di bordu di i club.",
       },
-    },
-    alts: {
-      "/realisations/vancelian-accueil-full.png": "Screnu d’accolta Vancelian cù u saldu tutale è i conti",
-      "/realisations/vancelian-epargne-full.png": "Screnu d’un prughjettu di sparagnu Vancelian",
-      "/realisations/vancelian-simulateur-full.png": "Simulatore di sparagnu Vancelian",
-      "/realisations/probtp.png": "Screnu d’accolta di l’applicazione PRO BTP",
-      "/realisations/audiens-screen.jpg": "Screnu « A mo salute » di l’applicazione Audiens",
-      "/realisations/msee-screen-v2.png": "Spaziu aderente di l’applicazione MSEE",
-      "/realisations/oscaro-kit.png": "Pagina pruduttu d’un kit sulare nant’à a buttea Oscaro Power",
-      "/realisations/oscaro-app-screen.png": "Accolta di l’applicazione di seguitu sulare",
-      "/realisations/oscaro-app-suivi.png": "Seguitu in direttu di a pruduzzione sulare",
-      "/realisations/ixbat-web.png": "Tavulinu di bordu di u prugramma di gestione ixbat",
-      "/realisations/ixbat-screen-v3.png": "Catalogu di cumpre di l’applicazione ixbat",
-      "/realisations/potematch-dashboard.png": "Tavulinu di bordu di e statistiche d’un club nant’à Pote&Match",
-      "/realisations/potematch-trophees.png": "Pagina trofei è buttea di l’applicazione Pote&Match",
     },
   },
   contact: {

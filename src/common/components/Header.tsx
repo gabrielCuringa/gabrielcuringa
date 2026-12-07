@@ -39,7 +39,7 @@ export function Header({
         scrolled && "shadow-[0_1px_0_var(--border)]",
       )}
     >
-      <div className="mx-auto flex h-(--header-h) max-w-6xl items-center justify-between gap-4 px-6 md:px-10">
+      <div className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-4 px-5 md:px-8">
         <a
           href={localePath(locale, "#hero")}
           aria-label={nav.home}

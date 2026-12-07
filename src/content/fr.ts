@@ -113,6 +113,7 @@ export const fr = {
     items: {
       vancelian: {
         client: "Vancelian",
+        visualAlt: "Trois écrans de l’application Vancelian : accueil avec le solde, projet d’épargne et simulateur",
         support: "Mobile & web",
         domain: "Finance",
         context: "Une application bancaire grand public, enrichie chaque semaine sans interrompre le service.",
@@ -122,6 +123,7 @@ export const fr = {
       },
       "pro-btp": {
         client: "PRO BTP",
+        visualAlt: "Écrans d’accueil et de santé des applications PRO BTP, Audiens et MSEE",
         support: "Mobile",
         domain: "Protection sociale",
         context: "De grands acteurs de la protection sociale veulent chacun une application de mutuelle à leurs couleurs.",
@@ -131,6 +133,7 @@ export const fr = {
       },
       "oscaro-power": {
         client: "Oscaro Power",
+        visualAlt: "Page produit d’un kit solaire sur la boutique Oscaro Power et deux écrans de l’application de suivi",
         support: "Web & mobile",
         domain: "Énergie solaire",
         context: "Vendre des kits solaires adaptés à chaque installation, puis suivre les clients une fois les panneaux en service.",
@@ -139,6 +142,7 @@ export const fr = {
       },
       cgsi: {
         client: "CGSI",
+        visualAlt: "Tableau de bord du logiciel ixbat et catalogue d’achats de l’application mobile",
         support: "Mobile",
         domain: "BTP",
         context: "Permettre aux chefs de chantier de commander leur matériel directement depuis le terrain.",
@@ -147,27 +151,13 @@ export const fr = {
       },
       "pote-match": {
         client: "Pote&Match",
+        visualAlt: "Tableau de bord club de Pote&Match et page trophées de l’application supporters",
         support: "Mobile & web",
         domain: "Sport",
         context:
           "Faire vivre jeux, pronostics et récompenses aux supporters, et montrer aux clubs l’engagement de leur communauté.",
         contribution: "Nouvelles fonctionnalités sur l’application supporters et sur le tableau de bord des clubs.",
       },
-    },
-    alts: {
-      "/realisations/vancelian-accueil-full.png": "Écran d’accueil Vancelian avec le solde total et les comptes",
-      "/realisations/vancelian-epargne-full.png": "Écran d’un projet d’épargne Vancelian",
-      "/realisations/vancelian-simulateur-full.png": "Simulateur d’épargne Vancelian",
-      "/realisations/probtp.png": "Écran d’accueil de l’application PRO BTP",
-      "/realisations/audiens-screen.jpg": "Écran « Ma santé » de l’application Audiens",
-      "/realisations/msee-screen-v2.png": "Espace adhérent de l’application MSEE",
-      "/realisations/oscaro-kit.png": "Page produit d’un kit solaire sur la boutique Oscaro Power",
-      "/realisations/oscaro-app-screen.png": "Accueil de l’application de suivi solaire",
-      "/realisations/oscaro-app-suivi.png": "Suivi en direct de la production solaire",
-      "/realisations/ixbat-web.png": "Tableau de bord du logiciel de gestion ixbat",
-      "/realisations/ixbat-screen-v3.png": "Catalogue d’achats de l’application ixbat",
-      "/realisations/potematch-dashboard.png": "Tableau de bord des statistiques d’un club sur Pote&Match",
-      "/realisations/potematch-trophees.png": "Page trophées et boutique de l’application Pote&Match",
     },
   },
   contact: {

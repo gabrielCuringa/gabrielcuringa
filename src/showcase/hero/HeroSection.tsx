@@ -10,7 +10,7 @@ const enter = "animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration
 export function HeroSection({ hero, locale }: { hero: Dictionary["hero"]; locale: Locale }) {
   return (
     <section id="hero" aria-labelledby="hero-title" className="screen-section flex flex-col justify-center">
-      <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-6 py-12 md:px-10 lg:grid-cols-[1fr_360px] lg:gap-16">
+      <div className="mx-auto grid w-full max-w-7xl items-center gap-12 px-5 py-12 md:px-8 lg:grid-cols-[1fr_360px] lg:gap-16">
         <div className="flex flex-col gap-6">
           <p className={cn("font-heading text-base font-semibold text-muted-foreground", enter)}>{hero.kicker}</p>
           <h1
@@ -27,7 +27,7 @@ export function HeroSection({ hero, locale }: { hero: Dictionary["hero"]; locale
           <div className={cn("mt-2 flex flex-wrap items-center gap-4", enter, "delay-300")}>
             <a
               href={localePath(locale, "#contact")}
-              className={cn(buttonVariants({ size: "lg" }), "group h-12 rounded-[16px] rounded-bl-none px-6 text-base")}
+              className={cn(buttonVariants({ size: "lg" }), "group h-12 rounded-[16px] rounded-bl-none px-5 text-base")}
             >
               {hero.cta}
               <ArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />

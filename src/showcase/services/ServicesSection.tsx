@@ -5,7 +5,7 @@ import { ServiceCard } from "./components/ServiceCard";
 export function ServicesSection({ services }: { services: Dictionary["services"] }) {
   return (
     <section id="services" aria-labelledby="services-title" className="screen-section flex flex-col justify-center bg-surface-dark">
-      <div className="mx-auto w-full max-w-6xl px-6 py-20 md:px-10">
+      <div className="mx-auto w-full max-w-7xl px-5 py-20 md:px-8">
         <Reveal className="flex flex-col gap-2">
           <p className="font-heading text-sm font-semibold text-on-dark-muted">{services.kicker}</p>
           <h2 id="services-title" className="font-heading text-3xl font-semibold tracking-[-0.02em] text-white md:text-5xl">

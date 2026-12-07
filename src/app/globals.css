@@ -156,3 +156,109 @@
   min-height: calc(100svh - var(--header-h));
   scroll-margin-top: var(--header-h);
 }
+
+/* Logo animation: a text cursor blinks, types the name, then turns into the semicolon. */
+@layer components {
+  .logo-anim {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 0.1em;
+    line-height: 1;
+  }
+
+  .logo-anim__text {
+    white-space: pre;
+  }
+
+  /* Each letter has no size until its turn comes, so the cursor moves along as the name is typed. */
+  .logo-anim__char {
+    font-size: 0;
+    animation: logo-char 0s linear calc(0.75s + var(--i) * 0.06s) forwards;
+  }
+
+  .logo-anim__mark {
+    position: relative;
+    display: inline-block;
+    width: 0.27em;
+    height: 0.78em;
+    margin-bottom: 0.04em;
+  }
+
+  .logo-anim__dot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0.27em;
+    height: 0.27em;
+    border-radius: 9999px;
+    background: var(--muted-foreground);
+    opacity: 0;
+    animation: logo-drop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 2.05s forwards;
+  }
+
+  .logo-anim__comma {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0.27em;
+    height: 0.78em;
+    border-radius: 0.06em;
+    background: var(--ink);
+    animation:
+      logo-blink 0.75s step-end 0s 1,
+      logo-morph 0.45s cubic-bezier(0.65, 0, 0.35, 1) 1.75s forwards;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .logo-anim__char {
+      font-size: 1em;
+      animation: none;
+    }
+    .logo-anim__dot {
+      opacity: 1;
+      animation: none;
+    }
+    .logo-anim__comma {
+      height: 0.35em;
+      border-radius: 0.27em 0.27em 0.27em 0;
+      background: var(--muted-foreground);
+      animation: none;
+    }
+  }
+}
+
+@keyframes logo-char {
+  to {
+    font-size: 1em;
+  }
+}
+
+@keyframes logo-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  25%,
+  75% {
+    opacity: 0;
+  }
+}
+
+@keyframes logo-morph {
+  to {
+    height: 0.35em;
+    border-radius: 0.27em 0.27em 0.27em 0;
+    background: var(--muted-foreground);
+  }
+}
+
+@keyframes logo-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-0.7em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

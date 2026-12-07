@@ -49,9 +49,17 @@ export type Dictionary = {
     contributionLabel: string;
     items: Record<
       ProjectId,
-      { client: string; support: string; domain: string; context: string; contribution: string; impact?: string }
+      {
+        client: string;
+        support: string;
+        domain: string;
+        context: string;
+        contribution: string;
+        impact?: string;
+        /** Describes the project visual (exported from the design file). */
+        visualAlt: string;
+      }
     >;
-    alts: Record<string, string>;
   };
   contact: { title: string; lead: string; footer: string };
   notFound: { title: string; back: string };

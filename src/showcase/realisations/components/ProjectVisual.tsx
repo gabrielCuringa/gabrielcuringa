@@ -1,37 +1,24 @@
-import { BrowserWindow, PhoneMockup } from "@/common/components/Devices";
+import Image from "next/image";
 import type { ProjectVisual as ProjectVisualData } from "@/content/shared";
-import { cn } from "@/lib/utils";
 
-export function ProjectVisual({ visual, alts }: { visual: ProjectVisualData; alts: Record<string, string> }) {
-  const { browser, phones } = visual;
-  const phoneWidth = browser
-    ? phones.length > 1
-      ? "w-[22%] max-w-[120px]"
-      : "w-[24%] max-w-[130px]"
-    : "w-[27%] max-w-[136px]";
-
+/** The project's device mockups, composed on a grey rounded card. */
+export function ProjectVisual({ visual, alt }: { visual: ProjectVisualData; alt: string }) {
   return (
-    <div className="flex items-center justify-center gap-[3%] rounded-[24px] rounded-bl-none bg-surface px-[4%] py-8 md:py-12">
-      {browser && (
-        <BrowserWindow
-          {...browser}
-          alt={alts[browser.src] ?? ""}
-          className={cn(
-            "transition-transform duration-500 ease-out group-hover:-translate-y-1",
-            phones.length > 1 ? "w-[48%]" : "w-[62%]",
-          )}
-        />
-      )}
-      {phones.map((screen, index) => (
-        <PhoneMockup
-          key={screen.src}
-          screen={screen}
-          alt={alts[screen.src] ?? ""}
-          className={cn(
-            phoneWidth,
-            "transition-transform duration-500 ease-out group-hover:-translate-y-1.5",
-            ["delay-0", "delay-75", "delay-150"][index],
-          )}
+    <div
+      role="img"
+      aria-label={alt}
+      className="relative aspect-[8/5] w-full overflow-hidden rounded-3xl bg-surface transition-transform duration-500 ease-out group-hover:-translate-y-1"
+    >
+      {visual.mockups.map(({ src, width, height, left, top, size }) => (
+        <Image
+          key={src}
+          src={src}
+          width={width}
+          height={height}
+          alt=""
+          sizes={`(min-width: 1280px) ${Math.round(7.2 * size)}px, (min-width: 1024px) ${Math.round(0.58 * size)}vw, ${Math.round(size)}vw`}
+          className="absolute h-auto max-w-none"
+          style={{ left: `${left}%`, top: `${top}%`, width: `${size}%` }}
         />
       ))}
     </div>
