@@ -1,5 +1,4 @@
 import { Check } from "lucide-react";
-import type { Locale } from "@/i18n/config";
 import type { Prestation } from "@/i18n/types";
 import { cn } from "@/lib/utils";
 
@@ -8,13 +7,11 @@ export function PrestationDetail({
   prestation,
   position,
   cta,
-  locale,
   className,
 }: {
   prestation: Prestation;
   position: string;
   cta: string;
-  locale: Locale;
   className?: string;
 }) {
   return (
@@ -39,7 +36,7 @@ export function PrestationDetail({
           </li>
         ))}
       </ul>
-      {/* <ContactButton locale={locale} label={cta} /> */}
+      {/* <PrimaryButton href="#contact">{cta}</PrimaryButton> */}
     </div>
   );
 }

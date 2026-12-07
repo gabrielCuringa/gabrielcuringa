@@ -89,8 +89,8 @@ No drop shadows on UI. Depth comes from the dark/light contrast and from the moc
 
 | Component | Where | Notes |
 | --- | --- | --- |
-| `ContactButton` | `common/components` | The primary action: `ink` fill, `rounded-md rounded-bl-none`, arrow nudges right on hover |
-| Secondary link | inline | Text with a `border`-coloured underline that turns `ink` on hover |
+| `PrimaryButton` | `common/components` | The main action of a block (one per block): `ink` fill, comma corner, arrow nudges right on hover |
+| `SecondaryButton` | `common/components` | Text button for the alternative action: `ink` text, `border`-coloured underline that turns `ink` on hover; same height as the primary |
 | `Logo`, `Semicolon` | `common/components/Brand` | The semicolon can be reused as a brand mark inside compositions |
 | `LogoAnimation` | `common/components` | Typing intro, then an idle hop every 10 s |
 | `Carousel` | `common/components` | Tabs, counter, arrows, swipe; off-screen slides are `inert` |

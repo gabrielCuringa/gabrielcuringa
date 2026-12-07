@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/types";
 import { cn } from "@/lib/utils";
 import { PrestationDetail } from "./PrestationDetail";
@@ -22,11 +21,9 @@ const pad = (value: number) => String(value).padStart(2, "0");
 export function ServicesShowcase({
   services,
   cta,
-  locale,
 }: {
   services: Dictionary["services"];
   cta: string;
-  locale: Locale;
 }) {
   const [selected, setSelected] = useState<number | null>(null);
   const [interacted, setInteracted] = useState(false);
@@ -69,7 +66,6 @@ export function ServicesShowcase({
                 .replace("{current}", pad(selected + 1))
                 .replace("{total}", pad(services.items.length))}
               cta={cta}
-              locale={locale}
             />
           </>
         )}

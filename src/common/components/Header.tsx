@@ -3,17 +3,15 @@
 import { useEffect, useState } from "react";
 import { buttonVariants } from "@/common/components/ui/button";
 import type { Dictionary } from "@/i18n/types";
-import { localePath, type Locale } from "@/i18n/config";
+import { LocaleLink } from "@/i18n/LocaleLink";
 import { cn } from "@/lib/utils";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { LogoAnimation } from "./LogoAnimation";
 
 export function Header({
-  locale,
   nav,
   tagline,
 }: {
-  locale: Locale;
   nav: Dictionary["nav"];
   tagline: string;
 }) {
@@ -40,8 +38,8 @@ export function Header({
       )}
     >
       <div className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-4 px-5 md:px-8">
-        <a
-          href={localePath(locale, "#hero")}
+        <LocaleLink
+          href="#hero"
           aria-label={nav.home}
           className="flex flex-col rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
@@ -49,32 +47,32 @@ export function Header({
           <span className="font-heading text-xs font-medium text-muted-foreground">
             {tagline}
           </span>
-        </a>
+        </LocaleLink>
         <div className="flex items-center gap-4 lg:gap-8">
           <nav aria-label={nav.primary} className="hidden lg:block">
             <ul className="flex items-center gap-8">
               {links.map((link) => (
                 <li key={link.hash}>
-                  <a
-                    href={localePath(locale, link.hash)}
+                  <LocaleLink
+                    href={link.hash}
                     className="text-sm font-medium text-ink-soft transition-colors hover:text-ink focus-visible:text-ink"
                   >
                     {link.label}
-                  </a>
+                  </LocaleLink>
                 </li>
               ))}
             </ul>
           </nav>
-          <LanguageSwitcher locale={locale} label={nav.language} />
-          <a
-            href={localePath(locale, "#contact")}
+          <LanguageSwitcher label={nav.language} />
+          <LocaleLink
+            href="#contact"
             className={cn(
               buttonVariants({ size: "lg" }),
               "hidden h-10 rounded-md rounded-bl-none px-4 sm:inline-flex",
             )}
           >
             {nav.contact}
-          </a>
+          </LocaleLink>
         </div>
       </div>
     </header>

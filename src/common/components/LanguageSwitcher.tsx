@@ -1,4 +1,7 @@
+"use client";
+
 import { locales, localePath, type Locale } from "@/i18n/config";
+import { useLocale } from "@/i18n/LocaleProvider";
 import { cn } from "@/lib/utils";
 
 const names: Record<Locale, string> = {
@@ -7,13 +10,8 @@ const names: Record<Locale, string> = {
   co: "Corsu",
 };
 
-export function LanguageSwitcher({
-  locale,
-  label,
-}: {
-  locale: Locale;
-  label: string;
-}) {
+export function LanguageSwitcher({ label }: { label: string }) {
+  const locale = useLocale();
   return (
     <nav aria-label={label}>
       <ul className="flex items-center rounded-sm bg-surface p-0.5">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { League_Spartan } from "next/font/google";
 import { localePath, locales } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n/get-dictionary";
+import { LocaleProvider } from "@/i18n/LocaleProvider";
 import "../globals.css";
 
 const leagueSpartan = League_Spartan({
@@ -36,7 +37,9 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       lang={locale}
       className={`${leagueSpartan.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col">{children}</body>
+      <body className="flex min-h-full flex-col">
+        <LocaleProvider locale={locale}>{children}</LocaleProvider>
+      </body>
     </html>
   );
 }

@@ -32,9 +32,9 @@ Before calling a change done, run the type check and lint. For visual changes, l
 src/
   app/[lang]/          layout, page, not-found: the only route, under the [lang] root param
   proxy.ts             French at the root (/), /fr → / redirect, /en and /co prefixed
-  i18n/                config (locales), get-dictionary, types (Dictionary), dictionaries/*.json
+  i18n/                config (locales), get-dictionary, types (Dictionary), dictionaries/*.json, LocaleProvider, LocaleLink
   content/shared.ts    data that is NOT translated: contact, clients, mockup layouts, display order
-  common/components/   reusable pieces: Header, Brand (Logo, Semicolon), Carousel, MockupStage, Reveal, ContactButton, ui/
+  common/components/   reusable pieces: Header, Brand (Logo, Semicolon), Carousel, MockupStage, Reveal, PrimaryButton, SecondaryButton, ui/
   showcase/<section>/  one folder per page section: <Section>Section.tsx + components/
 public/realisations/   device mockups (transparent PNGs with frame and shadow)
 ```
@@ -45,6 +45,8 @@ public/realisations/   device mockups (transparent PNGs with frame and shadow)
 - Every user-visible string, including `aria-label`s and alt texts, goes in `src/i18n/dictionaries/{fr,en,co}.json`. Never hard-code copy in a component.
 - Change the three files together. Their shape is `Dictionary` in `src/i18n/types.ts`; `get-dictionary.ts` checks each file with `satisfies`, so a missing or misspelled key fails `tsc`.
 - Server components call `getDictionary()` / `getLocale()` (they read the `lang` root param); pass the needed slice down as props. Client components never import the dictionaries.
+- The current locale is in React context: `LocaleProvider` (set once in `app/[lang]/layout.tsx`), read with `useLocale()` in client components. Do not pass `locale` down as a prop.
+- Internal links take a site-relative href (`"/"`, `"#contact"`) and render through `LocaleLink` (or `useLocaleHref`), which points it into the current locale. Components, buttons included, never build locale URLs themselves; only `LanguageSwitcher` and the metadata call `localePath` directly.
 - Lists whose items have a fixed id are records keyed by that id in the JSON (`projects.items`), and their order lives in `content/shared.ts`. This keeps the ids type-checked.
 - Interpolated strings use `{name}` placeholders (e.g. `projects.slideLabel`: `{current}`, `{total}`).
 - Corsican copy is pending review by a native speaker: flag new Corsican text in your summary.
