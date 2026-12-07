@@ -1,12 +1,22 @@
 import { locales, localePath, type Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
 
-const names: Record<Locale, string> = { fr: "Français", en: "English", co: "Corsu" };
+const names: Record<Locale, string> = {
+  fr: "Français",
+  en: "English",
+  co: "Corsu",
+};
 
-export function LanguageSwitcher({ locale, label }: { locale: Locale; label: string }) {
+export function LanguageSwitcher({
+  locale,
+  label,
+}: {
+  locale: Locale;
+  label: string;
+}) {
   return (
     <nav aria-label={label}>
-      <ul className="flex items-center rounded-[10px] rounded-bl-none bg-surface p-0.5">
+      <ul className="flex items-center rounded-sm bg-surface p-0.5">
         {locales.map((code) => {
           const current = code === locale;
           return (
@@ -18,8 +28,10 @@ export function LanguageSwitcher({ locale, label }: { locale: Locale; label: str
                 title={names[code]}
                 aria-current={current ? "page" : undefined}
                 className={cn(
-                  "block rounded-[8px] rounded-bl-none px-2 py-1 text-xs font-semibold uppercase transition-colors",
-                  current ? "bg-ink text-white" : "text-ink-soft hover:text-ink",
+                  "block rounded-[calc(var(--radius-sm)-2px)] px-2 py-1 text-xs font-semibold uppercase transition-colors",
+                  current
+                    ? "bg-ink text-white"
+                    : "text-ink-soft hover:text-ink",
                 )}
               >
                 <span aria-hidden>{code}</span>

@@ -1,0 +1,60 @@
+@AGENTS.md
+
+# gabrielcuringa
+
+One-page showcase site for Gabriel Curinga, independent mobile & web software engineer (Corsica and remote).
+Sections, in order: hero, services, method, realisations (projects), contact.
+
+Visual rules live in [DESIGN.md](DESIGN.md): read it before touching any UI.
+
+## Commands
+
+```bash
+npm run dev          # dev server on http://localhost:3000
+npm run build        # production build
+npm run lint         # ESLint (next core-web-vitals + typescript)
+npx tsc --noEmit     # type check: also validates the translation JSON files
+```
+
+Before calling a change done, run the type check and lint. For visual changes, look at the page (desktop ~1440 px and narrow ~500 px).
+
+## Stack
+
+- Next.js 16.5, App Router, `cacheComponents`. Read `node_modules/next/dist/docs/` before using an API you are not sure of (see AGENTS.md).
+- React 19.3, TypeScript.
+- Tailwind CSS 4, CSS-first: every token is in `src/app/globals.css` (`@theme`). There is no `tailwind.config`.
+- shadcn (`base-nova` style, Base UI primitives) for `src/common/components/ui`, lucide-react for icons.
+- `cn` comes from `@/lib/utils`.
+
+## Structure
+
+```
+src/
+  app/[lang]/          layout, page, not-found: the only route, under the [lang] root param
+  proxy.ts             French at the root (/), /fr → / redirect, /en and /co prefixed
+  i18n/                config (locales), get-dictionary, types (Dictionary), dictionaries/*.json
+  content/shared.ts    data that is NOT translated: contact, clients, mockup layouts, display order
+  common/components/   reusable pieces: Header, Brand (Logo, Semicolon), Carousel, MockupStage, Reveal, ContactButton, ui/
+  showcase/<section>/  one folder per page section: <Section>Section.tsx + components/
+public/realisations/   device mockups (transparent PNGs with frame and shadow)
+```
+
+## Internationalisation
+
+- Locales: `fr` (default, served without prefix), `en`, `co`. Defined in `src/i18n/config.ts`.
+- Every user-visible string, including `aria-label`s and alt texts, goes in `src/i18n/dictionaries/{fr,en,co}.json`. Never hard-code copy in a component.
+- Change the three files together. Their shape is `Dictionary` in `src/i18n/types.ts`; `get-dictionary.ts` checks each file with `satisfies`, so a missing or misspelled key fails `tsc`.
+- Server components call `getDictionary()` / `getLocale()` (they read the `lang` root param); pass the needed slice down as props. Client components never import the dictionaries.
+- Lists whose items have a fixed id are records keyed by that id in the JSON (`projects.items`), and their order lives in `content/shared.ts`. This keeps the ids type-checked.
+- Interpolated strings use `{name}` placeholders (e.g. `projects.slideLabel`: `{current}`, `{total}`).
+- Corsican copy is pending review by a native speaker: flag new Corsican text in your summary.
+- French typography: typographic apostrophe `’`, non-breaking space before `: ; ! ?` where it matters.
+
+## Conventions
+
+- Server components by default. Add `"use client"` only for state, effects or event handlers, and keep that component small (e.g. `ServicesShowcase`, `Carousel`, `Reveal`).
+- A section component composes; its parts go in the section's `components/` folder. Anything used by two sections moves to `src/common/components`.
+- Brand-specific data (positions, ids, order) goes in `content/shared.ts`, not in components.
+- New mockups: add the PNG to `public/realisations/`, then place it with a `Mockup` (`left`/`top`/`size` in % of the stage) in `shared.ts`; `MockupStage` renders it.
+- Accessibility is part of done: keyboard reachable, visible focus, `motion-reduce:` fallbacks on every animation, `inert` on off-screen content, decorative images with `alt=""` and a label on the composition.
+- Comments explain why or describe a non-obvious contract, in English. No commented-out code.

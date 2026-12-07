@@ -80,15 +80,3 @@ export const projectVisuals: ProjectVisual[] = [
   },
 ];
 
-/**
- * Skills orbiting the semicolon in the hero panel, in the order of the dictionary's `hero.visual.chips`.
- * `x`/`y` place each chip's centre, in % of the panel (540 × 640 in the design).
- */
-export const heroSkills = [
-  { icon: "repeat", x: 19.6, y: 33.6 },
-  { icon: "smartphone", x: 73.4, y: 35 },
-  { icon: "monitor", x: 20.9, y: 51.6 },
-  { icon: "shopping-cart", x: 81.2, y: 51.6 },
-  { icon: "scan-search", x: 19.6, y: 68.3 },
-  { icon: "plug", x: 80.5, y: 68.3, highlight: true },
-] as const;

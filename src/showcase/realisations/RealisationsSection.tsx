@@ -19,7 +19,7 @@ export function RealisationsSection({ projects }: { projects: Dictionary["projec
       <div className="mx-auto flex w-full max-w-7xl flex-col gap-8 px-5 py-20 md:px-8">
         <Reveal className="flex flex-col gap-2">
           <p className="font-heading text-sm font-semibold text-muted-foreground">{projects.kicker}</p>
-          <h2 id="realisations-title" className="font-heading text-3xl font-semibold tracking-[-0.02em] text-ink md:text-5xl">
+          <h2 id="realisations-title" className="font-heading text-3xl font-semibold tracking-heading text-ink md:text-5xl">
             {projects.title}
           </h2>
         </Reveal>

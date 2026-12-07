@@ -43,7 +43,7 @@ export function Header({
         <a
           href={localePath(locale, "#hero")}
           aria-label={nav.home}
-          className="flex flex-col rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+          className="flex flex-col rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
         >
           <LogoAnimation className="text-[26px]" />
           <span className="font-heading text-xs font-medium text-muted-foreground">
@@ -70,7 +70,7 @@ export function Header({
             href={localePath(locale, "#contact")}
             className={cn(
               buttonVariants({ size: "lg" }),
-              "hidden h-10 rounded-[14px] rounded-bl-none px-4 sm:inline-flex",
+              "hidden h-10 rounded-md rounded-bl-none px-4 sm:inline-flex",
             )}
           >
             {nav.contact}

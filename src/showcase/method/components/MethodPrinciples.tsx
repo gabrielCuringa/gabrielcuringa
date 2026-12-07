@@ -11,7 +11,7 @@ export function MethodPrinciples({ principles }: { principles: Dictionary["metho
         const Icon = icons[index] ?? Eye;
         return (
           <Reveal as="li" key={principle.title} delay={(index + 1) as 1 | 2 | 3} className="flex items-start gap-3">
-            <span className="flex size-9 shrink-0 items-center justify-center rounded-[10px] rounded-bl-none bg-ink text-white">
+            <span className="flex size-9 shrink-0 items-center justify-center rounded-sm rounded-bl-none bg-ink text-white">
               <Icon className="size-4" aria-hidden />
             </span>
             <div>

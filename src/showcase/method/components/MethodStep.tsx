@@ -16,7 +16,7 @@ export function MethodStep({
     <Reveal
       as="li"
       delay={Math.min(index, 4) as 0 | 1 | 2 | 3 | 4}
-      className="row-span-5 grid grid-rows-subgrid gap-2 rounded-[20px] rounded-bl-none bg-surface p-6"
+      className="row-span-5 grid grid-rows-subgrid gap-2 rounded-xl rounded-bl-none bg-surface p-6"
     >
       <span className="font-heading text-sm font-semibold text-muted-foreground">
         {String(index + 1).padStart(2, "0")}

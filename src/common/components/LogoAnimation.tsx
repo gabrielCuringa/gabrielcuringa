@@ -25,7 +25,7 @@ export function LogoAnimation({ className, loopEvery }: { className?: string; lo
       key={run}
       role="img"
       aria-label={NAME}
-      className={cn("logo-anim font-heading font-semibold tracking-[-0.04em] text-ink", className)}
+      className={cn("logo-anim font-heading font-semibold tracking-display text-ink", className)}
     >
       <span aria-hidden className="logo-anim__text">
         {[...NAME].map((char, index) => (

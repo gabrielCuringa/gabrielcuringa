@@ -108,7 +108,7 @@ export function Carousel({
                   aria-current={index === active ? "true" : undefined}
                   onClick={() => goTo(index)}
                   className={cn(
-                    "rounded-[10px] rounded-bl-none px-3 py-1.5 text-sm font-semibold transition-colors",
+                    "rounded-sm rounded-bl-none px-3 py-1.5 text-sm font-semibold transition-colors",
                     index === active ? "bg-ink text-white" : "bg-surface text-ink-soft hover:text-ink",
                   )}
                 >
@@ -131,7 +131,7 @@ export function Carousel({
               aria-label={label}
               disabled={disabled}
               onClick={() => goTo(active + step)}
-              className="flex size-10 items-center justify-center rounded-[12px] rounded-bl-none bg-surface text-ink transition-colors hover:bg-ink hover:text-white disabled:pointer-events-none disabled:opacity-40"
+              className="flex size-10 items-center justify-center rounded-sm rounded-bl-none bg-surface text-ink transition-colors hover:bg-ink hover:text-white disabled:pointer-events-none disabled:opacity-40"
             >
               <Icon className="size-5" aria-hidden />
             </button>
@@ -143,7 +143,7 @@ export function Carousel({
         ref={trackRef}
         tabIndex={0}
         aria-live="polite"
-        className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-[24px] rounded-bl-none [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring [&::-webkit-scrollbar]:hidden"
+        className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-xl rounded-bl-none [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring [&::-webkit-scrollbar]:hidden"
       >
         {slides.map((slide, index) => (
           <li

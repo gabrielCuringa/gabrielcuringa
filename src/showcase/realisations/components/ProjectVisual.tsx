@@ -8,7 +8,7 @@ export function ProjectVisual({ visual, alt }: { visual: ProjectVisualData; alt:
       mockups={visual.mockups}
       maxWidth={720}
       alt={alt}
-      className="aspect-[8/5] w-full rounded-3xl bg-surface transition-transform duration-500 ease-out group-hover:-translate-y-1"
+      className="aspect-[8/5] w-full rounded-xl bg-surface transition-transform duration-500 ease-out group-hover:-translate-y-1"
     />
   );
 }

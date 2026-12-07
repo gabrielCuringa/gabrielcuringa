@@ -24,23 +24,12 @@ export type Dictionary = {
   brand: { tagline: string };
   hero: {
     kicker: string;
-    /** One line each; joined with commas. */
-    title: string[];
+    status: string;
+    title: string;
     lead: string;
     cta: string;
-    status: string;
+    secondary: string;
     clientsLabel: string;
-    /** The "one contact, every skill" panel next to the slogan. */
-    visual: {
-      /** Text alternative for the whole panel. */
-      label: string;
-      kicker: string;
-      title: string;
-      center: string;
-      /** Six skills, in the order of `heroSkills` in content/shared.ts. */
-      chips: string[];
-      stats: { value: string; label: string }[];
-    };
   };
   services: {
     kicker: string;

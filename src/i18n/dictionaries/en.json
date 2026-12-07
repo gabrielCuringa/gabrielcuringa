@@ -17,39 +17,12 @@
   },
   "hero": {
     "kicker": "Independent software engineer",
-    "title": [
-      "Design",
-      "Build",
-      "Support"
-    ],
-    "lead": "Mobile and web apps, from first idea to launch.",
-    "cta": "Let’s talk about your project",
     "status": "Corsica and remote",
-    "clientsLabel": "Trusted by",
-    "visual": {
-      "label": "A complete product team in a single contact: agile methodology, web, iOS and Android apps, business software and SaaS, e-commerce, audit and redesign, integration.",
-      "kicker": "Your product team",
-      "title": "Every skill, a single contact.",
-      "center": "1 contact",
-      "chips": [
-        "Agile methodology",
-        "Web, iOS and Android apps",
-        "Business software & SaaS",
-        "E-commerce",
-        "Audit & Redesign",
-        "Integration"
-      ],
-      "stats": [
-        {
-          "value": "200,000+",
-          "label": "daily users"
-        },
-        {
-          "value": "8+ years",
-          "label": "of mobile & web experience"
-        }
-      ]
-    }
+    "title": "Design, build, support.",
+    "lead": "Mobile and web apps, from first idea to launch. A single contact to design, build and evolve your product.",
+    "cta": "Let’s talk about your project",
+    "secondary": "See my work",
+    "clientsLabel": "Trusted by"
   },
   "services": {
     "kicker": "Services",

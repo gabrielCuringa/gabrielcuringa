@@ -10,26 +10,12 @@ export function Semicolon({ className }: { className?: string }) {
   );
 }
 
-export function Logo({ tagline, className }: { tagline: string; className?: string }) {
-  return (
-    <span className={cn("flex flex-col gap-1", className)}>
-      <span className="flex items-end gap-[0.1em] font-heading text-[26px] leading-none font-semibold tracking-[-0.04em] text-ink">
-        gabriel curinga
-        <Semicolon />
-      </span>
-      <span className="font-heading text-xs font-medium text-muted-foreground">
-        {tagline}
-      </span>
-    </span>
-  );
-}
-
 export function IconChip({ className }: { className?: string }) {
   return (
     <span
       aria-hidden
       className={cn(
-        "flex size-14 shrink-0 items-center justify-center rounded-xl bg-background",
+        "flex size-14 shrink-0 items-center justify-center rounded-md bg-background",
         className,
       )}
     >

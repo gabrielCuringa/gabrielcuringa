@@ -41,7 +41,7 @@ export function PrestationList({
           </li>
         ))}
       </ul>
-      <p className="flex items-center gap-2.5 border-t border-border px-5 pt-[18px] text-sm font-semibold text-ink">
+      <p className="flex items-center gap-2.5 border-t border-border px-5 pt-5 text-sm font-semibold text-ink">
         <Repeat className="size-4 shrink-0" aria-hidden />
         {agile}
       </p>

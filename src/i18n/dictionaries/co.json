@@ -17,39 +17,12 @@
   },
   "hero": {
     "kicker": "Ingegneru di prugrammi indipendente",
-    "title": [
-      "Cuncepisce",
-      "Sviluppà",
-      "Accumpagnà"
-    ],
-    "lead": "Applicazioni mobile è web, da l’idea à a messa in linea.",
-    "cta": "Parlemu di u vostru prughjettu",
     "status": "Corsica è à distanza",
-    "clientsLabel": "M’anu fattu fiducia",
-    "visual": {
-      "label": "Una squadra di pruduttu sana in un solu interlocutore : metodulugia agile, applicazioni web, iOS è Android, prugramma prufessiunale è SaaS, cummerciu in linea, auditu è rifondita, integrazione.",
-      "kicker": "A vostra squadra di pruduttu",
-      "title": "Tutte e cumpetenze, un solu interlocutore.",
-      "center": "1 interlocutore",
-      "chips": [
-        "Metodulugia Agile",
-        "Applicazione Web, iOS è Android",
-        "Prugramma prufessiunale & SaaS",
-        "Cummerciu in linea",
-        "Auditu & Rifondita",
-        "Integrazione"
-      ],
-      "stats": [
-        {
-          "value": "+200 000",
-          "label": "utilizatori ogni ghjornu"
-        },
-        {
-          "value": "8+ anni",
-          "label": "d’esperienza mobile & web"
-        }
-      ]
-    }
+    "title": "Cuncepisce, sviluppà, accumpagnà.",
+    "lead": "Applicazioni mobile è web, da l’idea à a messa in linea. Un solu interlocutore per cuncepisce, sviluppà è fà evulve u vostru pruduttu.",
+    "cta": "Parlemu di u vostru prughjettu",
+    "secondary": "Vede e mo rializazioni",
+    "clientsLabel": "M’anu fattu fiducia"
   },
   "services": {
     "kicker": "Servizii",

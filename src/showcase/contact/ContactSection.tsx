@@ -14,7 +14,7 @@ export function ContactSection({ contact }: { contact: Dictionary["contact"] }) 
               <div className="flex flex-col gap-3">
                 <h2
                   id="contact-title"
-                  className="max-w-xl font-heading text-4xl font-semibold tracking-[-0.02em] text-balance text-white md:text-6xl"
+                  className="max-w-xl font-heading text-4xl font-semibold tracking-heading text-balance text-white md:text-6xl"
                 >
                   {contact.title}
                 </h2>

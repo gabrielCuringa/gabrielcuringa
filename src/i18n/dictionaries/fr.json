@@ -17,39 +17,12 @@
   },
   "hero": {
     "kicker": "Ingénieur logiciel indépendant",
-    "title": [
-      "Concevoir",
-      "Développer",
-      "Accompagner"
-    ],
-    "lead": "Applications mobiles et web, de l’idée à la mise en ligne.",
-    "cta": "Parlons de votre projet",
     "status": "Corse et à distance",
-    "clientsLabel": "Ils m’ont fait confiance",
-    "visual": {
-      "label": "Une équipe produit complète en un seul interlocuteur : méthodologie agile, applications web, iOS et Android, logiciel métier et SaaS, e-commerce, audit et refonte, intégration.",
-      "kicker": "Votre équipe produit",
-      "title": "Toutes les expertises, un seul interlocuteur.",
-      "center": "1 interlocuteur",
-      "chips": [
-        "Méthodologie Agile",
-        "Application Web, iOS et Android",
-        "Logiciel métier & SaaS",
-        "E-commerce",
-        "Audit & Refonte",
-        "Intégration"
-      ],
-      "stats": [
-        {
-          "value": "+200 000",
-          "label": "utilisateurs au quotidien"
-        },
-        {
-          "value": "8+ ans",
-          "label": "d’expérience mobile & web"
-        }
-      ]
-    }
+    "title": "Concevoir, développer, accompagner.",
+    "lead": "Applications mobiles et web, de l’idée à la mise en ligne. Un seul interlocuteur pour concevoir, développer et faire évoluer votre produit.",
+    "cta": "Parlons de votre projet",
+    "secondary": "Voir mes réalisations",
+    "clientsLabel": "Ils m’ont fait confiance"
   },
   "services": {
     "kicker": "Services",
