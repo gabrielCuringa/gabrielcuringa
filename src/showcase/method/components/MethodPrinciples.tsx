@@ -1,0 +1,26 @@
+import { FileCode2, Eye, UserRound } from "lucide-react";
+import { Reveal } from "@/common/components/Reveal";
+import type { Dictionary } from "@/content/types";
+
+const icons = [UserRound, Eye, FileCode2];
+
+export function MethodPrinciples({ principles }: { principles: Dictionary["method"]["principles"] }) {
+  return (
+    <ul className="grid gap-4 sm:grid-cols-3">
+      {principles.map((principle, index) => {
+        const Icon = icons[index] ?? Eye;
+        return (
+          <Reveal as="li" key={principle.title} delay={(index + 1) as 1 | 2 | 3} className="flex items-start gap-3">
+            <span className="flex size-9 shrink-0 items-center justify-center rounded-[10px] rounded-bl-none bg-ink text-white">
+              <Icon className="size-4" aria-hidden />
+            </span>
+            <div>
+              <p className="font-heading text-base font-semibold text-ink">{principle.title}</p>
+              <p className="text-sm text-ink-soft">{principle.description}</p>
+            </div>
+          </Reveal>
+        );
+      })}
+    </ul>
+  );
+}
