@@ -1,22 +1,50 @@
-import { Check } from "lucide-react";
+import type { CSSProperties } from "react";
+import { cn } from "cn";
+import { Highlighted } from "@/common/components/Highlighted";
 import type { Prestation } from "@/i18n/types";
 
-/** The selected service: its name and pitch on the left, what the client gets on the right. */
-export const PrestationDetail = ({ prestation }: { prestation: Prestation }) => {
+/** Rules of the benefits sheet start as the panel's text arrives, then follow each other by 60ms. */
+const ruleDelay = (index: number) => ({ "--rule-delay": `${120 + index * 60}ms` }) as CSSProperties;
+
+/**
+ * A hairline on `before` (top) or `after` (bottom), drawn from its left end each time the panel
+ * (`group/panel`) becomes active: dropping the animation while hidden restarts it on the next selection.
+ */
+const rule = (side: "before" | "after") =>
+  side === "before"
+    ? "before:absolute before:inset-x-0 before:top-0 before:h-px before:origin-left before:bg-border motion-safe:before:animate-rule-draw group-data-hidden/panel:before:animate-none"
+    : "after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:bg-border motion-safe:after:animate-rule-draw group-data-hidden/panel:after:animate-none";
+
+/**
+ * The selected service, on the surface it shares with the cards. The selected card already names it, so
+ * the name is only a heading for assistive tech; the pitch carries the voice, its `**…**` keywords in
+ * ink, and what the client gets reads as a ruled spec sheet rather than a checklist.
+ * On selection the sheet's rules draw in one after the other under the words, like a page being ruled.
+ */
+export const PrestationDetail = ({
+  prestation,
+}: {
+  prestation: Prestation;
+}) => {
   return (
-    <div className="grid animate-in gap-8 duration-500 ease-out fade-in slide-in-from-bottom-2 motion-reduce:animate-none lg:grid-cols-2 lg:gap-16">
-      <div className="flex flex-col gap-6">
-        <h3 className="font-heading text-4xl leading-none font-bold tracking-figure text-balance text-ink sm:text-5xl xl:text-title-2">
-          {prestation.title}
-        </h3>
-        <p className="max-w-130 text-lead text-ink-soft">{prestation.lead}</p>
-      </div>
-      <ul className="flex flex-col gap-4 lg:pt-2">
-        {prestation.benefits.map((benefit) => (
-          <li key={benefit} className="flex items-start gap-3 font-medium text-ink">
-            <span className="mt-px flex size-5.5 shrink-0 items-center justify-center rounded-sm rounded-bl-none bg-surface">
-              <Check className="size-3.25" aria-hidden />
-            </span>
+    <div className="grid gap-8 px-2 pt-6 pb-4 sm:px-2.5 sm:pt-8 sm:pb-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-16 lg:pt-12 lg:pb-9">
+      <h3 className="sr-only">{prestation.title}</h3>
+      <p className="max-w-[24ch] font-heading text-2xl leading-[1.15] font-medium tracking-heading text-balance text-ink-soft sm:text-[30px] xl:text-pitch">
+        <Highlighted text={prestation.lead} />
+      </p>
+      <ul
+        style={ruleDelay(prestation.benefits.length)}
+        className={cn("relative self-start lg:mt-1.5", rule("after"))}
+      >
+        {prestation.benefits.map((benefit, index) => (
+          <li
+            key={benefit}
+            style={ruleDelay(index)}
+            className={cn(
+              "relative py-4 text-lg leading-snug font-semibold text-pretty text-ink sm:text-xl",
+              rule("before"),
+            )}
+          >
             {benefit}
           </li>
         ))}

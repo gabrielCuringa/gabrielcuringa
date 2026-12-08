@@ -38,6 +38,12 @@ typography:
     fontWeight: 600
     lineHeight: 1.15
     letterSpacing: "-0.02em"
+  pitch:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "34px"
+    fontWeight: 500
+    lineHeight: 1.15
+    letterSpacing: "-0.02em"
   figure:
     fontFamily: "League Spartan, sans-serif"
     fontSize: "30px"
@@ -86,14 +92,17 @@ components:
     textColor: "{colors.ink}"
     typography: "{typography.body}"
     height: "52px"
-  service-card:
+  services-surface:
     backgroundColor: "{colors.surface}"
+    rounded: "{rounded.xl}"
+    padding: "6px"
+  service-card:
     textColor: "{colors.ink}"
     typography: "{typography.body}"
     rounded: "{rounded.lg}"
     padding: "10px 20px 10px 10px"
   service-card-hover:
-    backgroundColor: "{colors.border}"
+    backgroundColor: "{colors.background}"
   service-card-active:
     backgroundColor: "{colors.ink}"
     textColor: "{colors.background}"
@@ -149,7 +158,7 @@ A near-monochrome palette: ink, white and a cool grey family. The client screens
 
 ### Neutral
 - **Slate Grey** (ink-soft): body copy and secondary text on white. It is the lightest grey allowed for paragraphs.
-- **Steel Grey** (muted): kickers, captions, meta, and the logo's dot and comma. Short labels only: it is too light for paragraphs.
+- **Steel Grey** (muted): captions, meta, and the logo's dot and comma. Short labels only: it is too light for paragraphs.
 - **White** (background): the page.
 - **Very Light Grey** (surface): cards, step cards, project visuals, quiet chips, the icon chip's surround.
 - **Hairline Grey** (border): hairlines, separators, input borders, and the hover state of surface pieces.
@@ -171,12 +180,13 @@ A near-monochrome palette: ink, white and a cool grey family. The client screens
 ### Hierarchy
 - **Display** (700, 104px, 0.98): the hero title only. It steps down with Tailwind's scale on smaller screens (3.4rem → 7xl → 8xl).
 - **Headline** (700, 30px → 48px from `sm`, -0.02em): every section `h2`. Its size is set once on `h2` in `globals.css`; never add a `text-*` size class to an `h2`.
-- **Title** (700, 48px, 1, -0.03em): service and project names in a section's detail.
+- **Title** (700, 48px, 1, -0.03em): project names in the projects carousel.
 - **Title small** (600, 26px, 1.15, -0.02em): card and step titles.
+- **Pitch** (500, 24px → 30px from `sm` → 34px from `xl`, 1.15, -0.02em): a service's pitch in its detail panel, Slate Grey with semibold ink keywords, at most 24ch. The one place body copy speaks at title size.
 - **Figure** (700, 30px, 1, -0.03em): key figures such as user counts.
 - **Lead** (400, 19px, 1.55): intro paragraphs and section descriptions, at most ~70 characters per line (`max-w-130`).
 - **Body** (400, 16px, 1.5): default text.
-- **Label** (600, 14px, 1.45): kickers, tags, captions, meta, carousel tabs.
+- **Label** (600, 14px, 1.45): tags, captions, meta, carousel tabs.
 
 ### Named Rules
 **The Sentence Case Rule.** Sentence case everywhere. There are no all-caps labels, except the two-letter language codes.
@@ -234,21 +244,34 @@ Direct and solid: one strong action per block.
 
 ### Service Card (signature)
 Tactile and crisp: a stylised physical button.
-- **At rest:** a compact card with a Very Light Grey fill and an 18px radius. It holds a 40px white icon chip (14px radius, comma corner) and the service name in 16px semibold ink. On hover the fill darkens to Hairline Grey.
+- **At rest:** a compact card with no fill of its own: it sits on the shared services surface, with an 18px radius. It holds a 40px white icon chip (14px radius, comma corner) and the service name in 16px semibold ink. On hover the card turns white and its icon chip Very Light Grey.
 - **Pressed:** the card sinks to 95 % in 100 ms (ease-out) and keeps its colour.
 - **Released:** the card is selected. Fill, text, icon chip and the comma corner switch to Deep Black, white and white at 10 % in 75 ms, while the card springs back to full size with a slight overshoot (350 ms, `ease-spring`: `cubic-bezier(0.34, 1.56, 0.64, 1)`). Selection happens on release (click, Enter or Space), never on press or focus.
-- **Row:** the cards form a wrapping row above the selected service's detail.
+- **Layout:** a 2×2 grid up to `lg` (14px names on phones, 36px icon chips, hidden below 360px so the names fit), then one row. Every card is at least 44px high.
+
+### Services Surface (signature)
+The cards and the selected service's detail share one Very Light Grey surface (24px radius, comma corner), so the choice and its content read as a single object, like a segmented control and its page.
+- **Inset:** 6px. The card radius (18px) plus the inset equals the surface radius (24px), so the corners stay concentric.
+- **Detail:** no fill of its own (no card inside a card). Its text lines up with the cards' icon chips, 24 to 48px below them depending on the screen.
+- **Left column (6/11):** the pitch is the voice of the detail, in League Spartan medium at 24 to 34px, Slate Grey with its keywords in semibold ink, at most 24ch wide. The service name is not repeated: the selected card already shows it, so it stays a visually hidden `h3`.
+- **Right column (5/11):** what the client gets, as a ruled spec sheet: 18 to 20px semibold ink rows between hairlines (`border`), no bullets or check chips.
+- **Constant height:** every detail stays mounted in the same grid cell, so the surface always takes the height of the longest one and never resizes when the selection changes. Inactive details are `invisible`: out of sight, the tab order and the accessibility tree.
+- **Below:** the Agile methodology note, in Slate Grey label type with its icon.
 
 ### Section Header (signature)
-The kicker in Steel Grey label type, the Headline `h2`, then a required Lead description in Slate Grey with its keywords highlighted. On `lg`, the description faces the title, aligned on its last line.
+The Headline `h2` and a required Lead description in Slate Grey with its keywords highlighted, and nothing above them: **no kicker or eyebrow**, the title carries the section on its own (the hero's status pill is information, not a kicker).
+- **Small screens:** the description sits 16px under the title.
+- **`lg`:** a 12-column grid. The title leads on 7 columns; the description faces it on the last 5, flush with the right edge of the content it introduces, and both end on the same baseline (`align-items: last baseline`).
 
 ### Device Mockup Stage (signature)
 Transparent device PNGs, with their own frame and shadow, placed by percentage on a Very Light Grey stage with a 24px radius and the comma corner. Devices may be cropped by the stage edge. The stage carries one `aria-label`; the images are decorative.
 
 ### Motion
 - **Section entrances:** one orchestrated moment per section. The hero copy staggers in on load; later sections use `Reveal`, a single fade and 24px lift over 700 ms (ease-out) when the block first scrolls into view.
+- **Benefit rules:** when a service is selected, the hairlines of its benefits sheet draw in from the left (600 ms, ease-out-expo), one every 60 ms from 120 ms, under words that are already there. Reduced motion shows them drawn.
 - **Interaction feedback:** short (300 ms or less), except the service card's spring.
-- **Reduced motion:** every animation has a fallback. Content appears in place, and cards switch colour without scaling.
+- **Service change:** a crossfade in place. The old detail fades out in 150 ms (ease-out); the new one starts 75 ms later and settles in 450 ms (ease-out-expo, `cubic-bezier(0.16, 1, 0.3, 1)`), sliding 20px in from the side of the chosen card (12px vertically when the cards stack). Nothing around it moves.
+- **Reduced motion:** every animation has a fallback. Content appears in place, and cards switch colour without scaling, and the service detail crossfades without sliding.
 
 ## Do's and Don'ts
 

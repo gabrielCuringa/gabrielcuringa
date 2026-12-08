@@ -25,7 +25,6 @@
     "clientsLabel": "Ils m’ont fait confiance"
   },
   "services": {
-    "kicker": "Des applications fiables, durables et évolutives",
     "title": "Développez votre activité",
     "lead": "Quatre expertises pour **concevoir**, **connecter** et **faire durer** vos applications.",
     "listLabel": "Mes prestations",
@@ -34,7 +33,7 @@
       {
         "title": "Développement sur mesure",
         "summary": "Applications mobiles, web et logiciels métiers, conçus pour votre besoin.",
-        "lead": "De l’idée à la mise en ligne, je conçois et développe l’outil qu’il vous faut : application iPhone et Android, plateforme web, logiciel métier ou boutique en ligne.",
+        "lead": "**De l’idée à la mise en ligne**, je conçois et développe l’outil qu’il vous faut.",
         "benefits": [
           "Applications iOS, Android et web",
           "Logiciels métiers, espaces clients et plateformes SaaS",
@@ -45,7 +44,7 @@
       {
         "title": "Maintenance et évolution",
         "summary": "Mises à jour, corrections et nouvelles fonctionnalités pour votre application en ligne.",
-        "lead": "Votre application est en ligne : je la garde à jour, sûre et performante, et je la fais évoluer au rythme de votre activité, même si elle a été développée par quelqu’un d’autre.",
+        "lead": "Votre application est en ligne : je la garde **à jour, sûre et performante**, et je la fais évoluer au rythme de votre activité, **même si elle a été développée par quelqu’un d’autre**.",
         "benefits": [
           "Mises à jour iOS, Android et correctifs de sécurité",
           "Surveillance et suivi des performances",
@@ -56,7 +55,7 @@
       {
         "title": "Intégration",
         "summary": "Connexion à vos outils, à vos solutions de paiement et à des assistants IA.",
-        "lead": "Vos outils travaillent ensemble : je relie votre application à vos logiciels, à vos moyens de paiement et à des assistants d’intelligence artificielle.",
+        "lead": "**Vos outils travaillent ensemble** : je relie votre application à vos logiciels, à vos moyens de paiement et à des assistants d’intelligence artificielle.",
         "benefits": [
           "Connexion à votre logiciel de gestion, ERP ou CRM",
           "Synchronisation de vos données entre vos outils",
@@ -67,7 +66,7 @@
       {
         "title": "Audit",
         "summary": "Un diagnostic clair de votre application et une feuille de route pour l’améliorer.",
-        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? J’analyse le code, l’architecture et l’expérience utilisateur, et je vous remets des recommandations priorisées.",
+        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? J’analyse **le code, l’architecture et l’expérience utilisateur**, et je vous remets des **recommandations priorisées**.",
         "benefits": [
           "Audit du code, de l’architecture et de la sécurité",
           "Revue de l’ergonomie et des performances",
@@ -77,7 +76,6 @@
     ]
   },
   "method": {
-    "kicker": "Méthode",
     "title": "Une méthode agile, des étapes claires",
     "intro": "Chaque étape se termine par un **livrable concret** que vous validez. Vous voyez votre application avancer, et vous **gardez la main** sur les priorités.",
     "deliverableLabel": "Livrable",
@@ -129,7 +127,6 @@
     ]
   },
   "projects": {
-    "kicker": "Réalisations",
     "title": "Des applications utilisées au quotidien",
     "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
     "carouselLabel": "Réalisations",

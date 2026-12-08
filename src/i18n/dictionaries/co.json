@@ -25,7 +25,6 @@
     "clientsLabel": "M’anu fattu fiducia"
   },
   "services": {
-    "kicker": "Servizii",
     "title": "Ciò ch’e facciu per voi",
     "lead": "Applicazioni affidabili, durevuli è evulutive.",
     "listLabel": "I mo servizii",
@@ -84,7 +83,6 @@
     ]
   },
   "method": {
-    "kicker": "Metoda",
     "title": "Una metoda agile, tappe chjare",
     "intro": "Ogni tappa si compie cù un risultatu cuncretu chì voi cunvalidate. Vidite avanzà a vostra applicazione è tenite a manu annantu à e priorità.",
     "deliverableLabel": "Risultatu",
@@ -136,7 +134,6 @@
     ]
   },
   "projects": {
-    "kicker": "Rializazioni",
     "title": "Applicazioni aduprate ogni ghjornu",
     "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
     "carouselLabel": "Rializazioni",

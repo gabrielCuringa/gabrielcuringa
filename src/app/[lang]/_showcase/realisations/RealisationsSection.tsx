@@ -21,7 +21,6 @@ export const RealisationsSection = ({ projects }: { projects: Dictionary["projec
         <Reveal>
           <SectionHeader
             id="realisations-title"
-            kicker={projects.kicker}
             title={projects.title}
             description={projects.lead}
           />

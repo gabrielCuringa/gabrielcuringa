@@ -48,7 +48,7 @@ public/realisations/   device mockups (transparent PNGs with frame and shadow)
 - The current locale is in React context: `LocaleProvider` (set once in `app/[lang]/layout.tsx`), read with `useLocale()` in client components. Do not pass `locale` down as a prop.
 - Internal links take a site-relative href (`"/"`, `"#contact"`) and render through `LocaleLink` (or `useLocaleHref`), which points it into the current locale. Components, buttons included, never build locale URLs themselves; only `LanguageSwitcher` and the metadata call `localePath` directly.
 - Lists whose items have a fixed id are records keyed by that id in the JSON (`projects.items`), and their order lives in `content/shared.ts`. This keeps the ids type-checked.
-- Section descriptions (`services.lead`, `method.intro`, `projects.lead`) mark their keywords with `**…**`; `Highlighted` renders them. Keep it to a few words per sentence.
+- Section descriptions (`services.lead`, `method.intro`, `projects.lead`) and service pitches (`services.items[].lead`) mark their keywords with `**…**`; `Highlighted` renders them. Keep it to a few words per sentence.
 - Interpolated strings use `{name}` placeholders (e.g. `projects.slideLabel`: `{current}`, `{total}`).
 - Corsican copy is pending review by a native speaker: flag new Corsican text in your summary.
 - French typography: typographic apostrophe `’`, non-breaking space before `: ; ! ?` where it matters.

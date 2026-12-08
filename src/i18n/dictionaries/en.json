@@ -25,7 +25,6 @@
     "clientsLabel": "Trusted by"
   },
   "services": {
-    "kicker": "Services",
     "title": "What I do for you",
     "lead": "Reliable, lasting applications that grow with you.",
     "listLabel": "What I offer",
@@ -84,7 +83,6 @@
     ]
   },
   "method": {
-    "kicker": "Method",
     "title": "An agile method, clear steps",
     "intro": "Every step ends with a concrete deliverable you sign off. You watch your application take shape and stay in control of priorities.",
     "deliverableLabel": "Deliverable",
@@ -136,7 +134,6 @@
     ]
   },
   "projects": {
-    "kicker": "Work",
     "title": "Applications people use every day",
     "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
     "carouselLabel": "Projects",
