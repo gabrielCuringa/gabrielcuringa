@@ -10,7 +10,7 @@ const names: Record<Locale, string> = {
   co: "Corsu",
 };
 
-export function LanguageSwitcher({ label }: { label: string }) {
+export const LanguageSwitcher = ({ label }: { label: string }) => {
   const locale = useLocale();
   return (
     <nav aria-label={label}>
@@ -41,4 +41,4 @@ export function LanguageSwitcher({ label }: { label: string }) {
       </ul>
     </nav>
   );
-}
+};

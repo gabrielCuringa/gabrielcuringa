@@ -7,10 +7,10 @@ import { cn } from "@/lib/utils";
  * A text button for the alternative action next to a PrimaryButton: ink text over a light underline
  * that turns ink on hover. Same height as the primary so the two align on one line.
  */
-export function SecondaryButton({
+export const SecondaryButton = ({
   href,
   children,
-  icon: Icon = ArrowRight,
+  icon: Icon,
   className,
 }: {
   /** Site-relative ("/", "#contact"); LocaleLink points it into the current locale. */
@@ -19,7 +19,7 @@ export function SecondaryButton({
   /** Trailing icon; `null` for none. */
   icon?: LucideIcon | null;
   className?: string;
-}) {
+}) => {
   return (
     <LocaleLink
       href={href}
@@ -31,7 +31,12 @@ export function SecondaryButton({
       <span className="underline decoration-border decoration-[1.5px] underline-offset-[6px] transition-colors duration-300 group-hover:decoration-ink">
         {children}
       </span>
-      {Icon && <Icon className="size-[18px] transition-transform duration-300 group-hover:translate-x-1" aria-hidden />}
+      {Icon && (
+        <Icon
+          className="size-[18px] transition-transform duration-300 group-hover:translate-x-1"
+          aria-hidden
+        />
+      )}
     </LocaleLink>
   );
-}
+};

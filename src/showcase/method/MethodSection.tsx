@@ -1,20 +1,15 @@
 import { Reveal } from "@/common/components/Reveal";
+import { SectionHeader } from "@/common/components/SectionHeader";
 import type { Dictionary } from "@/i18n/types";
 import { MethodPrinciples } from "./components/MethodPrinciples";
 import { MethodStep } from "./components/MethodStep";
 
-export function MethodSection({ method }: { method: Dictionary["method"] }) {
+export const MethodSection = ({ method }: { method: Dictionary["method"] }) => {
   return (
     <section id="methode" aria-labelledby="methode-title" className="screen-section flex flex-col justify-center">
       <div className="mx-auto flex w-full max-w-7xl flex-col gap-10 px-5 py-20 md:px-8">
-        <Reveal className="grid gap-4 lg:grid-cols-[1fr_1fr] lg:items-end lg:gap-16">
-          <div className="flex flex-col gap-2">
-            <p className="font-heading text-sm font-semibold text-muted-foreground">{method.kicker}</p>
-            <h2 id="methode-title" className="font-heading text-3xl font-semibold tracking-heading text-ink md:text-5xl">
-              {method.title}
-            </h2>
-          </div>
-          <p className="max-w-xl text-sm leading-relaxed text-ink-soft">{method.intro}</p>
+        <Reveal>
+          <SectionHeader id="methode-title" kicker={method.kicker} title={method.title} description={method.intro} />
         </Reveal>
         <ol className="grid gap-x-4 gap-y-4 sm:grid-cols-2 lg:grid-cols-5">
           {method.steps.map((step, index) => (
@@ -25,4 +20,4 @@ export function MethodSection({ method }: { method: Dictionary["method"] }) {
       </div>
     </section>
   );
-}
+};

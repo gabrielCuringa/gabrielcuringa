@@ -19,57 +19,37 @@
     "kicker": "Ingénieur logiciel indépendant",
     "status": "Corse et à distance",
     "title": "Concevoir, développer, accompagner.",
-    "lead": "Applications mobiles et web, de l’idée à la mise en ligne. Un seul interlocuteur pour concevoir, développer et faire évoluer votre produit.",
+    "lead": "Je conçois des solutions fiables et maintenables au service des besoins métier et des utilisateurs.",
     "cta": "Parlons de votre projet",
-    "secondary": "Voir mes réalisations",
+    "secondary": "Mes prestations en détail",
     "clientsLabel": "Ils m’ont fait confiance"
   },
   "services": {
-    "kicker": "Services",
-    "title": "Ce que je fais pour vous",
-    "lead": "Des applications fiables, durables et évolutives.",
+    "kicker": "Des applications fiables, durables et évolutives",
+    "title": "Développez votre activité",
     "listLabel": "Mes prestations",
-    "position": "Prestation {current} / {total}",
     "agile": "Méthodologie Agile : cycles courts et démonstration à chaque étape",
     "items": [
       {
-        "title": "Applications Web, iOS et Android",
-        "summary": "Une application sur mesure pour vos clients ou vos équipes, publiée sur les stores.",
-        "lead": "Une seule application, pensée pour vos utilisateurs et disponible partout : sur iPhone, sur Android et dans le navigateur.",
+        "title": "Développement sur mesure",
+        "summary": "Applications mobiles, web et logiciels métiers, conçus pour votre besoin.",
+        "lead": "De l’idée à la mise en ligne, je conçois et développe l’outil qu’il vous faut : application iPhone et Android, plateforme web, logiciel métier ou boutique en ligne.",
         "benefits": [
-          "Conception des parcours et des écrans",
-          "Publication sur l’App Store et Google Play",
-          "Suivi et évolutions après la mise en ligne"
+          "Applications iOS, Android et web",
+          "Logiciels métiers, espaces clients et plateformes SaaS",
+          "Boutiques en ligne et configurateurs de produits",
+          "Publication sur les stores et mise en production"
         ]
       },
       {
-        "title": "Logiciel métier & SaaS",
-        "summary": "Outils de gestion, espaces clients et plateformes hébergées dans le cloud.",
-        "lead": "Des outils taillés pour vos processus : gestion interne, espace client ou plateforme SaaS proposée à vos propres clients.",
+        "title": "Maintenance et évolution",
+        "summary": "Mises à jour, corrections et nouvelles fonctionnalités pour votre application en ligne.",
+        "lead": "Votre application est en ligne : je la garde à jour, sûre et performante, et je la fais évoluer au rythme de votre activité, même si elle a été développée par quelqu’un d’autre.",
         "benefits": [
-          "Tableaux de bord et gestion des accès",
-          "Hébergement dans le cloud, accessible partout",
-          "Évolutions au rythme de votre activité"
-        ]
-      },
-      {
-        "title": "E-commerce",
-        "summary": "Boutiques en ligne et configurateurs reliés à votre logistique.",
-        "lead": "Une boutique en ligne qui vend : parcours d’achat fluide, configurateurs de produits et lien direct avec votre logistique.",
-        "benefits": [
-          "Catalogue, panier et paiement en ligne",
-          "Configurateurs de produits sur mesure",
-          "Connexion à vos stocks et à votre logiciel de gestion"
-        ]
-      },
-      {
-        "title": "Audit & Refonte",
-        "summary": "Diagnostic de l’existant, modernisation et migration sans rupture de service.",
-        "lead": "Votre application vieillit ou ralentit ? J’analyse l’existant et vous propose une feuille de route pour la moderniser, sans interrompre votre activité.",
-        "benefits": [
-          "Audit technique et ergonomique",
-          "Plan de refonte priorisé",
-          "Migration progressive, sans rupture de service"
+          "Mises à jour iOS, Android et correctifs de sécurité",
+          "Surveillance et suivi des performances",
+          "Nouvelles fonctionnalités selon vos retours",
+          "Reprise et modernisation progressive d’une application existante"
         ]
       },
       {
@@ -77,9 +57,20 @@
         "summary": "Connexion à vos outils, à vos solutions de paiement et à des assistants IA.",
         "lead": "Vos outils travaillent ensemble : je relie votre application à vos logiciels, à vos moyens de paiement et à des assistants d’intelligence artificielle.",
         "benefits": [
-          "Connexion à votre logiciel de gestion et à votre boutique",
+          "Connexion à votre logiciel de gestion, ERP ou CRM",
+          "Synchronisation de vos données entre vos outils",
           "Paiement en ligne sécurisé",
           "Assistants IA pour automatiser vos tâches"
+        ]
+      },
+      {
+        "title": "Audit",
+        "summary": "Un diagnostic clair de votre application et une feuille de route pour l’améliorer.",
+        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? J’analyse le code, l’architecture et l’expérience utilisateur, et je vous remets des recommandations priorisées.",
+        "benefits": [
+          "Audit du code, de l’architecture et de la sécurité",
+          "Revue de l’ergonomie et des performances",
+          "Rapport et feuille de route priorisée"
         ]
       }
     ]

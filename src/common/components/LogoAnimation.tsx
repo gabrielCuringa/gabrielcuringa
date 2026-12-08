@@ -11,7 +11,7 @@ const NAME = "gabriel curinga";
  * Pass `loopEvery` (ms) to replay the intro, e.g. for a preview.
  * Size it with a font size on `className`; visitors who reduce motion get the static logo.
  */
-export function LogoAnimation({ className, loopEvery }: { className?: string; loopEvery?: number }) {
+export const LogoAnimation = ({ className, loopEvery }: { className?: string; loopEvery?: number }) => {
   const [run, setRun] = useState(0);
 
   useEffect(() => {
@@ -40,4 +40,4 @@ export function LogoAnimation({ className, loopEvery }: { className?: string; lo
       </span>
     </span>
   );
-}
+};

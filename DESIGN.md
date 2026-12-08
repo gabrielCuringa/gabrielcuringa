@@ -38,7 +38,8 @@ One family: **League Spartan** (400, 500, 600, 700). `font-sans` and `font-headi
 | Token | Size / line height | Tracking | Use |
 | --- | --- | --- | --- |
 | `text-display` | 104 / 0.98 | `tracking-display` (−0.04em) | Hero title only |
-| `text-title-1` | 76 / 1 | `tracking-display` | Section titles |
+| `text-title-1` | 76 / 1 | `tracking-display` | Large display titles |
+| `h2` (base CSS) | 30 → 48 from `sm` | per section | Section titles: size set once in `globals.css`, no `text-*` size class on an `h2` |
 | `text-title-2` | 48 / 1 | `tracking-figure` (−0.03em) | Sub-section titles, project names |
 | `text-title-3` | 26 / 1.15 | `tracking-heading` (−0.02em) | Card and step titles |
 | `text-figure` | 30 / 1 | `tracking-figure` | Key figures |
@@ -74,7 +75,7 @@ No drop shadows on UI. Depth comes from the dark/light contrast and from the moc
 
 - Content width: `mx-auto max-w-7xl px-5 md:px-8`.
 - Each section fills the viewport below the sticky header: the `screen-section` utility (`min-height: 100svh − header`, scroll margin for anchors). Header height is `--header-h` (5rem).
-- Two-column layouts on `lg` (copy left, visual right), single column below. Left-aligned text; nothing centred except inside compositions.
+- Two-column layouts on `lg` (copy left, visual right), single column below. Left-aligned text; nothing centred except inside compositions and the services header and card row.
 - Spacing: Tailwind's 4px scale. Typical rhythm: 8 to 12 between related blocks, 16 between columns, `py-20` per section.
 - Sections alternate light and dark (services is dark) to pace the page.
 
@@ -93,6 +94,7 @@ No drop shadows on UI. Depth comes from the dark/light contrast and from the moc
 | `SecondaryButton` | `common/components` | Text button for the alternative action: `ink` text, `border`-coloured underline that turns `ink` on hover; same height as the primary |
 | `Logo`, `Semicolon` | `common/components/Brand` | The semicolon can be reused as a brand mark inside compositions |
 | `LogoAnimation` | `common/components` | Typing intro, then an idle hop every 10 s |
+| `PrestationCard` | `showcase/services` | Selectable card (Base UI tab): `surface` at rest, `ink` with comma corner when selected; its detail shows below the row |
 | `Carousel` | `common/components` | Tabs, counter, arrows, swipe; off-screen slides are `inert` |
 | `MockupStage` | `common/components` | Percentage-placed device mockups |
 | `Reveal` | `common/components` | One fade-and-lift when a block first scrolls into view |

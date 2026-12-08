@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 const delays = ["delay-0", "delay-100", "delay-200", "delay-300", "delay-500"] as const;
 
 /** Fades and lifts its content into place the first time it scrolls into view. */
-export function Reveal({
+export const Reveal = ({
   children,
   className,
   delay = 0,
@@ -16,7 +16,7 @@ export function Reveal({
   className?: string;
   delay?: 0 | 1 | 2 | 3 | 4;
   as?: "div" | "li" | "article";
-}) {
+}) => {
   const ref = useRef<HTMLElement | null>(null);
   const [visible, setVisible] = useState(false);
 
@@ -49,4 +49,4 @@ export function Reveal({
       {children}
     </Tag>
   );
-}
+};

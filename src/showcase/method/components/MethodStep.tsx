@@ -3,7 +3,7 @@ import { Reveal } from "@/common/components/Reveal";
 import type { Dictionary } from "@/i18n/types";
 
 /** Spans 5 rows of the parent grid (subgrid) so titles and deliverables line up across cards. */
-export function MethodStep({
+export const MethodStep = ({
   step,
   index,
   deliverableLabel,
@@ -11,7 +11,7 @@ export function MethodStep({
   step: Dictionary["method"]["steps"][number];
   index: number;
   deliverableLabel: string;
-}) {
+}) => {
   return (
     <Reveal
       as="li"
@@ -33,4 +33,4 @@ export function MethodStep({
       </div>
     </Reveal>
   );
-}
+};

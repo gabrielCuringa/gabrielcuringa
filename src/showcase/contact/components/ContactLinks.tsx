@@ -4,7 +4,7 @@ import { contact } from "@/content/shared";
 const linkClass =
   "flex items-center gap-3 text-lg font-semibold text-white underline-offset-4 hover:underline md:flex-row-reverse md:text-2xl";
 
-export function ContactLinks() {
+export const ContactLinks = () => {
   return (
     <ul className="flex flex-col gap-4 md:items-end">
       <li>
@@ -21,4 +21,4 @@ export function ContactLinks() {
       </li>
     </ul>
   );
-}
+};

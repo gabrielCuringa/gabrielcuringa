@@ -1,16 +1,16 @@
 import { cn } from "@/lib/utils";
 
 /** The semicolon mark from the logo: a round dot above a comma with a square bottom-left corner. */
-export function Semicolon({ className }: { className?: string }) {
+export const Semicolon = ({ className }: { className?: string }) => {
   return (
     <span aria-hidden className={cn("inline-flex flex-col gap-[0.16em] pb-[0.04em]", className)}>
       <span className="size-[0.27em] rounded-full bg-muted-foreground" />
       <span className="h-[0.35em] w-[0.27em] rounded-[0.27em] rounded-bl-none bg-muted-foreground" />
     </span>
   );
-}
+};
 
-export function IconChip({ className }: { className?: string }) {
+export const IconChip = ({ className }: { className?: string }) => {
   return (
     <span
       aria-hidden
@@ -25,4 +25,4 @@ export function IconChip({ className }: { className?: string }) {
       </span>
     </span>
   );
-}
+};

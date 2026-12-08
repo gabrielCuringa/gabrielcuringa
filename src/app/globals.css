@@ -175,6 +175,10 @@
   html {
     @apply font-sans scroll-smooth;
   }
+  /* One size for every section title: set it here, not with text-* classes on the h2. */
+  h2 {
+    @apply text-3xl sm:text-5xl font-bold tracking-heading;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

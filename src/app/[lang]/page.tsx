@@ -6,18 +6,20 @@ import { MethodSection } from "@/showcase/method/MethodSection";
 import { RealisationsSection } from "@/showcase/realisations/RealisationsSection";
 import { ServicesSection } from "@/showcase/services/ServicesSection";
 
-export default async function Home() {
+const Home = async () => {
   const dict = await getDictionary();
   return (
     <>
       <Header nav={dict.nav} tagline={dict.brand.tagline} />
       <main className="flex-1">
         <HeroSection hero={dict.hero} />
-        <ServicesSection services={dict.services} cta={dict.hero.cta} />
+        <ServicesSection services={dict.services} />
         <MethodSection method={dict.method} />
         <RealisationsSection projects={dict.projects} />
         <ContactSection contact={dict.contact} />
       </main>
     </>
   );
-}
+};
+
+export default Home;

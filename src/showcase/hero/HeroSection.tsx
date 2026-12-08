@@ -5,11 +5,11 @@ import { HeroIntro } from "./components/HeroIntro";
 
 const enter = "animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700 ease-out motion-reduce:animate-none";
 
-export function HeroSection({ hero }: { hero: Dictionary["hero"] }) {
+export const HeroSection = ({ hero }: { hero: Dictionary["hero"] }) => {
   return (
     <section id="hero" aria-labelledby="hero-title" className="screen-section flex flex-col">
       <HeroIntro hero={hero} />
       <ClientsBand label={hero.clientsLabel} className={cn(enter, "delay-500")} />
     </section>
   );
-}
+};

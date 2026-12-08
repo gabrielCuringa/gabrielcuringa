@@ -6,9 +6,9 @@ import { localePath, type Locale } from "./config";
 const LocaleContext = createContext<Locale | null>(null);
 
 /** Makes the page's locale available to client components. Set once, in the `[lang]` layout. */
-export function LocaleProvider({ locale, children }: { locale: Locale; children: ReactNode }) {
+export const LocaleProvider = ({ locale, children }: { locale: Locale; children: ReactNode }) => {
   return <LocaleContext value={locale}>{children}</LocaleContext>;
-}
+};
 
 export function useLocale(): Locale {
   const locale = useContext(LocaleContext);

@@ -1,7 +1,7 @@
 import { clients } from "@/content/shared";
 import { cn } from "@/lib/utils";
 
-export function ClientsBand({ label, className }: { label: string; className?: string }) {
+export const ClientsBand = ({ label, className }: { label: string; className?: string }) => {
   return (
     <div className={cn("mx-auto w-full max-w-7xl px-5 pb-9 md:px-8", className)}>
       <div className="flex flex-col gap-4 border-t border-border pt-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
@@ -14,4 +14,4 @@ export function ClientsBand({ label, className }: { label: string; className?: s
       </div>
     </div>
   );
-}
+};

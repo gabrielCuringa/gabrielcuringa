@@ -4,7 +4,7 @@ import type { Dictionary } from "@/i18n/types";
 
 const icons = [UserRound, Eye, FileCode2];
 
-export function MethodPrinciples({ principles }: { principles: Dictionary["method"]["principles"] }) {
+export const MethodPrinciples = ({ principles }: { principles: Dictionary["method"]["principles"] }) => {
   return (
     <ul className="grid gap-4 sm:grid-cols-3">
       {principles.map((principle, index) => {
@@ -23,4 +23,4 @@ export function MethodPrinciples({ principles }: { principles: Dictionary["metho
       })}
     </ul>
   );
-}
+};

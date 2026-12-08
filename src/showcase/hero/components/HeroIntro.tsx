@@ -8,13 +8,13 @@ const enter =
   "animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700 ease-out motion-reduce:animate-none";
 
 /** Centred hero: who I am, the slogan, one sentence and the two ways in. */
-export function HeroIntro({
+export const HeroIntro = ({
   hero,
   className,
 }: {
   hero: Dictionary["hero"];
   className?: string;
-}) {
+}) => {
   return (
     <div
       className={cn(
@@ -58,8 +58,8 @@ export function HeroIntro({
         )}
       >
         <PrimaryButton href="#contact">{hero.cta}</PrimaryButton>
-        <SecondaryButton href="#realisations">{hero.secondary}</SecondaryButton>
+        <SecondaryButton href="#services">{hero.secondary}</SecondaryButton>
       </div>
     </div>
   );
-}
+};

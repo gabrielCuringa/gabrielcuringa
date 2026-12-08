@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
  * Device mockups placed by percentage on a clipped stage. The stage's own classes set its
  * shape and background; `maxWidth` is its widest rendered width, used to pick image sizes.
  */
-export function MockupStage({
+export const MockupStage = ({
   mockups,
   maxWidth,
   alt,
@@ -19,7 +19,7 @@ export function MockupStage({
   alt: string;
   className?: string;
   itemClassName?: (index: number) => string | undefined;
-}) {
+}) => {
   return (
     <div role="img" aria-label={alt} className={cn("relative overflow-hidden", className)}>
       {mockups.map(({ src, width, height, left, top, size }, index) => (
@@ -36,4 +36,4 @@ export function MockupStage({
       ))}
     </div>
   );
-}
+};

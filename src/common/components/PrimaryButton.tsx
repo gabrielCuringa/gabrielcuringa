@@ -5,7 +5,7 @@ import { LocaleLink } from "@/i18n/LocaleLink";
 import { cn } from "@/lib/utils";
 
 /** The main action of a block: ink fill, comma corner, icon nudging right on hover. One per block. */
-export function PrimaryButton({
+export const PrimaryButton = ({
   href,
   children,
   icon: Icon = ArrowRight,
@@ -17,7 +17,7 @@ export function PrimaryButton({
   /** Trailing icon; `null` for none. */
   icon?: LucideIcon | null;
   className?: string;
-}) {
+}) => {
   return (
     <LocaleLink
       href={href}
@@ -28,7 +28,12 @@ export function PrimaryButton({
       )}
     >
       {children}
-      {Icon && <Icon className="size-[18px] transition-transform duration-300 group-hover:translate-x-1" aria-hidden />}
+      {Icon && (
+        <Icon
+          className="size-[18px] transition-transform duration-300 group-hover:translate-x-1"
+          aria-hidden
+        />
+      )}
     </LocaleLink>
   );
-}
+};

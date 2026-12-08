@@ -54,6 +54,7 @@ public/realisations/   device mockups (transparent PNGs with frame and shadow)
 
 ## Conventions
 
+- Components are arrow functions in a `const` (`export const Header = (…) => {…};`); Next.js special files declare the `const` then `export default` it. Hooks, helpers and Next.js functions (`generateMetadata`, `proxy`) stay `function` declarations.
 - Server components by default. Add `"use client"` only for state, effects or event handlers, and keep that component small (e.g. `ServicesShowcase`, `Carousel`, `Reveal`).
 - A section component composes; its parts go in the section's `components/` folder. Anything used by two sections moves to `src/common/components`.
 - Brand-specific data (positions, ids, order) goes in `content/shared.ts`, not in components.

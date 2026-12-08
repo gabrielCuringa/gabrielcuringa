@@ -30,7 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
-export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
+const RootLayout = async ({ children }: LayoutProps<"/[lang]">) => {
   const locale = await getLocale();
   return (
     <html
@@ -42,4 +42,6 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       </body>
     </html>
   );
-}
+};
+
+export default RootLayout;

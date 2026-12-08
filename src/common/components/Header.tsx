@@ -8,13 +8,13 @@ import { cn } from "@/lib/utils";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { LogoAnimation } from "./LogoAnimation";
 
-export function Header({
+export const Header = ({
   nav,
   tagline,
 }: {
   nav: Dictionary["nav"];
   tagline: string;
-}) {
+}) => {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -77,4 +77,4 @@ export function Header({
       </div>
     </header>
   );
-}
+};

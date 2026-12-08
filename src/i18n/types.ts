@@ -1,11 +1,11 @@
 export type ProjectId = "vancelian" | "pro-btp" | "oscaro-power" | "cgsi" | "pote-match";
 
-/** A service in the services list; selecting it swaps the section copy for its detail. */
+/** A service card; selecting it shows its detail below the cards. */
 export type Prestation = {
   title: string;
-  /** One line under the title in the list. */
+  /** One line under the title on the card. */
   summary: string;
-  /** Replaces the hero lead when the service is selected. */
+  /** Pitch at the top of the service detail. */
   lead: string;
   benefits: string[];
 };
@@ -34,11 +34,9 @@ export type Dictionary = {
   services: {
     kicker: string;
     title: string;
-    /** Shown under the title while no service is selected. */
     lead: string;
+    /** Accessible name of the row of service cards. */
     listLabel: string;
-    /** "{current}" and "{total}" are replaced at render time. */
-    position: string;
     agile: string;
     items: Prestation[];
   };

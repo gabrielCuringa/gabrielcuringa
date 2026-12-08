@@ -24,7 +24,7 @@ export type CarouselLabels = {
  * Full-width, scroll-snapping carousel: one slide in view, reachable by tabs, arrow buttons,
  * arrow keys, swipe or trackpad.
  */
-export function Carousel({
+export const Carousel = ({
   slides,
   labels,
   tabs = true,
@@ -41,7 +41,7 @@ export function Carousel({
   /** Wrap from the last slide to the first and back. */
   loop?: boolean;
   className?: string;
-}) {
+}) => {
   const baseId = useId();
   const trackRef = useRef<HTMLUListElement>(null);
   const [active, setActive] = useState(0);
@@ -162,4 +162,4 @@ export function Carousel({
       </ul>
     </div>
   );
-}
+};

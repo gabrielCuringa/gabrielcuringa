@@ -3,7 +3,7 @@ import { Reveal } from "@/common/components/Reveal";
 import type { Dictionary } from "@/i18n/types";
 import { ContactLinks } from "./components/ContactLinks";
 
-export function ContactSection({ contact }: { contact: Dictionary["contact"] }) {
+export const ContactSection = ({ contact }: { contact: Dictionary["contact"] }) => {
   return (
     <section id="contact" aria-labelledby="contact-title" className="screen-section flex flex-col">
       <div className="flex flex-1 flex-col bg-surface-dark">
@@ -14,7 +14,7 @@ export function ContactSection({ contact }: { contact: Dictionary["contact"] }) 
               <div className="flex flex-col gap-3">
                 <h2
                   id="contact-title"
-                  className="max-w-xl font-heading text-4xl font-semibold tracking-heading text-balance text-white md:text-6xl"
+                  className="max-w-xl font-heading font-semibold tracking-heading text-balance text-white"
                 >
                   {contact.title}
                 </h2>
@@ -28,4 +28,4 @@ export function ContactSection({ contact }: { contact: Dictionary["contact"] }) 
       </div>
     </section>
   );
-}
+};

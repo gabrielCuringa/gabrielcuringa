@@ -1,7 +1,7 @@
 import { PrimaryButton } from "@/common/components/PrimaryButton";
 import { getDictionary } from "@/i18n/get-dictionary";
 
-export default async function NotFound() {
+const NotFound = async () => {
   const dict = await getDictionary();
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-6 px-6 py-24 text-center">
@@ -12,4 +12,6 @@ export default async function NotFound() {
       </PrimaryButton>
     </main>
   );
-}
+};
+
+export default NotFound;
