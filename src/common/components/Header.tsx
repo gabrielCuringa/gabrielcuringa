@@ -33,6 +33,7 @@ export const Header = ({
     services: nav.services,
     methode: nav.method,
     realisations: nav.projects,
+    competences: nav.skills,
   };
 
   return (

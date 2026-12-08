@@ -6,6 +6,7 @@ import { HeroSection } from "@/app/[lang]/_showcase/hero/HeroSection";
 import { MethodSection } from "@/app/[lang]/_showcase/method/MethodSection";
 import { RealisationsSection } from "@/app/[lang]/_showcase/realisations/RealisationsSection";
 import { ServicesSection } from "@/app/[lang]/_showcase/services/ServicesSection";
+import { SkillsSection } from "@/app/[lang]/_showcase/skills/SkillsSection";
 
 const Home = async () => {
   const dict = await getDictionary();
@@ -18,6 +19,7 @@ const Home = async () => {
         <ServicesSection services={dict.services} />
         <MethodSection method={dict.method} />
         <RealisationsSection projects={dict.projects} />
+        <SkillsSection skills={dict.skills} />
         <ContactSection contact={dict.contact} />
       </main>
     </ActiveSectionProvider>

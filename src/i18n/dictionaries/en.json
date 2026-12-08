@@ -9,6 +9,7 @@
     "services": "Services",
     "method": "Method",
     "projects": "Work",
+    "skills": "Compétences",
     "contact": "Get in touch",
     "language": "Language"
   },
@@ -229,6 +230,32 @@
         "domain": "Sport",
         "context": "Bring games, predictions and rewards to fans, and show clubs how engaged their community is.",
         "contribution": "New features in the fan app and in the clubs’ dashboard."
+      }
+    }
+  },
+  "skills": {
+    "title": "Compétences techniques",
+    "lead": "**Développeur full stack, plus de 8 ans d’expérience**, pour des **missions courtes ou longues**, en Corse ou à distance.",
+    "techLabel": "Technologies {group}",
+    "coreLegend": "Stack principale",
+    "items": {
+      "frontend": {
+        "title": "Front-end"
+      },
+      "mobile": {
+        "title": "Mobile"
+      },
+      "backend": {
+        "title": "Back-end"
+      },
+      "architecture": {
+        "title": "Architecture"
+      },
+      "quality": {
+        "title": "Qualité et CI/CD"
+      },
+      "cloud": {
+        "title": "Cloud et outils"
       }
     }
   },

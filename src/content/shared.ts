@@ -1,5 +1,11 @@
-import { CodeXml, Plug, ScanSearch, Wrench, type LucideIcon } from "lucide-react";
-import type { ProjectId } from "@/i18n/types";
+import {
+  CodeXml,
+  Plug,
+  ScanSearch,
+  Wrench,
+  type LucideIcon,
+} from "lucide-react";
+import type { ProjectId, SkillGroupId } from "@/i18n/types";
 
 export const contact = {
   email: "gabriel@curinga.corsica",
@@ -14,7 +20,7 @@ export const contact = {
 export const prestationIcons: LucideIcon[] = [CodeXml, Wrench, Plug, ScanSearch];
 
 /** Sections linked from the header's navigation, in menu order (their `section` ids). */
-export const navSections = ["services", "methode", "realisations"] as const;
+export const navSections = ["services", "methode", "realisations", "competences"] as const;
 export type NavSection = (typeof navSections)[number];
 
 /** A device mockup (transparent PNG with frame and shadow), placed in the project card. */
@@ -91,3 +97,61 @@ export const projectVisuals: ProjectVisual[] = [
   },
 ];
 
+
+/**
+ * Skills section, in display order: each group's technologies (names, not translated) and,
+ * among them, the main stack (`core`), drawn in ink.
+ */
+export const skillGroups: { id: SkillGroupId; tech: string[]; core: string[] }[] = [
+  {
+    id: "frontend",
+    tech: ["TypeScript", "JavaScript", "React", "Next.js", "Tailwind CSS", "HTML5", "CSS3", "Angular"],
+    core: ["TypeScript", "React", "Next.js"],
+  },
+  {
+    id: "mobile",
+    tech: ["Flutter", "Swift", "Kotlin", "Java", "Gradle", "CocoaPods"],
+    core: ["Flutter"],
+  },
+  {
+    id: "backend",
+    tech: ["Node.js", "Nest.js", "API REST", "SQL", "PostgreSQL", "MongoDB"],
+    core: ["Nest.js", "SQL", "PostgreSQL"],
+  },
+  {
+    id: "architecture",
+    tech: [
+      "Clean Architecture",
+      "Domain-Driven Design",
+      "Event-Driven",
+      "Microservices",
+      "RabbitMQ",
+      "Monorepo (pnpm, Turbopack, melos)",
+      "TanStack Query",
+      "BLoC",
+      "SSE",
+    ],
+    core: ["Clean Architecture", "Domain-Driven Design"],
+  },
+  {
+    id: "quality",
+    tech: [
+      "Playwright",
+      "Jest",
+      "Vitest",
+      "Patrol",
+      "GitHub Actions",
+      "Bitbucket Pipelines",
+      "Fastlane",
+      "Sentry",
+      "Datadog",
+      "Sonar",
+    ],
+    core: [],
+  },
+  {
+    id: "cloud",
+    tech: ["AWS", "Google Cloud Platform", "Docker", "Firebase", "Claude Code", "pen.dev"],
+    core: ["Claude Code"],
+  },
+];
