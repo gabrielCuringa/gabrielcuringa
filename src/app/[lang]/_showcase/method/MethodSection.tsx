@@ -11,7 +11,7 @@ export const MethodSection = ({ method }: { method: Dictionary["method"] }) => {
         <Reveal>
           <SectionHeader id="methode-title" title={method.title} description={method.intro} />
         </Reveal>
-        <ol className="grid gap-x-4 gap-y-4 sm:grid-cols-2 lg:grid-cols-5">
+        <ol className="grid gap-x-4 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
           {method.steps.map((step, index) => (
             <MethodStep key={step.title} step={step} index={index} deliverableLabel={method.deliverableLabel} />
           ))}

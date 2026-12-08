@@ -202,7 +202,7 @@ A near-monochrome palette: ink, white and a cool grey family. The client screens
 - **Alignment:** text is left-aligned. The hero is the one centred composition.
 - **Spacing:** Tailwind's 4px scale. Related items sit 8 to 12px apart, blocks 32px, columns 64px.
 - **Page rhythm:** the page is light from the hero to the projects. The dark contact panel closes it.
-- **Numbering:** only for real sequences, such as method steps and slide position. Borders appear only to separate content.
+- **Numbering:** only for real sequences, such as method steps and slide position. A method step's number is a plain digit (no leading zero) in a 32px Deep Black chip with the comma corner, the same family as the icon chips; it is decorative, the `<ol>` carries the order. Borders appear only to separate content.
 
 ## Elevation & Depth
 

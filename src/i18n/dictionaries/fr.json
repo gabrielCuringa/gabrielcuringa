@@ -121,53 +121,47 @@
     ]
   },
   "method": {
-    "title": "Une méthode agile, des étapes claires",
-    "intro": "Chaque étape se termine par un **livrable concret** que vous validez. Vous voyez votre application avancer, et vous **gardez la main** sur les priorités.",
+    "title": "Un projet qui avance étape par étape",
+    "intro": "Chaque étape se termine par **un résultat concret** que vous validez avant de passer à la suite. Vous voyez votre application prendre forme et vous **décidez des priorités**.",
     "deliverableLabel": "Livrable",
     "steps": [
       {
-        "title": "Cadrage",
-        "description": "Atelier de découverte : vos objectifs, vos utilisateurs, vos contraintes.",
-        "deliverable": "Périmètre fonctionnel et devis",
-        "duration": "1 à 2 semaines"
+        "title": "Comprendre votre besoin",
+        "description": "Un échange pour cerner vos objectifs, vos utilisateurs et vos contraintes.",
+        "deliverable": "Une description claire du projet et un devis",
+        "duration": "1 à 2 semaines"
       },
       {
-        "title": "Conception",
-        "description": "Parcours utilisateurs et maquettes interactives, testés avant d’écrire une ligne de code.",
-        "deliverable": "Maquettes validées et backlog priorisé",
-        "duration": "2 à 4 semaines"
+        "title": "Concevoir et développer",
+        "description": "Par cycles courts, chaque partie de l’application est dessinée, développée, puis présentée pour que vous l’essayiez. Vos retours orientent le cycle suivant.",
+        "deliverable": "Une version à tester à chaque cycle",
+        "duration": "Cycles de 2 semaines"
       },
       {
-        "title": "Développement",
-        "description": "Cycles courts conclus par une démonstration et une version de test.",
-        "deliverable": "Une version utilisable à chaque cycle",
-        "duration": "Cycles de 2 semaines"
+        "title": "Mettre en ligne",
+        "description": "Derniers tests, publication sur l’App Store et Google Play, et mise en service.",
+        "deliverable": "Votre application disponible et documentée",
+        "duration": "1 à 2 semaines"
       },
       {
-        "title": "Mise en ligne",
-        "description": "Tests, publication sur les stores et déploiement en production.",
-        "deliverable": "Application en ligne et documentation",
-        "duration": "1 à 2 semaines"
-      },
-      {
-        "title": "Suivi & évolution",
-        "description": "Maintenance, surveillance et nouvelles fonctionnalités selon vos retours.",
-        "deliverable": "Accompagnement dans la durée",
+        "title": "Faire vivre l’application",
+        "description": "Mises à jour, surveillance et nouvelles fonctionnalités, selon vos retours.",
+        "deliverable": "Un accompagnement dans la durée",
         "duration": "En continu"
       }
     ],
     "principles": [
       {
         "title": "Un seul interlocuteur",
-        "description": "Du premier échange à la maintenance."
+        "description": "La même personne, du premier échange à la maintenance."
       },
       {
-        "title": "Transparence",
-        "description": "Backlog partagé et démonstrations régulières."
+        "title": "Un projet visible",
+        "description": "Vous suivez l’avancement et essayez l’application régulièrement."
       },
       {
-        "title": "Code à vous",
-        "description": "Maintenable, documenté, et vous en êtes propriétaire."
+        "title": "Votre code vous appartient",
+        "description": "Il est documenté et peut être repris par d’autres développeurs."
       }
     ]
   },
