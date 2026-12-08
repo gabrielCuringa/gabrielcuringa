@@ -26,7 +26,7 @@
   },
   "services": {
     "title": "Développez votre activité",
-    "lead": "Quatre expertises pour **concevoir**, **connecter** et **faire durer** vos applications.",
+    "lead": "+8 années d'expertises pour **concevoir**, **connecter** et **pérenniser** vos applications.",
     "listLabel": "Prestations",
     "agile": "Méthodologie Agile : cycles courts et démonstration à chaque étape",
     "items": [
@@ -75,19 +75,23 @@
       {
         "title": "Intégration",
         "summary": "Connexion à vos outils, à vos solutions de paiement et à des assistants IA.",
-        "lead": "**Vos outils travaillent ensemble** : votre application se connecte à vos logiciels, à vos moyens de paiement et à des assistants d’intelligence artificielle.",
+        "lead": "**Vos outils travaillent ensemble** : votre application échange avec vos logiciels, encaisse vos paiements et s’appuie sur **l’IA pour automatiser vos tâches**.",
         "offers": [
           {
-            "title": "Outils de gestion",
-            "description": "Connexion à votre ERP, CRM ou logiciel de gestion, et synchronisation de vos données."
+            "title": "Connexion à vos logiciels",
+            "description": "Synchronisation avec votre ERP, votre CRM ou votre comptabilité, pour ne plus ressaisir vos données."
           },
           {
-            "title": "Paiement",
-            "description": "Paiement en ligne sécurisé et abonnements."
+            "title": "Paiement en ligne",
+            "description": "Paiement par carte, abonnements récurrents et factures envoyées automatiquement."
           },
           {
-            "title": "Intelligence artificielle",
-            "description": "Assistants IA pour automatiser vos tâches répétitives."
+            "title": "Fonctionnalités IA",
+            "description": "Recherche intelligente, résumé de documents ou assistant conversationnel, branchés sur les modèles d’IA existants."
+          },
+          {
+            "title": "Automatisation",
+            "description": "Des workflows qui enchaînent vos outils et l’IA pour traiter e‑mails, devis ou documents sans intervention manuelle."
           }
         ]
       },
