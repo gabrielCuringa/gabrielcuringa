@@ -33,44 +33,81 @@
       {
         "title": "Développement sur mesure",
         "summary": "Applications mobiles, web et logiciels métiers, conçus pour votre besoin.",
-        "lead": "**De l’idée à la mise en ligne**, je conçois et développe l’outil qu’il vous faut.",
-        "benefits": [
-          "Applications iOS, Android et web",
-          "Logiciels métiers, espaces clients et plateformes SaaS",
-          "Boutiques en ligne et configurateurs de produits",
-          "Publication sur les stores et mise en production"
+        "lead": "Vous apportez l’idée, **nous la construisons ensemble**, étape par étape, **jusqu’à la mise en ligne**.",
+        "offers": [
+          {
+            "title": "Présence en ligne",
+            "description": "Site vitrine ou boutique e-commerce, pour vous faire connaître et vendre en ligne."
+          },
+          {
+            "title": "Applications",
+            "description": "Applications mobiles iOS et Android, et applications web, au service de vos clients."
+          },
+          {
+            "title": "Productivité",
+            "description": "Logiciels métiers, back-offices et plateformes SaaS qui font gagner du temps à vos équipes."
+          }
         ]
       },
       {
         "title": "Maintenance et évolution",
         "summary": "Mises à jour, corrections et nouvelles fonctionnalités pour votre application en ligne.",
         "lead": "Votre application est en ligne : je la garde **à jour, sûre et performante**, et je la fais évoluer au rythme de votre activité, **même si elle a été développée par quelqu’un d’autre**.",
-        "benefits": [
-          "Mises à jour iOS, Android et correctifs de sécurité",
-          "Surveillance et suivi des performances",
-          "Nouvelles fonctionnalités selon vos retours",
-          "Reprise et modernisation progressive d’une application existante"
+        "offers": [
+          {
+            "title": "Sécurité et mises à jour",
+            "description": "Mises à jour iOS, Android et des dépendances, correctifs de sécurité."
+          },
+          {
+            "title": "Suivi",
+            "description": "Surveillance des erreurs et des performances, pour agir avant vos utilisateurs."
+          },
+          {
+            "title": "Évolutions",
+            "description": "Nouvelles fonctionnalités, selon vos retours et ceux de vos utilisateurs."
+          },
+          {
+            "title": "Refonte",
+            "description": "Refonte d’une application existante et modernisation progressive, sans tout réécrire."
+          }
         ]
       },
       {
         "title": "Intégration",
         "summary": "Connexion à vos outils, à vos solutions de paiement et à des assistants IA.",
         "lead": "**Vos outils travaillent ensemble** : je relie votre application à vos logiciels, à vos moyens de paiement et à des assistants d’intelligence artificielle.",
-        "benefits": [
-          "Connexion à votre logiciel de gestion, ERP ou CRM",
-          "Synchronisation de vos données entre vos outils",
-          "Paiement en ligne sécurisé",
-          "Assistants IA pour automatiser vos tâches"
+        "offers": [
+          {
+            "title": "Outils de gestion",
+            "description": "Connexion à votre ERP, CRM ou logiciel de gestion, et synchronisation de vos données."
+          },
+          {
+            "title": "Paiement",
+            "description": "Paiement en ligne sécurisé et abonnements."
+          },
+          {
+            "title": "Intelligence artificielle",
+            "description": "Assistants IA pour automatiser vos tâches répétitives."
+          }
         ]
       },
       {
         "title": "Audit",
         "summary": "Un diagnostic clair de votre application et une feuille de route pour l’améliorer.",
         "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? J’analyse **le code, l’architecture et l’expérience utilisateur**, et je vous remets des **recommandations priorisées**.",
-        "benefits": [
-          "Audit du code, de l’architecture et de la sécurité",
-          "Revue de l’ergonomie et des performances",
-          "Rapport et feuille de route priorisée"
+        "offers": [
+          {
+            "title": "Technique",
+            "description": "Code, architecture et sécurité : l’état réel de votre application."
+          },
+          {
+            "title": "Expérience",
+            "description": "Ergonomie et performances, du point de vue de vos utilisateurs."
+          },
+          {
+            "title": "Feuille de route",
+            "description": "Un rapport clair et des recommandations priorisées."
+          }
         ]
       }
     ]

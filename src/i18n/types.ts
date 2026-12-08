@@ -7,7 +7,8 @@ export type Prestation = {
   summary: string;
   /** Pitch at the top of the service detail; keywords marked with `**…**`. */
   lead: string;
-  benefits: string[];
+  /** The service's offer areas: a short name, then one sentence on what it covers. No `**…**` markers. */
+  offers: { title: string; description: string }[];
 };
 
 export type Dictionary = {

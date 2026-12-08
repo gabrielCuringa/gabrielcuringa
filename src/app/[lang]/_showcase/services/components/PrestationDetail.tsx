@@ -3,8 +3,9 @@ import { cn } from "cn";
 import { Highlighted } from "@/common/components/Highlighted";
 import type { Prestation } from "@/i18n/types";
 
-/** Rules of the benefits sheet start as the panel's text arrives, then follow each other by 60ms. */
-const ruleDelay = (index: number) => ({ "--rule-delay": `${120 + index * 60}ms` }) as CSSProperties;
+/** Rules of the offers sheet start as the panel's text arrives, then follow each other by 60ms. */
+const ruleDelay = (index: number) =>
+  ({ "--rule-delay": `${120 + index * 60}ms` }) as CSSProperties;
 
 /**
  * A hairline on `before` (top) or `after` (bottom), drawn from its left end each time the panel
@@ -18,7 +19,8 @@ const rule = (side: "before" | "after") =>
 /**
  * The selected service, on the surface it shares with the cards. The selected card already names it, so
  * the name is only a heading for assistive tech; the pitch carries the voice, its `**…**` keywords in
- * ink, and what the client gets reads as a ruled spec sheet rather than a checklist.
+ * ink, across the panel; the offer areas below it read as a ruled spec sheet, a name then one sentence
+ * on what it covers, in rows on small screens and side by side on `lg`.
  * On selection the sheet's rules draw in one after the other under the words, like a page being ruled.
  */
 export const PrestationDetail = ({
@@ -27,25 +29,32 @@ export const PrestationDetail = ({
   prestation: Prestation;
 }) => {
   return (
-    <div className="grid gap-8 px-2 pt-6 pb-4 sm:px-2.5 sm:pt-8 sm:pb-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:gap-16 lg:pt-12 lg:pb-9">
+    <div className="flex flex-col gap-8 px-2 pt-6 pb-4 sm:px-2.5 sm:pt-8 sm:pb-6 lg:h-full lg:justify-between lg:gap-14 lg:pt-12 lg:pb-8">
       <h3 className="sr-only">{prestation.title}</h3>
-      <p className="max-w-[24ch] font-heading text-2xl leading-[1.15] font-medium tracking-heading text-balance text-ink-soft sm:text-[30px] xl:text-pitch">
+      <p className="max-w-[24ch] font-heading lg:max-w-[34ch] text-2xl leading-[1.15] font-medium tracking-heading text-balance text-ink-soft sm:text-[30px] xl:text-pitch">
         <Highlighted text={prestation.lead} />
       </p>
       <ul
-        style={ruleDelay(prestation.benefits.length)}
-        className={cn("relative self-start lg:mt-1.5", rule("after"))}
+        style={ruleDelay(prestation.offers.length)}
+        // Stacked rows below `lg`, closed by a bottom rule; on `lg` one column per offer area, so 3 or 4
+        // areas share the width and their top rules read as one line drawn in segments.
+        className={cn("relative grid lg:auto-cols-fr lg:grid-flow-col lg:gap-x-8 lg:after:hidden", rule("after"))}
       >
-        {prestation.benefits.map((benefit, index) => (
+        {prestation.offers.map((offer, index) => (
           <li
-            key={benefit}
+            key={offer.title}
             style={ruleDelay(index)}
-            className={cn(
-              "relative py-4 text-lg leading-snug font-semibold text-pretty text-ink sm:text-xl",
-              rule("before"),
-            )}
+            className={cn("relative flex flex-col gap-1 py-5 lg:gap-2 lg:pt-6 lg:pb-0", rule("before"))}
           >
-            {benefit}
+            <span className="text-lg leading-snug font-semibold text-ink sm:text-xl">
+              {offer.title}
+            </span>
+            {/* Empty until the locale is translated: the title then stands alone. */}
+            {offer.description && (
+              <span className="text-pretty text-ink-soft">
+                {offer.description}
+              </span>
+            )}
           </li>
         ))}
       </ul>

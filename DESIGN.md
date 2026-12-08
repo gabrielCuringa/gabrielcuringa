@@ -253,8 +253,8 @@ Tactile and crisp: a stylised physical button.
 The cards and the selected service's detail share one Very Light Grey surface (24px radius, comma corner), so the choice and its content read as a single object, like a segmented control and its page.
 - **Inset:** 6px. The card radius (18px) plus the inset equals the surface radius (24px), so the corners stay concentric.
 - **Detail:** no fill of its own (no card inside a card). Its text lines up with the cards' icon chips, 24 to 48px below them depending on the screen.
-- **Left column (6/11):** the pitch is the voice of the detail, in League Spartan medium at 24 to 34px, Slate Grey with its keywords in semibold ink, at most 24ch wide. The service name is not repeated: the selected card already shows it, so it stays a visually hidden `h3`.
-- **Right column (5/11):** what the client gets, as a ruled spec sheet: 18 to 20px semibold ink rows between hairlines (`border`), no bullets or check chips.
+- **Pitch:** across the top of the panel, at most 34ch on `lg` (24ch below), in League Spartan medium at 24 to 34px, Slate Grey with its keywords in semibold ink. The service name is not repeated: the selected card already shows it, so it stays a visually hidden `h3`.
+- **Offer areas:** a ruled spec sheet under the pitch, no bullets or check chips. Each area: its name in 18 to 20px semibold ink, then one sentence in Body Slate Grey. Below `lg` they are rows between hairlines (`border`); on `lg` they sit side by side in equal columns (3 or 4), each topped by its hairline, so the rules read as one line drawn in segments, pinned to the bottom of the panel so they fall at the same height on every service.
 - **Constant height:** every detail stays mounted in the same grid cell, so the surface always takes the height of the longest one and never resizes when the selection changes. Inactive details are `invisible`: out of sight, the tab order and the accessibility tree.
 - **Below:** the Agile methodology note, in Slate Grey label type with its icon.
 
@@ -268,7 +268,7 @@ Transparent device PNGs, with their own frame and shadow, placed by percentage o
 
 ### Motion
 - **Section entrances:** one orchestrated moment per section. The hero copy staggers in on load; later sections use `Reveal`, a single fade and 24px lift over 700 ms (ease-out) when the block first scrolls into view.
-- **Benefit rules:** when a service is selected, the hairlines of its benefits sheet draw in from the left (600 ms, ease-out-expo), one every 60 ms from 120 ms, under words that are already there. Reduced motion shows them drawn.
+- **Offer rules:** when a service is selected, the hairlines of its offers sheet draw in from the left (600 ms, ease-out-expo), one every 60 ms from 120 ms, under words that are already there. Reduced motion shows them drawn.
 - **Interaction feedback:** short (300 ms or less), except the service card's spring.
 - **Service change:** a crossfade in place. The old detail fades out in 150 ms (ease-out); the new one starts 75 ms later and settles in 450 ms (ease-out-expo, `cubic-bezier(0.16, 1, 0.3, 1)`), sliding 20px in from the side of the chosen card (12px vertically when the cards stack). Nothing around it moves.
 - **Reduced motion:** every animation has a fallback. Content appears in place, and cards switch colour without scaling, and the service detail crossfades without sliding.
