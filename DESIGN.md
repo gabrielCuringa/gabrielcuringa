@@ -240,6 +240,7 @@ Direct and solid: one strong action per block.
 
 ### Navigation
 - **Header:** sticky and 80px high, on a 90 % white blur. It carries the animated logo with its role line in Steel Grey, then the section links, the language switcher and the contact button.
+- **Section links:** Body size (16px) medium, Slate Grey, ink on hover. The link of the section in view turns bold ink, and that is its only mark; a hidden bold copy of the label reserves its width so nothing shifts. It carries `aria-current="location"`. The section in view comes from `ActiveSectionProvider` (React context), which watches the `<main>` sections; the linked ids are `navSections` in `content/shared.ts`.
 - **Mobile:** the section links are hidden below `lg`.
 
 ### Service Card (signature)

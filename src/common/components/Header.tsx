@@ -4,6 +4,9 @@ import { useEffect, useState } from "react";
 import { buttonVariants } from "@/common/components/ui/button";
 import type { Dictionary } from "@/i18n/types";
 import { LocaleLink } from "@/i18n/LocaleLink";
+import { navSections, type NavSection } from "@/content/shared";
+
+import { useActiveSection } from "./ActiveSectionProvider";
 
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { LogoAnimation } from "./LogoAnimation";
@@ -25,11 +28,12 @@ export const Header = ({
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const links = [
-    { hash: "#services", label: nav.services },
-    { hash: "#methode", label: nav.method },
-    { hash: "#realisations", label: nav.projects },
-  ];
+  const active = useActiveSection();
+  const labels: Record<NavSection, string> = {
+    services: nav.services,
+    methode: nav.method,
+    realisations: nav.projects,
+  };
 
   return (
     <header
@@ -51,17 +55,28 @@ export const Header = ({
         </LocaleLink>
         <div className="flex items-center gap-4 lg:gap-8">
           <nav aria-label={nav.primary} className="hidden lg:block">
-            <ul className="flex items-center gap-8">
-              {links.map((link) => (
-                <li key={link.hash}>
-                  <LocaleLink
-                    href={link.hash}
-                    className="text-sm font-medium text-ink-soft transition-colors hover:text-ink focus-visible:text-ink"
-                  >
-                    {link.label}
-                  </LocaleLink>
-                </li>
-              ))}
+            <ul className="flex items-center gap-7">
+              {navSections.map((id) => {
+                const current = id === active;
+                return (
+                  <li key={id}>
+                    <LocaleLink
+                      href={`#${id}`}
+                      aria-current={current ? "location" : undefined}
+                      data-label={labels[id]}
+                      className={cn(
+                        "flex flex-col items-center rounded-xs px-1 py-2 text-base outline-none transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                        // A hidden bold copy of the label reserves the bold width, so the menu does not
+                        // shift when the item of the section in view turns bold.
+                        "after:invisible after:h-0 after:overflow-hidden after:font-bold after:content-[attr(data-label)]",
+                        current ? "font-bold text-ink" : "font-medium text-ink-soft hover:text-ink",
+                      )}
+                    >
+                      {labels[id]}
+                    </LocaleLink>
+                  </li>
+                );
+              })}
             </ul>
           </nav>
           <LanguageSwitcher label={nav.language} />

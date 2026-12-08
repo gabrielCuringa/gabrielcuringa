@@ -13,6 +13,10 @@ export const contact = {
  */
 export const prestationIcons: LucideIcon[] = [CodeXml, Wrench, Plug, ScanSearch];
 
+/** Sections linked from the header's navigation, in menu order (their `section` ids). */
+export const navSections = ["services", "methode", "realisations"] as const;
+export type NavSection = (typeof navSections)[number];
+
 /** A device mockup (transparent PNG with frame and shadow), placed in the project card. */
 export type Mockup = {
   src: string;
