@@ -11,6 +11,9 @@ export const contact = {
   email: "gabriel@curinga.corsica",
   phone: "+33 6 35 52 47 62",
   phoneHref: "+33635524762",
+  linkedin: "https://www.linkedin.com/in/gabriel-curinga/",
+  /** Shown in place of the full URL. */
+  linkedinLabel: "linkedin.com/in/gabriel-curinga",
 };
 
 /**
