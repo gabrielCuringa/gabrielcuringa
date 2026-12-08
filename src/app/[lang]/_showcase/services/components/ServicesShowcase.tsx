@@ -2,9 +2,10 @@
 
 import { Tabs } from "@base-ui/react/tabs";
 import { cn } from "cn";
-import { Repeat } from "lucide-react";
+import { ArrowDown, Repeat } from "lucide-react";
 import { prestationIcons } from "@/content/shared";
 import type { Dictionary } from "@/i18n/types";
+import { LocaleLink } from "@/i18n/LocaleLink";
 import { ServiceCard } from "./ServiceCard";
 import { PrestationDetail } from "./PrestationDetail";
 
@@ -76,10 +77,23 @@ export const ServicesShowcase = ({
           ))}
         </div>
       </div>
-      <p className="flex items-center gap-2.5 text-sm font-semibold text-ink-soft">
-        <Repeat className="size-4 shrink-0" aria-hidden />
-        {services.agile}
-      </p>
+      {/* The agile promise in one line, leading to the method section right below for the details. */}
+      <LocaleLink
+        href="#methode"
+        className="group flex w-fit items-start gap-2.5 self-start rounded-xs text-sm font-semibold text-ink-soft outline-none transition-colors duration-300 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+      >
+        <Repeat className="mt-0.5 size-4 shrink-0" aria-hidden />
+        {/* The arrow follows the last word, so it stays next to the text when the line wraps. */}
+        <span className="text-pretty">
+          <span className="underline decoration-border decoration-[1.5px] underline-offset-[5px] transition-colors duration-300 group-hover:decoration-ink">
+            {services.agile}
+          </span>
+          <ArrowDown
+            className="ml-1.5 inline size-4 align-[-3px] transition-transform duration-300 group-hover:translate-y-0.5 motion-reduce:group-hover:translate-y-0"
+            aria-hidden
+          />
+        </span>
+      </LocaleLink>
     </Tabs.Root>
   );
 };
