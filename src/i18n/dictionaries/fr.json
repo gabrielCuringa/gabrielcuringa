@@ -9,7 +9,7 @@
     "services": "Services",
     "method": "Méthode",
     "projects": "Réalisations",
-    "contact": "Me contacter",
+    "contact": "Contact",
     "language": "Langue"
   },
   "brand": {
@@ -19,15 +19,15 @@
     "kicker": "Ingénieur logiciel indépendant",
     "status": "Corse et à distance",
     "title": "Concevoir, développer, accompagner.",
-    "lead": "Je conçois des solutions fiables et maintenables au service des besoins métier et des utilisateurs.",
+    "lead": "Des solutions fiables et maintenables, au service de votre métier et de vos utilisateurs.",
     "cta": "Parlons de votre projet",
-    "secondary": "Mes prestations en détail",
-    "clientsLabel": "Ils m’ont fait confiance"
+    "secondary": "Les prestations en détail",
+    "clientsLabel": "Références"
   },
   "services": {
     "title": "Développez votre activité",
     "lead": "Quatre expertises pour **concevoir**, **connecter** et **faire durer** vos applications.",
-    "listLabel": "Mes prestations",
+    "listLabel": "Prestations",
     "agile": "Méthodologie Agile : cycles courts et démonstration à chaque étape",
     "items": [
       {
@@ -52,30 +52,30 @@
       {
         "title": "Maintenance et évolution",
         "summary": "Mises à jour, corrections et nouvelles fonctionnalités pour votre application en ligne.",
-        "lead": "Votre application est en ligne : je la garde **à jour, sûre et performante**, et je la fais évoluer au rythme de votre activité, **même si elle a été développée par quelqu’un d’autre**.",
+        "lead": "Votre application reste **à jour, sûre et performante**, et évolue avec votre activité, **qu’elle ait été développée ici ou ailleurs**.",
         "offers": [
           {
-            "title": "Sécurité et mises à jour",
-            "description": "Mises à jour iOS, Android et des dépendances, correctifs de sécurité."
+            "title": "Maintenance préventive",
+            "description": "Mises à jour de sécurité et surveillance des erreurs et des performances, pour anticiper les problèmes."
           },
           {
-            "title": "Suivi",
-            "description": "Surveillance des erreurs et des performances, pour agir avant vos utilisateurs."
+            "title": "Maintenance évolutive",
+            "description": "Nouvelles fonctionnalités et améliorations, selon vos retours et ceux de vos utilisateurs."
           },
           {
-            "title": "Évolutions",
-            "description": "Nouvelles fonctionnalités, selon vos retours et ceux de vos utilisateurs."
+            "title": "Maintenance adaptative",
+            "description": "Montées de version des frameworks, d’iOS et d’Android, pour que votre application reste compatible."
           },
           {
-            "title": "Refonte",
-            "description": "Refonte d’une application existante et modernisation progressive, sans tout réécrire."
+            "title": "Maintenance corrective",
+            "description": "Diagnostic et correction des bugs, remise en service en cas de panne."
           }
         ]
       },
       {
         "title": "Intégration",
         "summary": "Connexion à vos outils, à vos solutions de paiement et à des assistants IA.",
-        "lead": "**Vos outils travaillent ensemble** : je relie votre application à vos logiciels, à vos moyens de paiement et à des assistants d’intelligence artificielle.",
+        "lead": "**Vos outils travaillent ensemble** : votre application se connecte à vos logiciels, à vos moyens de paiement et à des assistants d’intelligence artificielle.",
         "offers": [
           {
             "title": "Outils de gestion",
@@ -94,7 +94,7 @@
       {
         "title": "Audit",
         "summary": "Un diagnostic clair de votre application et une feuille de route pour l’améliorer.",
-        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? J’analyse **le code, l’architecture et l’expérience utilisateur**, et je vous remets des **recommandations priorisées**.",
+        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? L’audit passe en revue **le code, l’architecture et l’expérience utilisateur**, et débouche sur des **recommandations priorisées**.",
         "offers": [
           {
             "title": "Technique",
@@ -171,7 +171,7 @@
     "previous": "Réalisation précédente",
     "next": "Réalisation suivante",
     "contextLabel": "Le besoin",
-    "contributionLabel": "Ma contribution",
+    "contributionLabel": "Contribution",
     "items": {
       "vancelian": {
         "client": "Vancelian",
