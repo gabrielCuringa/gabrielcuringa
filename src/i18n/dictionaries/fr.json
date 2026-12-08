@@ -98,19 +98,23 @@
       {
         "title": "Audit",
         "summary": "Un diagnostic clair de votre application et une feuille de route pour l’améliorer.",
-        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? L’audit passe en revue **le code, l’architecture et l’expérience utilisateur**, et débouche sur des **recommandations priorisées**.",
+        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? L’audit passe en revue **le code, l’architecture et la sécurité**, et vous livre des **recommandations priorisées**.",
         "offers": [
           {
-            "title": "Technique",
-            "description": "Code, architecture et sécurité : l’état réel de votre application."
+            "title": "Code et architecture",
+            "description": "Qualité du code, dette technique, dépendances obsolètes et choix d’architecture."
           },
           {
-            "title": "Expérience",
-            "description": "Ergonomie et performances, du point de vue de vos utilisateurs."
+            "title": "Sécurité",
+            "description": "Failles connues, gestion des accès et protection des données sensibles."
+          },
+          {
+            "title": "Performances",
+            "description": "Temps de réponse, consommation des ressources et coûts d’hébergement."
           },
           {
             "title": "Feuille de route",
-            "description": "Un rapport clair et des recommandations priorisées."
+            "description": "Un rapport clair et des recommandations priorisées, pour savoir quoi corriger en premier."
           }
         ]
       }
