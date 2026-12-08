@@ -1,3 +1,4 @@
+import { CodeXml, Plug, ScanSearch, Wrench, type LucideIcon } from "lucide-react";
 import type { ProjectId } from "@/i18n/types";
 
 export const contact = {
@@ -5,6 +6,12 @@ export const contact = {
   phone: "+33 6 35 52 47 62",
   phoneHref: "+33635524762",
 };
+
+/**
+ * Icon of each service card, in the order of `services.items`.
+ * TODO: key the services by id (like `projects.items`) once en and co have the four categories.
+ */
+export const prestationIcons: LucideIcon[] = [CodeXml, Wrench, Plug, ScanSearch];
 
 /** A device mockup (transparent PNG with frame and shadow), placed in the project card. */
 export type Mockup = {

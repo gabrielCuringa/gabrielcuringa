@@ -2,30 +2,44 @@
 
 import { Tabs } from "@base-ui/react/tabs";
 import { Repeat } from "lucide-react";
+import { prestationIcons } from "@/content/shared";
 import type { Dictionary } from "@/i18n/types";
 import { PrestationCard } from "./PrestationCard";
 import { PrestationDetail } from "./PrestationDetail";
 
 /**
- * The services as tabs: a centred row of cards, the selected service's detail below.
+ * The services as tabs: a centred, wrapping row of compact cards, the selected service's detail below.
  * The first service is selected on load; Base UI handles roles, arrow keys and focus,
  * and arrow keys select as they move (the detail is light enough to swap on focus).
  * Inactive panels are unmounted, so the detail's entrance animation replays on each change.
  */
-export const ServicesShowcase = ({ services }: { services: Dictionary["services"] }) => {
+export const ServicesShowcase = ({
+  services,
+}: {
+  services: Dictionary["services"];
+}) => {
   return (
-    <Tabs.Root defaultValue={0} className="flex flex-col gap-12 lg:gap-16">
+    <Tabs.Root defaultValue={0} className="flex flex-col gap-8">
       <Tabs.List
         activateOnFocus
         aria-label={services.listLabel}
-        className="mx-auto grid w-full grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4"
+        className="flex flex-wrap gap-3"
       >
         {services.items.map((prestation, index) => (
-          <PrestationCard key={prestation.title} value={index} prestation={prestation} />
+          <PrestationCard
+            key={prestation.title}
+            value={index}
+            prestation={prestation}
+            icon={prestationIcons[index]}
+          />
         ))}
       </Tabs.List>
       {services.items.map((prestation, index) => (
-        <Tabs.Panel key={prestation.title} value={index} className="outline-none">
+        <Tabs.Panel
+          key={prestation.title}
+          value={index}
+          className="outline-none"
+        >
           <PrestationDetail prestation={prestation} />
         </Tabs.Panel>
       ))}

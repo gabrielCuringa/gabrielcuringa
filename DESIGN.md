@@ -94,7 +94,7 @@ No drop shadows on UI. Depth comes from the dark/light contrast and from the moc
 | `SecondaryButton` | `common/components` | Text button for the alternative action: `ink` text, `border`-coloured underline that turns `ink` on hover; same height as the primary |
 | `Logo`, `Semicolon` | `common/components/Brand` | The semicolon can be reused as a brand mark inside compositions |
 | `LogoAnimation` | `common/components` | Typing intro, then an idle hop every 10 s |
-| `PrestationCard` | `showcase/services` | Selectable card (Base UI tab): `surface` at rest, `ink` with comma corner when selected; its detail shows below the row |
+| `PrestationCard` | `showcase/services` | Compact selectable card (Base UI tab): icon chip + name in a centred, wrapping row; `surface` at rest, `ink` with comma corner when selected; its detail shows below the row |
 | `Carousel` | `common/components` | Tabs, counter, arrows, swipe; off-screen slides are `inert` |
 | `MockupStage` | `common/components` | Percentage-placed device mockups |
 | `Reveal` | `common/components` | One fade-and-lift when a block first scrolls into view |
