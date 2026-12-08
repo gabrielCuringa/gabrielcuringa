@@ -16,7 +16,7 @@ export const MethodPrinciples = ({ principles }: { principles: Dictionary["metho
             </span>
             <div>
               <p className="font-heading text-base font-semibold text-ink">{principle.title}</p>
-              <p className="text-sm text-ink-soft">{principle.description}</p>
+              <p className="text-base text-pretty text-ink-soft">{principle.description}</p>
             </div>
           </Reveal>
         );
