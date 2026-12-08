@@ -34,6 +34,7 @@ export type Dictionary = {
   services: {
     kicker: string;
     title: string;
+    /** Section header description; keywords marked with `**…**`. */
     lead: string;
     /** Accessible name of the row of service cards. */
     listLabel: string;
@@ -43,6 +44,7 @@ export type Dictionary = {
   method: {
     kicker: string;
     title: string;
+    /** Section header description; keywords marked with `**…**`. */
     intro: string;
     deliverableLabel: string;
     steps: { title: string; description: string; deliverable: string; duration: string }[];
@@ -51,6 +53,8 @@ export type Dictionary = {
   projects: {
     kicker: string;
     title: string;
+    /** Section header description; keywords marked with `**…**`. */
+    lead: string;
     carouselLabel: string;
     /** "{current}" and "{total}" are replaced at render time. */
     slideLabel: string;

@@ -138,6 +138,7 @@
   "projects": {
     "kicker": "Work",
     "title": "Applications people use every day",
+    "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
     "carouselLabel": "Projects",
     "slideLabel": "{current} of {total}",
     "previous": "Previous project",

@@ -19,7 +19,12 @@ export const RealisationsSection = ({ projects }: { projects: Dictionary["projec
     <section id="realisations" aria-labelledby="realisations-title" className="screen-section flex flex-col justify-center">
       <div className="mx-auto flex w-full max-w-7xl flex-col gap-8 px-5 py-20 md:px-8">
         <Reveal>
-          <SectionHeader id="realisations-title" kicker={projects.kicker} title={projects.title} />
+          <SectionHeader
+            id="realisations-title"
+            kicker={projects.kicker}
+            title={projects.title}
+            description={projects.lead}
+          />
         </Reveal>
         <Reveal delay={1}>
           <Carousel

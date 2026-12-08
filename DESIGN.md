@@ -94,7 +94,7 @@ No drop shadows on UI. Depth comes from the dark/light contrast and from the moc
 | `SecondaryButton` | `common/components` | Text button for the alternative action: `ink` text, `border`-coloured underline that turns `ink` on hover; same height as the primary |
 | `Logo`, `Semicolon` | `common/components/Brand` | The semicolon can be reused as a brand mark inside compositions |
 | `LogoAnimation` | `common/components` | Typing intro, then an idle hop every 10 s |
-| `PrestationCard` | `showcase/services` | Compact selectable card (Base UI tab): icon chip + name in a centred, wrapping row; `surface` at rest, `ink` with comma corner when selected; its detail shows below the row |
+| `ServiceCard` | `showcase/services` | Compact selectable card (Base UI tab): icon chip + name in a centred, wrapping row; `surface` at rest, `ink` with comma corner when selected; its detail shows below the row |
 | `Carousel` | `common/components` | Tabs, counter, arrows, swipe; off-screen slides are `inert` |
 | `MockupStage` | `common/components` | Percentage-placed device mockups |
 | `Reveal` | `common/components` | One fade-and-lift when a block first scrolls into view |
@@ -105,6 +105,7 @@ No drop shadows on UI. Depth comes from the dark/light contrast and from the moc
 - One orchestrated moment per section: the hero load sequence (copy, then the visual's parts in a stagger), `Reveal` for later sections. Do not animate every card.
 - Use `tw-animate-css` classes (`animate-in fade-in slide-in-from-bottom-*`, `fill-mode-both`, `delay-*`), 500 to 1000 ms, `ease-out`.
 - Interaction feedback is welcome and short (≤ 300 ms): hover colour, an arrow nudging, a selected row.
+- Physical buttons (service cards): pressed, the card sinks to 95 % in 100 ms; released, it is selected, its colours switch in 150 ms and it springs back with `ease-spring` (350 ms, slight overshoot). Selection happens on release, never on press or focus.
 - Every animation has a reduced-motion fallback (`motion-reduce:animate-none`, or the `prefers-reduced-motion` block in `globals.css`).
 
 ## Accessibility floor

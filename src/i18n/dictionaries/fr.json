@@ -27,6 +27,7 @@
   "services": {
     "kicker": "Des applications fiables, durables et évolutives",
     "title": "Développez votre activité",
+    "lead": "Quatre expertises pour **concevoir**, **connecter** et **faire durer** vos applications.",
     "listLabel": "Mes prestations",
     "agile": "Méthodologie Agile : cycles courts et démonstration à chaque étape",
     "items": [
@@ -78,7 +79,7 @@
   "method": {
     "kicker": "Méthode",
     "title": "Une méthode agile, des étapes claires",
-    "intro": "Chaque étape se termine par un livrable concret que vous validez. Vous voyez votre application avancer, et vous gardez la main sur les priorités.",
+    "intro": "Chaque étape se termine par un **livrable concret** que vous validez. Vous voyez votre application avancer, et vous **gardez la main** sur les priorités.",
     "deliverableLabel": "Livrable",
     "steps": [
       {
@@ -130,6 +131,7 @@
   "projects": {
     "kicker": "Réalisations",
     "title": "Des applications utilisées au quotidien",
+    "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
     "carouselLabel": "Réalisations",
     "slideLabel": "{current} sur {total}",
     "previous": "Réalisation précédente",
