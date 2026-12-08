@@ -14,10 +14,9 @@ export const ServicesSection = ({
       aria-labelledby="services-title"
       className="screen-section flex flex-col"
     >
-      <Reveal className="mx-auto my-auto flex w-full max-w-7xl flex-col gap-8 md:gap-16 px-5 py-20 md:px-8">
+      <Reveal className="mx-auto my-auto flex w-full max-w-7xl flex-col gap-8 px-5 py-20 md:px-8">
         <SectionHeader
           id="services-title"
-          kicker={services.kicker}
           title={services.title}
           description={services.lead}
         />

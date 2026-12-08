@@ -5,9 +5,10 @@ export type Prestation = {
   title: string;
   /** One line under the title on the card. */
   summary: string;
-  /** Pitch at the top of the service detail. */
+  /** Pitch at the top of the service detail; keywords marked with `**…**`. */
   lead: string;
-  benefits: string[];
+  /** The service's offer areas: a short name, then one sentence on what it covers. No `**…**` markers. */
+  offers: { title: string; description: string }[];
 };
 
 export type Dictionary = {
@@ -32,7 +33,6 @@ export type Dictionary = {
     clientsLabel: string;
   };
   services: {
-    kicker: string;
     title: string;
     /** Section header description; keywords marked with `**…**`. */
     lead: string;
@@ -42,7 +42,6 @@ export type Dictionary = {
     items: Prestation[];
   };
   method: {
-    kicker: string;
     title: string;
     /** Section header description; keywords marked with `**…**`. */
     intro: string;
@@ -51,7 +50,6 @@ export type Dictionary = {
     principles: { title: string; description: string }[];
   };
   projects: {
-    kicker: string;
     title: string;
     /** Section header description; keywords marked with `**…**`. */
     lead: string;

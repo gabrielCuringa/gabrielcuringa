@@ -1,6 +1,7 @@
 "use client";
 
 import { Tabs } from "@base-ui/react/tabs";
+import { cn } from "cn";
 import { Repeat } from "lucide-react";
 import { prestationIcons } from "@/content/shared";
 import type { Dictionary } from "@/i18n/types";
@@ -8,11 +9,27 @@ import { ServiceCard } from "./ServiceCard";
 import { PrestationDetail } from "./PrestationDetail";
 
 /**
- * The services as tabs: a centred, wrapping row of compact cards, the selected service's detail below.
+ * Entrance of the selected detail: a fade and a short slide from the side of the chosen card,
+ * decelerating (ease-out-expo), slightly after the old detail starts fading. Reduced motion keeps the fade.
+ */
+const enter = cn(
+  "not-data-hidden:animate-in not-data-hidden:fade-in not-data-hidden:fill-mode-both",
+  "not-data-hidden:delay-75 not-data-hidden:duration-450 not-data-hidden:ease-out-expo",
+  // Behind motion-safe: a motion-reduce reset would lose to the more specific data-attribute selector.
+  "motion-safe:data-[activation-direction=right]:slide-in-from-right-[20px] motion-safe:data-[activation-direction=left]:slide-in-from-left-[20px]",
+  "motion-safe:data-[activation-direction=down]:slide-in-from-bottom-[12px] motion-safe:data-[activation-direction=up]:slide-in-from-top-[12px]",
+);
+
+/**
+ * The services as tabs: the cards and the selected service's detail share one surface, so the choice
+ * and its content read as a single object. Cards are a 2×2 grid up to `lg`, then one row.
  * The first service is selected on load; Base UI handles roles, arrow keys and focus.
  * Selection happens on release (click, Enter or Space), not on focus: the cards behave like
  * physical buttons that sink while pressed and switch colour once let go.
- * Inactive panels are unmounted, so the detail's entrance animation replays on each change.
+ * Every panel stays mounted in the same grid cell, so the surface always takes the height of the
+ * tallest one and never resizes on a change; inactive panels are `invisible` (out of the tab order
+ * and the accessibility tree). On a change the old detail fades out fast and the new one arrives from
+ * the side of the chosen card (Base UI's `data-activation-direction`).
  */
 export const ServicesShowcase = ({
   services,
@@ -20,30 +37,46 @@ export const ServicesShowcase = ({
   services: Dictionary["services"];
 }) => {
   return (
-    <Tabs.Root defaultValue={0} className="flex flex-col gap-8">
-      <Tabs.List
-        aria-label={services.listLabel}
-        className="flex flex-wrap gap-3"
-      >
-        {services.items.map((prestation, index) => (
-          <ServiceCard
-            key={prestation.title}
-            value={index}
-            prestation={prestation}
-            icon={prestationIcons[index]}
-          />
-        ))}
-      </Tabs.List>
-      {services.items.map((prestation, index) => (
-        <Tabs.Panel
-          key={prestation.title}
-          value={index}
-          className="outline-none"
+    <Tabs.Root defaultValue={0} className="flex flex-col gap-6">
+      {/* 6px inset: card radius (18px) + inset = container radius (24px), so the corners stay concentric. */}
+      <div className="rounded-xl rounded-bl-none bg-surface p-1.5">
+        <Tabs.List
+          aria-label={services.listLabel}
+          className="grid grid-cols-2 gap-1.5 lg:flex lg:flex-wrap"
         >
-          <PrestationDetail prestation={prestation} />
-        </Tabs.Panel>
-      ))}
-      <p className="flex items-center gap-2.5 border-t border-border pt-5 text-sm font-semibold text-ink">
+          {services.items.map((prestation, index) => (
+            <ServiceCard
+              key={prestation.title}
+              value={index}
+              prestation={prestation}
+              icon={prestationIcons[index]}
+            />
+          ))}
+        </Tabs.List>
+        <div className="grid">
+          {services.items.map((prestation, index) => (
+            <Tabs.Panel
+              key={prestation.title}
+              value={index}
+              keepMounted
+              // Base UI hides inactive panels with `hidden` (display: none). Drop it so they keep their
+              // room in the grid cell; `data-hidden` stays for styling and `invisible` hides them instead.
+              render={(props) => <div {...props} hidden={undefined} />}
+              className={cn(
+                "group/panel col-start-1 row-start-1 outline-none",
+                // Hidden panels keep their room (they set the height) but cannot be seen or reached.
+                // Exit: a 150ms fade, then `invisible` once it is over (visibility waits for the fade).
+                "data-hidden:invisible data-hidden:animate-out data-hidden:fade-out data-hidden:fill-mode-forwards data-hidden:duration-150 data-hidden:ease-out",
+                "[transition:visibility_0s_linear_150ms] not-data-hidden:[transition:none]",
+                enter,
+              )}
+            >
+              <PrestationDetail prestation={prestation} />
+            </Tabs.Panel>
+          ))}
+        </div>
+      </div>
+      <p className="flex items-center gap-2.5 text-sm font-semibold text-ink-soft">
         <Repeat className="size-4 shrink-0" aria-hidden />
         {services.agile}
       </p>

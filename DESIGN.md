@@ -1,7 +1,290 @@
-# Design
+---
+name: Gabriel Curinga
+description: One-page showcase of an independent mobile & web software engineer, in Corsica and remote.
+colors:
+  ink: "#151515"
+  ink-soft: "#4a5354"
+  muted: "#808d8e"
+  background: "#ffffff"
+  surface: "#f3f4f4"
+  border: "#dde1e1"
+  surface-dark: "#151515"
+  surface-dark-raised: "#222324"
+  on-dark-muted: "#b7c0c1"
+  device: "#0b0b0c"
+  device-edge: "#5b5d60"
+typography:
+  display:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "104px"
+    fontWeight: 700
+    lineHeight: 0.98
+    letterSpacing: "-0.04em"
+  headline:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "48px"
+    fontWeight: 700
+    lineHeight: 1
+    letterSpacing: "-0.02em"
+  title:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "48px"
+    fontWeight: 700
+    lineHeight: 1
+    letterSpacing: "-0.03em"
+  title-small:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "26px"
+    fontWeight: 600
+    lineHeight: 1.15
+    letterSpacing: "-0.02em"
+  pitch:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "34px"
+    fontWeight: 500
+    lineHeight: 1.15
+    letterSpacing: "-0.02em"
+  figure:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "30px"
+    fontWeight: 700
+    lineHeight: 1
+    letterSpacing: "-0.03em"
+  lead:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "19px"
+    fontWeight: 400
+    lineHeight: 1.55
+  body:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.5
+  label:
+    fontFamily: "League Spartan, sans-serif"
+    fontSize: "14px"
+    fontWeight: 600
+    lineHeight: 1.45
+rounded:
+  xs: "4px"
+  sm: "10px"
+  md: "14px"
+  lg: "18px"
+  xl: "24px"
+  2xl: "40px"
+spacing:
+  related: "8px"
+  block: "32px"
+  columns: "64px"
+  gutter-mobile: "20px"
+  gutter: "32px"
+  section: "80px"
+  content-max: "1280px"
+components:
+  button-primary:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.background}"
+    typography: "{typography.body}"
+    rounded: "16px"
+    padding: "0 22px"
+    height: "52px"
+  button-secondary:
+    textColor: "{colors.ink}"
+    typography: "{typography.body}"
+    height: "52px"
+  services-surface:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.xl}"
+    padding: "6px"
+  service-card:
+    textColor: "{colors.ink}"
+    typography: "{typography.body}"
+    rounded: "{rounded.lg}"
+    padding: "10px 20px 10px 10px"
+  service-card-hover:
+    backgroundColor: "{colors.background}"
+  service-card-active:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.background}"
+  icon-chip:
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.md}"
+    size: "40px"
+  tab-chip:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink-soft}"
+    typography: "{typography.label}"
+    rounded: "{rounded.sm}"
+    padding: "6px 12px"
+  tab-chip-active:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.background}"
+  step-card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.xl}"
+    padding: "24px"
+  contact-panel:
+    backgroundColor: "{colors.surface-dark}"
+    textColor: "{colors.background}"
+---
 
-<!-- impeccable:design-map -->
-Map: src/app/globals.css
-Map: public/realisations/
-Map: src/content/shared.ts
-Full: .impeccable/design-full.md (read a section when you need its detail)
+# Design System: Gabriel Curinga
+
+Tokens live in `src/app/globals.css` (`@theme` and `:root`). When this file and the CSS disagree, the CSS is the truth: update this file.
+
+## Overview
+
+**Creative North Star: "The Semicolon"**
+
+The system takes after the logo's sign: a precise piece of punctuation that structures without decorating. A semicolon joins two complete thoughts; the site does the same between what Gabriel does and what the client gets. The palette is near-monochrome and there is one typeface. Space is generous. The only flourish is the comma: one corner of buttons, chips and panels is left square (`rounded-bl-none`), echoing the comma under the dot. Colour on the page comes from real client screenshots, never from the interface.
+
+Density is low and confident. Each section spends its boldness in one place (a large title, the dark contact panel, a device composition) and keeps the rest quiet. Interactive pieces feel tactile and crisp: stylised physical objects that sink when pressed and switch cleanly, without a gradual blend.
+
+**Key Characteristics:**
+- One family, League Spartan, from the display title down to the smallest label.
+- A near-black ink on white, with three greys doing all the secondary work.
+- The comma corner on every brand or action shape; plain containers stay fully rounded.
+- Real device mockups as the only imagery.
+- No drop shadows: depth comes from light against dark and from the mockups' own shadows.
+
+## Colors
+
+A near-monochrome palette: ink, white and a cool grey family. The client screenshots bring the colour.
+
+### Primary
+- **Deep Black** (ink): text, primary buttons, selected states, the active service card. It also serves as the dark panel colour (surface-dark).
+
+### Neutral
+- **Slate Grey** (ink-soft): body copy and secondary text on white. It is the lightest grey allowed for paragraphs.
+- **Steel Grey** (muted): captions, meta, and the logo's dot and comma. Short labels only: it is too light for paragraphs.
+- **White** (background): the page.
+- **Very Light Grey** (surface): cards, step cards, project visuals, quiet chips, the icon chip's surround.
+- **Hairline Grey** (border): hairlines, separators, input borders, and the hover state of surface pieces.
+- **Section Black** (surface-dark): the contact panel. On it, primary text is white and secondary text is **Mist Grey** (on-dark-muted). Raised cards and chips use **Raised Charcoal** (surface-dark-raised), and lines are white at 6 to 14 % opacity.
+- **Device Black** and **Device Edge** (device, device-edge): drawn device frames only.
+
+### Named Rules
+**The No Accent Rule.** The interface has no accent colour. If something needs to stand out, use ink, weight or size, never a new hue.
+
+**The Readable Grey Rule.** Paragraphs are Slate Grey or darker on white, Mist Grey or lighter on dark. Steel Grey never carries a sentence.
+
+## Typography
+
+**Display Font:** League Spartan (with sans-serif)
+**Body Font:** League Spartan (with sans-serif)
+
+**Character:** one geometric family at 400, 500, 600 and 700. Tight negative tracking on the big sizes gives the titles their density; the small sizes stay open and plain.
+
+### Hierarchy
+- **Display** (700, 104px, 0.98): the hero title only. It steps down with Tailwind's scale on smaller screens (3.4rem → 7xl → 8xl).
+- **Headline** (700, 30px → 48px from `sm`, -0.02em): every section `h2`. Its size is set once on `h2` in `globals.css`; never add a `text-*` size class to an `h2`.
+- **Title** (700, 48px, 1, -0.03em): project names in the projects carousel.
+- **Title small** (600, 26px, 1.15, -0.02em): card and step titles.
+- **Pitch** (500, 24px → 30px from `sm` → 34px from `xl`, 1.15, -0.02em): a service's pitch in its detail panel, Slate Grey with semibold ink keywords, at most 24ch. The one place body copy speaks at title size.
+- **Figure** (700, 30px, 1, -0.03em): key figures such as user counts.
+- **Lead** (400, 19px, 1.55): intro paragraphs and section descriptions, at most ~70 characters per line (`max-w-130`).
+- **Body** (400, 16px, 1.5): default text.
+- **Label** (600, 14px, 1.45): tags, captions, meta, carousel tabs.
+
+### Named Rules
+**The Sentence Case Rule.** Sentence case everywhere. There are no all-caps labels, except the two-letter language codes.
+
+**The Keyword Rule.** Inside a description, a few keywords may stand out in semibold ink against the Slate Grey text. They are marked `**…**` in the dictionary and rendered by `Highlighted`. Titles never highlight a single word.
+
+## Layout
+
+- **Content width:** 1280px (`max-w-7xl`), with 20px side gutters on mobile and 32px from `md`.
+- **Sections:** each one fills the viewport below the 80px sticky header (`screen-section`: `min-height: 100svh − header`, with a scroll margin for anchors). Vertical padding is 80px (`py-20`).
+- **Columns:** two-column layouts appear on `lg` (copy left, visual or description right) and stack into one column below.
+  - In a section header, the description faces the title on `lg` and sits under it on smaller screens.
+- **Alignment:** text is left-aligned. The hero is the one centred composition.
+- **Spacing:** Tailwind's 4px scale. Related items sit 8 to 12px apart, blocks 32px, columns 64px.
+- **Page rhythm:** the page is light from the hero to the projects. The dark contact panel closes it.
+- **Numbering:** only for real sequences, such as method steps and slide position. Borders appear only to separate content.
+
+## Elevation & Depth
+
+The system is flat. No UI element casts a drop shadow. Depth comes from the contrast between White, Very Light Grey and the dark contact panel, and from the shadows already baked into the device mockups. The sticky header is the one exception: once the page scrolls, it shows a 1px hairline (`0 1px 0` in Hairline Grey) over a 90 % white blur.
+
+### Named Rules
+**The Flat Rule.** Surfaces never lift. If a piece needs to stand apart, change its tone (surface → ink), not its elevation.
+
+## Shapes
+
+Radii grow with the element: 4px for small badges and fields, 10px for tags, check marks and tab chips, 14px for chips and icon chips, 18px for service cards and selected rows, 24px for cards and project visuals, 40px for large panels. Buttons use 16px. Never put the same radius on everything.
+
+### Named Rules
+**The Comma Corner Rule.** Brand and action shapes (buttons, chips, tags, icon chips, active cards, step cards, project visuals) drop their bottom-left radius (`rounded-bl-none`), echoing the logo's comma. Plain containers keep all four corners. On a service card, the comma appears only when the card is selected.
+
+## Components
+
+### Buttons
+Direct and solid: one strong action per block.
+- **Shape:** 16px radius with the comma corner, 52px high, 22px side padding.
+- **Primary:** Deep Black fill, white 16px text, optional trailing arrow. On hover the arrow nudges 4px to the right (300 ms).
+- **Secondary:** a text button, ink text with a 1.5px Hairline Grey underline offset 6px. On hover the underline turns ink. It is the same height as the primary.
+- **Focus:** a visible ring in Steel Grey at 50 % opacity on every interactive element.
+
+### Chips (tab chips, language switcher)
+- **Style:** a Very Light Grey fill with Slate Grey 14px semibold text, a 10px radius with the comma corner, and 6px × 12px padding.
+- **State:** the selected chip turns Deep Black with white text. The others darken their text to ink on hover.
+
+### Cards / Containers
+- **Corner Style:** 24px with the comma corner for step cards and project visuals.
+- **Background:** Very Light Grey on white, Raised Charcoal on dark.
+- **Shadow Strategy:** none (see The Flat Rule).
+- **Border:** none. Separation comes from tone.
+- **Internal Padding:** 24px.
+
+### Navigation
+- **Header:** sticky and 80px high, on a 90 % white blur. It carries the animated logo with its role line in Steel Grey, then the section links, the language switcher and the contact button.
+- **Mobile:** the section links are hidden below `lg`.
+
+### Service Card (signature)
+Tactile and crisp: a stylised physical button.
+- **At rest:** a compact card with no fill of its own: it sits on the shared services surface, with an 18px radius. It holds a 40px white icon chip (14px radius, comma corner) and the service name in 16px semibold ink. On hover the card turns white and its icon chip Very Light Grey.
+- **Pressed:** the card sinks to 95 % in 100 ms (ease-out) and keeps its colour.
+- **Released:** the card is selected. Fill, text, icon chip and the comma corner switch to Deep Black, white and white at 10 % in 75 ms, while the card springs back to full size with a slight overshoot (350 ms, `ease-spring`: `cubic-bezier(0.34, 1.56, 0.64, 1)`). Selection happens on release (click, Enter or Space), never on press or focus.
+- **Layout:** a 2×2 grid up to `lg` (14px names on phones, 36px icon chips, hidden below 360px so the names fit), then one row. Every card is at least 44px high.
+
+### Services Surface (signature)
+The cards and the selected service's detail share one Very Light Grey surface (24px radius, comma corner), so the choice and its content read as a single object, like a segmented control and its page.
+- **Inset:** 6px. The card radius (18px) plus the inset equals the surface radius (24px), so the corners stay concentric.
+- **Detail:** no fill of its own (no card inside a card). Its text lines up with the cards' icon chips, 24 to 48px below them depending on the screen.
+- **Pitch:** across the top of the panel, at most 34ch on `lg` (24ch below), in League Spartan medium at 24 to 34px, Slate Grey with its keywords in semibold ink. The service name is not repeated: the selected card already shows it, so it stays a visually hidden `h3`.
+- **Offer areas:** a ruled spec sheet under the pitch, no bullets or check chips. Each area: its name in 18 to 20px semibold ink, then one sentence in Body Slate Grey. Below `lg` they are rows between hairlines (`border`); on `lg` they sit side by side in equal columns (3 or 4), each topped by its hairline, so the rules read as one line drawn in segments, pinned to the bottom of the panel so they fall at the same height on every service.
+- **Constant height:** every detail stays mounted in the same grid cell, so the surface always takes the height of the longest one and never resizes when the selection changes. Inactive details are `invisible`: out of sight, the tab order and the accessibility tree.
+- **Below:** the Agile methodology note, in Slate Grey label type with its icon.
+
+### Section Header (signature)
+The Headline `h2` and a required Lead description in Slate Grey with its keywords highlighted, and nothing above them: **no kicker or eyebrow**, the title carries the section on its own (the hero's status pill is information, not a kicker).
+- **Small screens:** the description sits 16px under the title.
+- **`lg`:** a 12-column grid. The title leads on 7 columns; the description faces it on the last 5, flush with the right edge of the content it introduces, and both end on the same baseline (`align-items: last baseline`).
+
+### Device Mockup Stage (signature)
+Transparent device PNGs, with their own frame and shadow, placed by percentage on a Very Light Grey stage with a 24px radius and the comma corner. Devices may be cropped by the stage edge. The stage carries one `aria-label`; the images are decorative.
+
+### Motion
+- **Section entrances:** one orchestrated moment per section. The hero copy staggers in on load; later sections use `Reveal`, a single fade and 24px lift over 700 ms (ease-out) when the block first scrolls into view.
+- **Offer rules:** when a service is selected, the hairlines of its offers sheet draw in from the left (600 ms, ease-out-expo), one every 60 ms from 120 ms, under words that are already there. Reduced motion shows them drawn.
+- **Interaction feedback:** short (300 ms or less), except the service card's spring.
+- **Service change:** a crossfade in place. The old detail fades out in 150 ms (ease-out); the new one starts 75 ms later and settles in 450 ms (ease-out-expo, `cubic-bezier(0.16, 1, 0.3, 1)`), sliding 20px in from the side of the chosen card (12px vertically when the cards stack). Nothing around it moves.
+- **Reduced motion:** every animation has a fallback. Content appears in place, and cards switch colour without scaling, and the service detail crossfades without sliding.
+
+## Do's and Don'ts
+
+### Do:
+- **Do** use Deep Black for every selected or primary state, and Very Light Grey for every resting surface.
+- **Do** add the comma corner (`rounded-bl-none`) to buttons, chips, tags, icon chips and active cards.
+- **Do** keep paragraphs at Slate Grey or darker, with lines of about 70 characters at most.
+- **Do** show real client work as device mockups, with decorative images (`alt=""`) and one label on the composition.
+- **Do** give every animation a reduced-motion fallback, and keep hit targets at least 40px high.
+
+### Don't:
+- **Don't** introduce an accent colour, a gradient or a drop shadow on UI.
+- **Don't** use a second typeface or all-caps labels.
+- **Don't** set a `text-*` size on an `h2`: the base style owns it.
+- **Don't** number items that are not a real sequence, or add borders that separate nothing.
+- **Don't** use abstract illustrations or stock imagery in place of the mockups.

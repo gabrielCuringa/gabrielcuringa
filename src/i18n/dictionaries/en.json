@@ -25,7 +25,6 @@
     "clientsLabel": "Trusted by"
   },
   "services": {
-    "kicker": "Services",
     "title": "What I do for you",
     "lead": "Reliable, lasting applications that grow with you.",
     "listLabel": "What I offer",
@@ -35,56 +34,100 @@
         "title": "Web, iOS and Android apps",
         "summary": "A custom app for your customers or your teams, published on the stores.",
         "lead": "One app, designed around your users and available everywhere: on iPhone, on Android and in the browser.",
-        "benefits": [
-          "User journeys and screen design",
-          "Publishing on the App Store and Google Play",
-          "Support and updates after launch"
+        "offers": [
+          {
+            "title": "User journeys and screen design",
+            "description": ""
+          },
+          {
+            "title": "Publishing on the App Store and Google Play",
+            "description": ""
+          },
+          {
+            "title": "Support and updates after launch",
+            "description": ""
+          }
         ]
       },
       {
         "title": "Business software & SaaS",
         "summary": "Management tools, customer portals and cloud-hosted platforms.",
         "lead": "Tools shaped around your processes: internal management, a customer portal or a SaaS platform you offer to your own clients.",
-        "benefits": [
-          "Dashboards and access management",
-          "Cloud hosting, available anywhere",
-          "Updates at the pace of your business"
+        "offers": [
+          {
+            "title": "Dashboards and access management",
+            "description": ""
+          },
+          {
+            "title": "Cloud hosting, available anywhere",
+            "description": ""
+          },
+          {
+            "title": "Updates at the pace of your business",
+            "description": ""
+          }
         ]
       },
       {
         "title": "E-commerce",
         "summary": "Online stores and configurators connected to your logistics.",
         "lead": "An online store that sells: a smooth checkout, product configurators and a direct link to your logistics.",
-        "benefits": [
-          "Catalogue, cart and online payment",
-          "Custom product configurators",
-          "Connection to your stock and management software"
+        "offers": [
+          {
+            "title": "Catalogue, cart and online payment",
+            "description": ""
+          },
+          {
+            "title": "Custom product configurators",
+            "description": ""
+          },
+          {
+            "title": "Connection to your stock and management software",
+            "description": ""
+          }
         ]
       },
       {
         "title": "Audit & Redesign",
         "summary": "A review of what exists, modernisation and migration without downtime.",
         "lead": "Is your app ageing or slowing down? I review what you have and propose a roadmap to modernise it, without interrupting your business.",
-        "benefits": [
-          "Technical and usability audit",
-          "Prioritised redesign plan",
-          "Gradual migration, without downtime"
+        "offers": [
+          {
+            "title": "Technical and usability audit",
+            "description": ""
+          },
+          {
+            "title": "Prioritised redesign plan",
+            "description": ""
+          },
+          {
+            "title": "Gradual migration, without downtime",
+            "description": ""
+          }
         ]
       },
       {
         "title": "Integration",
         "summary": "Connecting your tools, your payment solutions and AI assistants.",
         "lead": "Your tools work together: I connect your app to your software, your payment methods and artificial intelligence assistants.",
-        "benefits": [
-          "Connection to your management software and your store",
-          "Secure online payment",
-          "AI assistants to automate your tasks"
+        "offers": [
+          {
+            "title": "Connection to your management software and your store",
+            "description": ""
+          },
+          {
+            "title": "Secure online payment",
+            "description": ""
+          },
+          {
+            "title": "AI assistants to automate your tasks",
+            "description": ""
+          }
         ]
       }
     ]
   },
   "method": {
-    "kicker": "Method",
     "title": "An agile method, clear steps",
     "intro": "Every step ends with a concrete deliverable you sign off. You watch your application take shape and stay in control of priorities.",
     "deliverableLabel": "Deliverable",
@@ -136,7 +179,6 @@
     ]
   },
   "projects": {
-    "kicker": "Work",
     "title": "Applications people use every day",
     "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
     "carouselLabel": "Projects",

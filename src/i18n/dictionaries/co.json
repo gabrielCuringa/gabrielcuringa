@@ -25,7 +25,6 @@
     "clientsLabel": "M’anu fattu fiducia"
   },
   "services": {
-    "kicker": "Servizii",
     "title": "Ciò ch’e facciu per voi",
     "lead": "Applicazioni affidabili, durevuli è evulutive.",
     "listLabel": "I mo servizii",
@@ -35,56 +34,100 @@
         "title": "Applicazioni Web, iOS è Android",
         "summary": "Un’applicazione à misura per i vostri clienti o e vostre squadre, publicata nant’à i stores.",
         "lead": "Una sola applicazione, pensata per i vostri utilizatori è dispunibule dapertuttu : nant’à iPhone, nant’à Android è in u navigatore.",
-        "benefits": [
-          "Cuncezzione di i percorsi è di i screni",
-          "Publicazione nant’à l’App Store è Google Play",
-          "Seguitu è evuluzioni dopu à a messa in linea"
+        "offers": [
+          {
+            "title": "Cuncezzione di i percorsi è di i screni",
+            "description": ""
+          },
+          {
+            "title": "Publicazione nant’à l’App Store è Google Play",
+            "description": ""
+          },
+          {
+            "title": "Seguitu è evuluzioni dopu à a messa in linea",
+            "description": ""
+          }
         ]
       },
       {
         "title": "Prugramma prufessiunale & SaaS",
         "summary": "Arnesi di gestione, spazii clienti è piattaforme alluggiate in u cloud.",
         "lead": "Arnesi fatti per i vostri prucessi : gestione interna, spaziu cliente o piattaforma SaaS pruposta à i vostri clienti.",
-        "benefits": [
-          "Tavule di bordu è gestione di l’accessi",
-          "Alloghju in u cloud, accessibule dapertuttu",
-          "Evuluzioni à u ritmu di a vostra attività"
+        "offers": [
+          {
+            "title": "Tavule di bordu è gestione di l’accessi",
+            "description": ""
+          },
+          {
+            "title": "Alloghju in u cloud, accessibule dapertuttu",
+            "description": ""
+          },
+          {
+            "title": "Evuluzioni à u ritmu di a vostra attività",
+            "description": ""
+          }
         ]
       },
       {
         "title": "Cummerciu in linea",
         "summary": "Butteghe in linea è cunfiguratori ligati à a vostra logistica.",
         "lead": "Una buttega in linea chì vende : percorsu di compra fluidu, cunfiguratori di prudutti è ligame direttu cù a vostra logistica.",
-        "benefits": [
-          "Catalogu, paneru è pagamentu in linea",
-          "Cunfiguratori di prudutti à misura",
-          "Cunnessione à i vostri stocks è à u vostru prugramma di gestione"
+        "offers": [
+          {
+            "title": "Catalogu, paneru è pagamentu in linea",
+            "description": ""
+          },
+          {
+            "title": "Cunfiguratori di prudutti à misura",
+            "description": ""
+          },
+          {
+            "title": "Cunnessione à i vostri stocks è à u vostru prugramma di gestione",
+            "description": ""
+          }
         ]
       },
       {
         "title": "Auditu & Rifondita",
         "summary": "Diagnosticu di l’esistente, mudernizazione è migrazione senza rumpitura di serviziu.",
         "lead": "A vostra applicazione invechja o rallenta ? Analizeghju l’esistente è vi prupongu una strada per mudernizalla, senza interrompe a vostra attività.",
-        "benefits": [
-          "Auditu tecnicu è ergonomicu",
-          "Pianu di rifondita priurizatu",
-          "Migrazione prugressiva, senza rumpitura di serviziu"
+        "offers": [
+          {
+            "title": "Auditu tecnicu è ergonomicu",
+            "description": ""
+          },
+          {
+            "title": "Pianu di rifondita priurizatu",
+            "description": ""
+          },
+          {
+            "title": "Migrazione prugressiva, senza rumpitura di serviziu",
+            "description": ""
+          }
         ]
       },
       {
         "title": "Integrazione",
         "summary": "Cunnessione à i vostri arnesi, à e vostre soluzioni di pagamentu è à assistenti IA.",
         "lead": "I vostri arnesi travaglianu inseme : ligu a vostra applicazione à i vostri prugrammi, à i vostri mezi di pagamentu è à assistenti d’intelligenza artificiale.",
-        "benefits": [
-          "Cunnessione à u vostru prugramma di gestione è à a vostra buttega",
-          "Pagamentu in linea sicuru",
-          "Assistenti IA per automatizà i vostri travagli"
+        "offers": [
+          {
+            "title": "Cunnessione à u vostru prugramma di gestione è à a vostra buttega",
+            "description": ""
+          },
+          {
+            "title": "Pagamentu in linea sicuru",
+            "description": ""
+          },
+          {
+            "title": "Assistenti IA per automatizà i vostri travagli",
+            "description": ""
+          }
         ]
       }
     ]
   },
   "method": {
-    "kicker": "Metoda",
     "title": "Una metoda agile, tappe chjare",
     "intro": "Ogni tappa si compie cù un risultatu cuncretu chì voi cunvalidate. Vidite avanzà a vostra applicazione è tenite a manu annantu à e priorità.",
     "deliverableLabel": "Risultatu",
@@ -136,7 +179,6 @@
     ]
   },
   "projects": {
-    "kicker": "Rializazioni",
     "title": "Applicazioni aduprate ogni ghjornu",
     "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
     "carouselLabel": "Rializazioni",
