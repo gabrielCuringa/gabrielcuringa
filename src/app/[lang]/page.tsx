@@ -1,3 +1,4 @@
+import { ActiveSectionProvider } from "@/common/components/ActiveSectionProvider";
 import { Header } from "@/common/components/Header";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { ContactSection } from "@/app/[lang]/_showcase/contact/ContactSection";
@@ -9,7 +10,8 @@ import { ServicesSection } from "@/app/[lang]/_showcase/services/ServicesSection
 const Home = async () => {
   const dict = await getDictionary();
   return (
-    <>
+    // The header highlights the menu item of the section in view (see ActiveSectionProvider).
+    <ActiveSectionProvider>
       <Header nav={dict.nav} tagline={dict.brand.tagline} />
       <main className="flex-1">
         <HeroSection hero={dict.hero} />
@@ -18,7 +20,7 @@ const Home = async () => {
         <RealisationsSection projects={dict.projects} />
         <ContactSection contact={dict.contact} />
       </main>
-    </>
+    </ActiveSectionProvider>
   );
 };
 
