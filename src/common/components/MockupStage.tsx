@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { Mockup } from "@/content/shared";
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 
 /**
  * Device mockups placed by percentage on a clipped stage. The stage's own classes set its
@@ -21,7 +21,11 @@ export const MockupStage = ({
   itemClassName?: (index: number) => string | undefined;
 }) => {
   return (
-    <div role="img" aria-label={alt} className={cn("relative overflow-hidden", className)}>
+    <div
+      role="img"
+      aria-label={alt}
+      className={cn("relative overflow-hidden", className)}
+    >
       {mockups.map(({ src, width, height, left, top, size }, index) => (
         <Image
           key={src}

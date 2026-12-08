@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# impeccable: machine-local state (config.json, surfaces/ and design-full.md are shared)
+.impeccable/config.local.json
+.impeccable/hook.cache.json

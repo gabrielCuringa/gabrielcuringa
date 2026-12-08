@@ -1,10 +1,10 @@
 import { Header } from "@/common/components/Header";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { ContactSection } from "@/showcase/contact/ContactSection";
-import { HeroSection } from "@/showcase/hero/HeroSection";
-import { MethodSection } from "@/showcase/method/MethodSection";
-import { RealisationsSection } from "@/showcase/realisations/RealisationsSection";
-import { ServicesSection } from "@/showcase/services/ServicesSection";
+import { ContactSection } from "@/app/[lang]/_showcase/contact/ContactSection";
+import { HeroSection } from "@/app/[lang]/_showcase/hero/HeroSection";
+import { MethodSection } from "@/app/[lang]/_showcase/method/MethodSection";
+import { RealisationsSection } from "@/app/[lang]/_showcase/realisations/RealisationsSection";
+import { ServicesSection } from "@/app/[lang]/_showcase/services/ServicesSection";
 
 const Home = async () => {
   const dict = await getDictionary();

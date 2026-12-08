@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, type CSSProperties } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 
 const NAME = "gabriel curinga";
 
@@ -11,12 +11,21 @@ const NAME = "gabriel curinga";
  * Pass `loopEvery` (ms) to replay the intro, e.g. for a preview.
  * Size it with a font size on `className`; visitors who reduce motion get the static logo.
  */
-export const LogoAnimation = ({ className, loopEvery }: { className?: string; loopEvery?: number }) => {
+export const LogoAnimation = ({
+  className,
+  loopEvery,
+}: {
+  className?: string;
+  loopEvery?: number;
+}) => {
   const [run, setRun] = useState(0);
 
   useEffect(() => {
     if (!loopEvery) return;
-    const id = window.setInterval(() => setRun((value) => value + 1), loopEvery);
+    const id = window.setInterval(
+      () => setRun((value) => value + 1),
+      loopEvery,
+    );
     return () => window.clearInterval(id);
   }, [loopEvery]);
 
@@ -25,11 +34,18 @@ export const LogoAnimation = ({ className, loopEvery }: { className?: string; lo
       key={run}
       role="img"
       aria-label={NAME}
-      className={cn("logo-anim font-heading font-semibold tracking-display text-ink", className)}
+      className={cn(
+        "logo-anim font-heading font-semibold tracking-display text-ink",
+        className,
+      )}
     >
       <span aria-hidden className="logo-anim__text">
         {[...NAME].map((char, index) => (
-          <span key={index} className="logo-anim__char" style={{ "--i": index } as CSSProperties}>
+          <span
+            key={index}
+            className="logo-anim__char"
+            style={{ "--i": index } as CSSProperties}
+          >
             {char}
           </span>
         ))}

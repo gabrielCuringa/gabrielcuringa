@@ -1,9 +1,15 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 
-const delays = ["delay-0", "delay-100", "delay-200", "delay-300", "delay-500"] as const;
+const delays = [
+  "delay-0",
+  "delay-100",
+  "delay-200",
+  "delay-300",
+  "delay-500",
+] as const;
 
 /** Fades and lifts its content into place the first time it scrolls into view. */
 export const Reveal = ({

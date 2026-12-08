@@ -1,7 +1,7 @@
 import { ArrowRight, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { LocaleLink } from "@/i18n/LocaleLink";
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 
 /**
  * A text button for the alternative action next to a PrimaryButton: ink text over a light underline

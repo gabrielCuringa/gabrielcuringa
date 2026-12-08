@@ -2,7 +2,7 @@ import { ArrowRight, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { buttonVariants } from "@/common/components/ui/button";
 import { LocaleLink } from "@/i18n/LocaleLink";
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 
 /** The main action of a block: ink fill, comma corner, icon nudging right on hover. One per block. */
 export const PrimaryButton = ({

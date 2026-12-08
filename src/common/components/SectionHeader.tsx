@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 import { Highlighted } from "./Highlighted";
 
 /**
@@ -21,8 +21,15 @@ export const SectionHeader = ({
   className?: string;
 }) => {
   return (
-    <header className={cn("grid gap-2 lg:grid-cols-2 lg:items-end lg:gap-x-16", className)}>
-      <p className="text-sm font-semibold text-muted-foreground lg:col-span-2">{kicker}</p>
+    <header
+      className={cn(
+        "grid gap-2 lg:grid-cols-2 lg:items-end lg:gap-x-16",
+        className,
+      )}
+    >
+      <p className="text-sm font-semibold text-muted-foreground lg:col-span-2">
+        {kicker}
+      </p>
       <h2 id={id} className="max-w-lg text-balance text-ink">
         {title}
       </h2>

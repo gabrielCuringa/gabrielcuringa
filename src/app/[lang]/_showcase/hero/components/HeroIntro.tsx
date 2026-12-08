@@ -1,6 +1,6 @@
 import { Semicolon } from "@/common/components/Brand";
 import type { Dictionary } from "@/i18n/types";
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 import { PrimaryButton } from "@/common/components/PrimaryButton";
 import { SecondaryButton } from "@/common/components/SecondaryButton";
 

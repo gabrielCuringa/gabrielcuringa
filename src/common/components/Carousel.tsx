@@ -1,8 +1,16 @@
 "use client";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
-import { cn } from "@/lib/utils";
+import {
+  useCallback,
+  useEffect,
+  useId,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type ReactNode,
+} from "react";
+import { cn } from "cn";
 
 export type CarouselSlide = {
   id: string;
@@ -55,7 +63,8 @@ export const Carousel = ({
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting) setActive(Number((entry.target as HTMLElement).dataset.index));
+          if (entry.isIntersecting)
+            setActive(Number((entry.target as HTMLElement).dataset.index));
         }
       },
       { root: track, threshold: 0.6 },
@@ -68,9 +77,16 @@ export const Carousel = ({
     (index: number) => {
       const track = trackRef.current;
       if (!track || total === 0) return;
-      const target = loop ? (index + total) % total : Math.min(Math.max(index, 0), total - 1);
-      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      track.scrollTo({ left: target * track.clientWidth, behavior: reduce ? "auto" : "smooth" });
+      const target = loop
+        ? (index + total) % total
+        : Math.min(Math.max(index, 0), total - 1);
+      const reduce = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+      track.scrollTo({
+        left: target * track.clientWidth,
+        behavior: reduce ? "auto" : "smooth",
+      });
       setActive(target);
     },
     [total, loop],
@@ -85,8 +101,18 @@ export const Carousel = ({
 
   const pad = (n: number) => String(n).padStart(2, "0");
   const arrows = [
-    { label: labels.previous, icon: ChevronLeft, step: -1, disabled: !loop && active === 0 },
-    { label: labels.next, icon: ChevronRight, step: 1, disabled: !loop && active === total - 1 },
+    {
+      label: labels.previous,
+      icon: ChevronLeft,
+      step: -1,
+      disabled: !loop && active === 0,
+    },
+    {
+      label: labels.next,
+      icon: ChevronRight,
+      step: 1,
+      disabled: !loop && active === total - 1,
+    },
   ];
 
   return (
@@ -97,7 +123,12 @@ export const Carousel = ({
       onKeyDown={onKeyDown}
       className={cn("flex flex-col gap-8", className)}
     >
-      <div className={cn("flex flex-wrap items-center gap-4", tabs ? "justify-between" : "justify-end")}>
+      <div
+        className={cn(
+          "flex flex-wrap items-center gap-4",
+          tabs ? "justify-between" : "justify-end",
+        )}
+      >
         {tabs && (
           <ul className="flex flex-wrap gap-2">
             {slides.map((slide, index) => (
@@ -109,7 +140,9 @@ export const Carousel = ({
                   onClick={() => goTo(index)}
                   className={cn(
                     "rounded-sm rounded-bl-none px-3 py-1.5 text-sm font-semibold transition-colors",
-                    index === active ? "bg-ink text-white" : "bg-surface text-ink-soft hover:text-ink",
+                    index === active
+                      ? "bg-ink text-white"
+                      : "bg-surface text-ink-soft hover:text-ink",
                   )}
                 >
                   {slide.label}
@@ -120,7 +153,10 @@ export const Carousel = ({
         )}
         <div className="flex items-center gap-3">
           {counter && (
-            <span aria-hidden className="font-heading text-sm font-semibold tabular-nums text-muted-foreground">
+            <span
+              aria-hidden
+              className="font-heading text-sm font-semibold tabular-nums text-muted-foreground"
+            >
               {pad(active + 1)} / {pad(total)}
             </span>
           )}
@@ -152,7 +188,9 @@ export const Carousel = ({
             data-index={index}
             role="group"
             aria-roledescription="slide"
-            aria-label={labels.slide.replace("{current}", String(index + 1)).replace("{total}", String(total))}
+            aria-label={labels.slide
+              .replace("{current}", String(index + 1))
+              .replace("{total}", String(total))}
             inert={index !== active}
             className="w-full shrink-0 snap-start snap-always"
           >

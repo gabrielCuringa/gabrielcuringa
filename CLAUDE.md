@@ -5,7 +5,7 @@
 One-page showcase site for Gabriel Curinga, independent mobile & web software engineer (Corsica and remote).
 Sections, in order: hero, services, method, realisations (projects), contact.
 
-Visual rules live in [DESIGN.md](DESIGN.md): read it before touching any UI.
+Visual rules live in [.impeccable/design-full.md](.impeccable/design-full.md) (DESIGN.md is its map, for Impeccable): read it before touching any UI.
 
 ## Commands
 
@@ -24,7 +24,7 @@ Before calling a change done, run the type check and lint. For visual changes, l
 - React 19.3, TypeScript.
 - Tailwind CSS 4, CSS-first: every token is in `src/app/globals.css` (`@theme`). There is no `tailwind.config`.
 - shadcn (`base-nova` style, Base UI primitives) for `src/common/components/ui`, lucide-react for icons.
-- `cn` comes from `@/lib/utils`.
+- `cn` comes from the `cn` package (`import { cn } from "cn"`): class merging for Tailwind, in place of clsx + tailwind-merge.
 
 ## Structure
 
@@ -34,8 +34,8 @@ src/
   proxy.ts             French at the root (/), /fr → / redirect, /en and /co prefixed
   i18n/                config (locales), get-dictionary, types (Dictionary), dictionaries/*.json, LocaleProvider, LocaleLink
   content/shared.ts    data that is NOT translated: contact, clients, mockup layouts, display order
-  common/components/   reusable pieces: Header, Brand (Logo, Semicolon), Carousel, MockupStage, Reveal, PrimaryButton, SecondaryButton, ui/
-  showcase/<section>/  one folder per page section: <Section>Section.tsx + components/
+  app/[lang]/_showcase/<section>/  one folder per page section: <Section>Section.tsx + components/ (private folder, not a route)
+  common/components/   reusable pieces: Header, Brand (Logo, Semicolon), Carousel, MockupStage, Reveal, SectionHeader, Highlighted, PrimaryButton, SecondaryButton, ui/
 public/realisations/   device mockups (transparent PNGs with frame and shadow)
 ```
 

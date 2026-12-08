@@ -2,7 +2,7 @@
 
 import { locales, localePath, type Locale } from "@/i18n/config";
 import { useLocale } from "@/i18n/LocaleProvider";
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 
 const names: Record<Locale, string> = {
   fr: "Français",

@@ -4,9 +4,10 @@ import { useEffect, useState } from "react";
 import { buttonVariants } from "@/common/components/ui/button";
 import type { Dictionary } from "@/i18n/types";
 import { LocaleLink } from "@/i18n/LocaleLink";
-import { cn } from "@/lib/utils";
+
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { LogoAnimation } from "./LogoAnimation";
+import { cn } from "cn";
 
 export const Header = ({
   nav,
