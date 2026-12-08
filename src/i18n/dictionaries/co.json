@@ -9,6 +9,7 @@
     "services": "Servizii",
     "method": "Metoda",
     "projects": "Rializazioni",
+    "skills": "Compétences",
     "contact": "Cuntattami",
     "language": "Lingua"
   },
@@ -229,6 +230,32 @@
         "domain": "Sport",
         "context": "Fà campà ghjochi, prunostichi è ricumpense à i tifosi, è mustrà à i club l’impegnu di a so cumunità.",
         "contribution": "Funzioni nove nant’à l’applicazione di i tifosi è nant’à u tavulinu di bordu di i club."
+      }
+    }
+  },
+  "skills": {
+    "title": "Compétences techniques",
+    "lead": "**Développeur full stack, plus de 8 ans d’expérience**, pour des **missions courtes ou longues**, en Corse ou à distance.",
+    "techLabel": "Technologies {group}",
+    "coreLegend": "Stack principale",
+    "items": {
+      "frontend": {
+        "title": "Front-end"
+      },
+      "mobile": {
+        "title": "Mobile"
+      },
+      "backend": {
+        "title": "Back-end"
+      },
+      "architecture": {
+        "title": "Architecture"
+      },
+      "quality": {
+        "title": "Qualité et CI/CD"
+      },
+      "cloud": {
+        "title": "Cloud et outils"
       }
     }
   },

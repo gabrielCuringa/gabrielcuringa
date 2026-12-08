@@ -9,6 +9,7 @@
     "services": "Services",
     "method": "Méthode",
     "projects": "Réalisations",
+    "skills": "Compétences",
     "contact": "Contact",
     "language": "Langue"
   },
@@ -216,6 +217,32 @@
         "domain": "Sport",
         "context": "Faire vivre jeux, pronostics et récompenses aux supporters, et montrer aux clubs l’engagement de leur communauté.",
         "contribution": "Nouvelles fonctionnalités sur l’application supporters et sur le tableau de bord des clubs."
+      }
+    }
+  },
+  "skills": {
+    "title": "Compétences techniques",
+    "lead": "**Développeur full stack, plus de 8 ans d’expérience**, pour des **missions courtes ou longues**, en Corse ou à distance.",
+    "techLabel": "Technologies {group}",
+    "coreLegend": "Stack principale",
+    "items": {
+      "frontend": {
+        "title": "Front-end"
+      },
+      "mobile": {
+        "title": "Mobile"
+      },
+      "backend": {
+        "title": "Back-end"
+      },
+      "architecture": {
+        "title": "Architecture"
+      },
+      "quality": {
+        "title": "Qualité et CI/CD"
+      },
+      "cloud": {
+        "title": "Cloud et outils"
       }
     }
   },

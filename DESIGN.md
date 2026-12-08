@@ -264,6 +264,9 @@ The Headline `h2` and a required Lead description in Slate Grey with its keyword
 - **Small screens:** the description sits 16px under the title.
 - **`lg`:** a 12-column grid. The title leads on 7 columns; the description faces it on the last 5, flush with the right edge of the content it introduces, and both end on the same baseline (`align-items: last baseline`).
 
+### Skills Sheet
+The technical profile after the projects, written for recruiters and clients looking for a freelancer: groups by field (front-end, mobile, back-end, architecture, quality and CI/CD, cloud and tools). One row per group between hairlines (`border`), no cards and no sentences: the tags say it. On `lg`, the name in 20px semibold ink (no icon) on 3 of 12 columns, then the technologies as tags (comma corner, 14px) on the other 9, so the whole sheet fits one desktop screen (checked down to 1280×800). The main stack comes first, in Deep Black tags with white semibold text (spoken as such through a visually hidden suffix; no visible legend); the rest are Very Light Grey tags in medium ink. Stacked below `lg`. Technology names and the main stack live in `content/shared.ts` (not translated); group names in the dictionaries.
+
 ### Device Mockup Stage (signature)
 Transparent device PNGs, with their own frame and shadow, placed by percentage on a Very Light Grey stage with a 24px radius and the comma corner. Devices may be cropped by the stage edge. The stage carries one `aria-label`; the images are decorative.
 

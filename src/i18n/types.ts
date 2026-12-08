@@ -1,5 +1,8 @@
 export type ProjectId = "vancelian" | "pro-btp" | "oscaro-power" | "cgsi" | "pote-match";
 
+/** Technical groups of the skills section; order and technologies are in `content/shared.ts`. */
+export type SkillGroupId = "frontend" | "mobile" | "backend" | "architecture" | "quality" | "cloud";
+
 /** A service card; selecting it shows its detail below the cards. */
 export type Prestation = {
   title: string;
@@ -19,6 +22,7 @@ export type Dictionary = {
     services: string;
     method: string;
     projects: string;
+    skills: string;
     contact: string;
     language: string;
   };
@@ -73,6 +77,17 @@ export type Dictionary = {
         visualAlt: string;
       }
     >;
+  };
+  skills: {
+    title: string;
+    /** Section header description; keywords marked with `**…**`. */
+    lead: string;
+    /** Accessible name of each group's list of technologies; "{group}" is replaced at render time. */
+    techLabel: string;
+    /** Spoken after a main-stack tag (drawn in ink); there is no visible legend. */
+    coreLegend: string;
+    /** Group names; the technologies themselves are not translated. */
+    items: Record<SkillGroupId, { title: string }>;
   };
   contact: { title: string; lead: string; footer: string };
   notFound: { title: string; back: string };
