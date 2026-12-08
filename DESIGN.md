@@ -256,7 +256,7 @@ The cards and the selected service's detail share one Very Light Grey surface (2
 - **Pitch:** across the top of the panel, at most 34ch on `lg` (24ch below), in League Spartan medium at 24 to 34px, Slate Grey with its keywords in semibold ink. The service name is not repeated: the selected card already shows it, so it stays a visually hidden `h3`.
 - **Offer areas:** a ruled spec sheet under the pitch, no bullets or check chips. Each area: its name in 18 to 20px semibold ink, then one sentence in Body Slate Grey. Below `lg` they are rows between hairlines (`border`); on `lg` they sit side by side in equal columns (3 or 4), each topped by its hairline, so the rules read as one line drawn in segments, pinned to the bottom of the panel so they fall at the same height on every service.
 - **Constant height:** every detail stays mounted in the same grid cell, so the surface always takes the height of the longest one and never resizes when the selection changes. Inactive details are `invisible`: out of sight, the tab order and the accessibility tree.
-- **Below:** the Agile methodology note, in Slate Grey label type with its icon.
+- **Below:** one sentence on the agile way of working, in Slate Grey label type with its icon, as a link to the method section: light underline that turns ink on hover, a down arrow kept after the last word.
 
 ### Section Header (signature)
 The Headline `h2` and a required Lead description in Slate Grey with its keywords highlighted, and nothing above them: **no kicker or eyebrow**, the title carries the section on its own (the hero's status pill is information, not a kicker).
