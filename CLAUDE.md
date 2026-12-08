@@ -5,7 +5,7 @@
 One-page showcase site for Gabriel Curinga, independent mobile & web software engineer (Corsica and remote).
 Sections, in order: hero, services, method, realisations (projects), contact.
 
-Visual rules live in [.impeccable/design-full.md](.impeccable/design-full.md) (DESIGN.md is its map, for Impeccable): read it before touching any UI.
+Visual rules live in [DESIGN.md](DESIGN.md) (tokens in its YAML front matter, rules below; `.impeccable/design.json` is its Impeccable sidecar): read it before touching any UI.
 
 ## Commands
 

@@ -40,6 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# impeccable: machine-local state (config.json, surfaces/ and design-full.md are shared)
+# impeccable: machine-local state (config.json, surfaces/ and design.json are shared)
 .impeccable/config.local.json
 .impeccable/hook.cache.json
