@@ -36,7 +36,7 @@ src/
   content/shared.ts    data that is NOT translated: contact, clients, mockup layouts, display order
   app/[lang]/_showcase/<section>/  one folder per page section: <Section>Section.tsx + components/ (private folder, not a route)
   app/[lang]/_showcase/components/ pieces shared by the showcase's sections: Header, MobileMenu, ActiveSectionProvider, SectionHeader
-  common/components/   pieces any app of the site could use: Brand (Logo, Semicolon), PrimaryButton, SecondaryButton, Carousel, MockupStage, Reveal, Highlighted, Tag, SurfaceTabs, ui/
+  common/components/   pieces any app of the site could use: Brand (Logo, Semicolon), PrimaryButton, Carousel, MockupStage, Reveal, Highlighted, Tag, SurfaceTabs, ui/
 public/realisations/   device mockups (transparent PNGs with frame and shadow)
 ```
 
