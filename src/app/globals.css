@@ -14,6 +14,18 @@
       scale: 0 1;
     }
   }
+  /* The hero's scroll cue: the arrow drops 6px and settles, three times, then rests. */
+  --animate-nudge-down: nudge-down 1.6s ease-in-out 1.2s 3;
+  @keyframes nudge-down {
+    0%,
+    60%,
+    100% {
+      translate: 0 0;
+    }
+    30% {
+      translate: 0 6px;
+    }
+  }
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   /* Design system: a single family, League Spartan. font-heading stays as an alias. */

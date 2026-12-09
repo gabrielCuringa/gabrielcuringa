@@ -55,7 +55,7 @@ export type Dictionary = {
     title: string;
     lead: string;
     cta: string;
-    secondary: string;
+    scroll: string;
     clientsLabel: string;
   };
   services: {

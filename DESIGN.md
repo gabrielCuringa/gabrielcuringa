@@ -89,10 +89,6 @@ components:
     rounded: "16px"
     padding: "0 22px"
     height: "52px"
-  button-secondary:
-    textColor: "{colors.ink}"
-    typography: "{typography.body}"
-    height: "52px"
   services-surface:
     backgroundColor: "{colors.surface}"
     rounded: "{rounded.xl}"
@@ -228,7 +224,8 @@ Radii grow with the element: 4px for small badges and fields, 10px for tags, che
 Direct and solid: one strong action per block.
 - **Shape:** 16px radius with the comma corner, 52px high, 22px side padding.
 - **Primary:** Deep Black fill, white 16px text, optional trailing arrow. On hover the arrow nudges 4px to the right (300 ms).
-- **Secondary:** a text button, ink text with a 1.5px Hairline Grey underline offset 6px. On hover the underline turns ink. It is the same height as the primary.
+- **One action in the hero:** the primary stands alone. The way into the rest of the page is the scroll cue, not a secondary button.
+- **Scroll cue:** at the foot of the hero, above the clients band, a centred link to the services: a Slate Grey 14px semibold label over a 44px Very Light Grey icon chip (comma corner) with a down arrow. On hover the label turns ink and the chip Deep Black. Once the hero has entered, the arrow drops 6px and settles three times, then rests; reduced motion keeps it still.
 - **Focus:** one mark for every interactive element, set once in `globals.css`: a solid 2px outline in `--ring` (Deep Black), offset 2px (4px on text buttons and links whose shape is only text). The contact panel sets `--ring` to white. Never `outline-none` on a control: in Tailwind 4 it also removes the focus outline that `focus-visible:outline-*` would draw.
 
 ### Chips (tab chips, language switcher)
