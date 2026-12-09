@@ -1,5 +1,5 @@
-import { cn } from "cn";
 import { Reveal } from "@/common/components/Reveal";
+import { Tag } from "@/common/components/Tag";
 
 /**
  * One group of the skills sheet, between hairlines: the group's name, then its
@@ -38,16 +38,10 @@ export const SkillRow = ({
           .map((name) => {
             const main = core.includes(name);
             return (
-              <li
-                key={name}
-                className={cn(
-                  "rounded-sm rounded-bl-none px-3 py-1.5 text-sm",
-                  main ? "bg-ink font-semibold text-white" : "bg-surface font-medium text-ink",
-                )}
-              >
+              <Tag key={name} tone={main ? "ink" : "surface"}>
                 {name}
                 {main && <span className="sr-only">, {coreLegend}</span>}
-              </li>
+              </Tag>
             );
           })}
       </ul>

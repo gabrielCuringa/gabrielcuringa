@@ -159,7 +159,7 @@ A near-monochrome palette: ink, white and a cool grey family. The client screens
 
 ### Neutral
 - **Slate Grey** (ink-soft): body copy and secondary text on white. It is the lightest grey allowed for paragraphs.
-- **Ash Grey** (ink-muted): captions and meta on white (the header's role line, « Références » and the client names, a project's client line and field labels, the slide counter). It is the lightest grey that reads at 4.5:1 on white (5.1:1).
+- **Ash Grey** (ink-muted): captions and meta on white (the header's role line, « Références » and the client names, a project's client line, an app's support and the « Note technique » caption, the slide counter). It is the lightest grey that reads at 4.5:1 on white (5.1:1).
 - **Steel Grey** (muted): the logo's dot and comma only. At 3.4:1 on white it never carries text.
 - **White** (background): the page.
 - **Very Light Grey** (surface): cards, step cards, project visuals, quiet chips, the icon chip's surround.
@@ -182,13 +182,13 @@ A near-monochrome palette: ink, white and a cool grey family. The client screens
 ### Hierarchy
 - **Display** (700, 104px, 0.98): the hero title only. It steps down with Tailwind's scale on smaller screens (3.4rem → 7xl → 8xl).
 - **Headline** (700, 30px → 48px from `sm`, -0.02em): every section `h2`. Its size is set once on `h2` in `globals.css`; never add a `text-*` size class to an `h2`.
-- **Title** (700, 48px, 1, -0.03em): project names in the projects carousel.
+- **Title** (700, 48px, 1, -0.03em): a large standalone title; 36px below `sm`. Not in use since the projects are sorted by product.
 - **Title small** (600, 26px, 1.15, -0.02em): card and step titles.
 - **Pitch** (500, 24px → 30px from `sm` → 34px from `xl`, 1.15, -0.02em): a service's pitch in its detail panel, Slate Grey with semibold ink keywords, at most 24ch. The one place body copy speaks at title size.
 - **Figure** (700, 30px, 1, -0.03em): key figures such as user counts.
 - **Lead** (400, 19px, 1.55): intro paragraphs and section descriptions, at most ~70 characters per line (`max-w-130`).
 - **Body** (400, 16px, 1.5): default text.
-- **Label** (600, 14px, 1.45): tags, captions, meta, carousel tabs.
+- **Label** (600, 14px, 1.45): tags, captions, meta, segmented tabs.
 
 ### Named Rules
 **The Sentence Case Rule.** Sentence case everywhere. There are no all-caps labels, except the two-letter language codes.
@@ -271,8 +271,28 @@ The Headline `h2` and a required Lead description in Slate Grey with its keyword
 ### Skills Sheet
 The technical profile after the projects, written for recruiters and clients looking for a freelancer: groups by field (front-end, mobile, back-end, architecture, quality and CI/CD, cloud and tools). One row per group between hairlines (`border`), no cards and no sentences: the tags say it. On `lg`, the name in 20px semibold ink (no icon) on 3 of 12 columns, then the technologies as tags (comma corner, 14px) on the other 9, so the whole sheet fits one desktop screen (checked down to 1280×800). The main stack comes first, in Deep Black tags with white semibold text (spoken as such through a visually hidden suffix; no visible legend); the rest are Very Light Grey tags in medium ink. Stacked below `lg`. Technology names and the main stack live in `content/shared.ts` (not translated); group names in the dictionaries.
 
+### Segmented Tabs
+The generic choice between a few views (`SegmentedTabs`, Base UI Tabs): segments on a Very Light Grey track with a 4px inset and the comma corner, 44px high, 14px semibold Slate Grey labels with an optional count at 60 % opacity. The selected segment turns Deep Black with white text and the comma corner; the others darken to ink on hover. Full width below `sm` (the segments share it), fitted to the labels above. The selected panel fills the height the control leaves.
+
+### Tag
+`Tag`: a short fact or a technology, 10px radius with the comma corner. Two tones: `ink` (Deep Black, white text) for what matters most, `surface` (Very Light Grey, ink text) for the rest. Size by context: 14px in the skills sheet, 12px on a product card.
+
+### Media Card
+`MediaCard`: a header, a media slot, then the text, with no fill or border of its own. It spans three rows of its parent grid (`grid-rows-subgrid`), so cards side by side align their headers, media and text on the same lines.
+
+### Carousel
+`Carousel`: a horizontal scroll-snap track with previous and next arrows (44px Very Light Grey chips with the comma corner, ink on hover) and a counter of the slides in view (« 01–03 / 06 »), above or below the track. Several slides can be in view; those out of view are `inert`, and a live region names the ones that come into view. Optional tabs above the track jump to a slide.
+
+### Projects by product
+The projects are sorted by kind of product (« Grand public », « Métier · SaaS », « E-commerce »): Segmented Tabs pick the category, each category is a Carousel of Product Cards, one card per product. Designed for the phone first: one card per view with the next one peeking to invite the swipe, then two cards from `sm` and three on `lg` (two when the category holds two products). The arrows and the counter sit under the cards.
+- **Height on `lg`:** the section is at least one screen high (never under 44rem). The cards take what the header and the tabs leave and their screens absorb the difference, never below 9rem; when the text needs more (a long card on a 1280×800 screen), the section grows rather than squeezing the screens.
+- **Product Card** (a Media Card): the client and the length of the mission (« Vancelian • 3 ans ») in 14px semibold ink, with what the company does under it in Ash Grey; the screens; then the product's name (20px semibold ink, an `h3`) with its support and technologies in Ash Grey (« Mobile · Flutter »), its key facts as small ink Tags, what it is for (Body, Slate Grey), the contribution (Body, ink, led by a semibold « Contribution : ») and the technical note. Tags carry facts about the product or how it was run, never technologies.
+- **Technical note:** the cross-cutting foundation (architecture, back-end, CI/CD, tests, monitoring), written as a technical note rather than a story, under a hairline and captioned « Note technique » in Ash Grey.
+- **No screens yet:** the stage stays empty, so adding screens later moves nothing. A text that is not known yet (empty in the dictionary) is not drawn.
+- The data lives in `content/shared.ts` (`products` with their client, technologies and mockups; `productCategories` for the categories and their order) and the dictionaries (`projects.categories`, `projects.items` per client, `projects.apps` per product), all keyed by id.
+
 ### Device Mockup Stage (signature)
-Transparent device PNGs, with their own frame and shadow, placed by percentage on a Very Light Grey stage with a 24px radius and the comma corner. Devices may be cropped by the stage edge. The stage carries one `aria-label`; the images are decorative.
+Transparent device PNGs, with their own frame and shadow, side by side on a Very Light Grey stage with a 24px radius and the comma corner. The stage's size comes from its container (4:3 below `lg`, the card's free height on `lg`, where it adds nothing to the card's own height). Phones stand from 4 % below the top edge at 112 % of the stage's height, so they run past the bottom edge and are cropped; they shrink only when the row would be wider than the stage. A browser window sits centred within 88 % of the stage. Helpers in `shared.ts`: `phones(...)` and `browser(...)`. The stage carries one `aria-label`; the images are decorative.
 
 ### Motion
 - **Section entrances:** one orchestrated moment per section. The hero copy staggers in on load; later sections use `Reveal`, a single fade and 24px lift over 700 ms (ease-out) when the block first scrolls into view.

@@ -184,54 +184,182 @@
   "projects": {
     "title": "Applicazioni aduprate ogni ghjornu",
     "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
-    "carouselLabel": "Rializazioni",
+    "categoriesLabel": "Catégories de réalisations",
+    "categories": {
+      "consumer": {
+        "label": "Grand public",
+        "title": "Applications grand public"
+      },
+      "business": {
+        "label": "Métier · SaaS",
+        "title": "Applications métier et SaaS"
+      },
+      "ecommerce": {
+        "label": "E-commerce",
+        "title": "E-commerce"
+      }
+    },
     "slideLabel": "{current} nant’à {total}",
-    "previous": "Rializazione precedente",
-    "next": "Rializazione seguente",
-    "contextLabel": "U bisognu",
-    "contributionLabel": "U mo cuntributu",
+    "previous": "Réalisations précédentes",
+    "next": "Réalisations suivantes",
+    "contributionLabel": "Contribution :",
+    "noteLabel": "Note technique",
     "items": {
       "vancelian": {
         "client": "Vancelian",
-        "visualAlt": "Trè screni di l’applicazione Vancelian : accolta cù u saldu, prughjettu di sparagnu è simulatore",
-        "support": "Mobile & web",
-        "domain": "Finanza",
-        "context": "Un’applicazione bancaria per u grande publicu, arricchita ogni settimana senza mai interrompe u serviziu.",
-        "contribution": "Sviluppu di i percorsi conti, sparagnu, cripto è attivi numerichi, è di i simulatori di sparagnu, nant’à mobile è web.",
-        "impact": "Più di 100 000 utilizatori"
+        "duration": "3 ans",
+        "about": "Fintech d’épargne et d’investissement"
       },
       "pro-btp": {
         "client": "PRO BTP",
-        "visualAlt": "Screni d’accolta è di salute di l’applicazioni PRO BTP, Audiens è MSEE",
-        "support": "Mobile",
-        "domain": "Prutezzione suciale",
-        "context": "Grandi attori di a prutezzione suciale volenu ognunu un’applicazione di mutuale à i so culori.",
-        "contribution": "Una basa cumuna declinata in applicazioni dedicate (spaziu aderente, salute) per PRO BTP, Audiens, Eiffage è Vinci.",
-        "impact": "Una basa, parechje applicazioni"
+        "duration": "2 ans",
+        "about": "Protection sociale du BTP"
       },
       "oscaro-power": {
         "client": "Oscaro Power",
-        "visualAlt": "Pagina pruduttu d’un kit sulare nant’à a buttea Oscaro Power è dui screni di l’applicazione di seguitu",
-        "support": "Web & mobile",
-        "domain": "Energia sulare",
-        "context": "Vende kit sulari adattati à ogni stallazione, po seguità i clienti una volta i pannelli in serviziu.",
-        "contribution": "Buttea in linea cù un cunfiguratore di kit à misura, è un’applicazione mobile per seguità a pruduzzione è u cunsumu in tempu reale."
+        "duration": "1 an et demi",
+        "about": "Kits solaires d’Oscaro"
       },
       "cgsi": {
         "client": "CGSI",
-        "visualAlt": "Tavulinu di bordu di u prugramma ixbat è catalogu di cumpre di l’applicazione mobile",
-        "support": "Mobile",
-        "domain": "Custruzzione",
-        "context": "Permette à i capi di cantiere di cummandà u so materiale direttamente da u terrenu.",
-        "contribution": "Applicazione mobile ligata à u prugramma di gestione ixbat : catalogu è cumande à u depositu o ind’è i furnitori."
+        "duration": "1 an",
+        "about": "Éditeur de l’ERP ixbat"
       },
       "pote-match": {
         "client": "Pote&Match",
-        "visualAlt": "Tavulinu di bordu di club Pote&Match è pagina trofei di l’applicazione di i tifosi",
-        "support": "Mobile & web",
-        "domain": "Sport",
-        "context": "Fà campà ghjochi, prunostichi è ricumpense à i tifosi, è mustrà à i club l’impegnu di a so cumunità.",
-        "contribution": "Funzioni nove nant’à l’applicazione di i tifosi è nant’à u tavulinu di bordu di i club."
+        "duration": "2 mois",
+        "about": "Jeu de pronostics sportifs"
+      },
+      "pourliche": {
+        "client": "Pourliche",
+        "duration": "1 semaine",
+        "about": ""
+      }
+    },
+    "apps": {
+      "vancelian-app": {
+        "name": "Application Vancelian",
+        "support": "Mobile",
+        "context": "L’application grand public d’épargne et d’investissement.",
+        "contribution": "Les parcours comptes, épargne, cryptos et actifs numériques, et les simulateurs d’épargne.",
+        "tags": [
+          "Plus de 100 000 utilisateurs",
+          "Livraison hebdomadaire",
+          "Refonte de l’architecture"
+        ],
+        "note": "Monorepo en Domain-Driven Design et Clean Architecture, CI/CD, tests unitaires et d’intégration, monitoring avec Sonar et Datadog.",
+        "screensAlt": "Trois écrans de l’application Vancelian : accueil avec le solde, projet d’épargne et simulateur"
+      },
+      "vancelian-business": {
+        "name": "Vancelian Business",
+        "support": "Web",
+        "context": "La plateforme SaaS B2B qui ouvre ces services aux professionnels.",
+        "contribution": "",
+        "tags": [],
+        "note": "Monorepo partagé avec l’écosystème Vancelian, en Domain-Driven Design et Clean Architecture.",
+        "screensAlt": ""
+      },
+      "vancelian-customer": {
+        "name": "Customer Dashboard",
+        "support": "Web",
+        "context": "L’interface du service client, pour suivre et accompagner les utilisateurs.",
+        "contribution": "",
+        "tags": [],
+        "note": "Monorepo partagé avec l’écosystème Vancelian, en Domain-Driven Design et Clean Architecture.",
+        "screensAlt": ""
+      },
+      "probtp-sante": {
+        "name": "PRO BTP Santé",
+        "support": "Mobile",
+        "context": "Le socle commun en marque blanche, décliné pour de grands groupes comme Vinci ou Eiffage.",
+        "contribution": "L’évolution du socle natif Swift et Java, puis sa migration vers Flutter.",
+        "tags": [
+          "Marque blanche",
+          "Plus de 40 applications"
+        ],
+        "note": "",
+        "screensAlt": "Écrans d’accueil des applications PRO BTP Santé et MSEE, générées par le socle"
+      },
+      "audiens": {
+        "name": "Audiens",
+        "support": "Mobile",
+        "context": "L’application des adhérents de la mutuelle Audiens.",
+        "contribution": "",
+        "tags": [],
+        "note": "",
+        "screensAlt": "Écran d’accueil de l’application Audiens"
+      },
+      "probtp-stages": {
+        "name": "PRO BTP Stages",
+        "support": "",
+        "context": "L’application qui présente les offres de stages et d’alternances du groupe.",
+        "contribution": "",
+        "tags": [],
+        "note": "",
+        "screensAlt": ""
+      },
+      "coco": {
+        "name": "Coco",
+        "support": "Mobile",
+        "context": "L’application de suivi d’une installation solaire.",
+        "contribution": "L’affichage en temps réel de la production et de la consommation.",
+        "tags": [],
+        "note": "Microservices Nest.js partagés avec les autres applications Oscaro Power et le support, connexion unique (SSO) avec OAuth 2.0.",
+        "screensAlt": "Deux écrans de l’application Coco : accueil et suivi de la production"
+      },
+      "oscaro-shop": {
+        "name": "Boutique en ligne",
+        "support": "Web",
+        "context": "Le site e-commerce des kits et du matériel solaire.",
+        "contribution": "",
+        "tags": [],
+        "note": "Microservices Nest.js qui orchestrent la création des kits, partagés par les applications et le support.",
+        "screensAlt": "Page produit d’un kit solaire sur la boutique Oscaro Power"
+      },
+      "oscaro-configurator": {
+        "name": "Configurateur de kits",
+        "support": "Web",
+        "context": "Composer un kit solaire sur mesure à partir du catalogue.",
+        "contribution": "Le développement du configurateur web.",
+        "tags": [],
+        "note": "Microservices Nest.js qui orchestrent la création des kits, connexion unique (SSO) avec OAuth 2.0.",
+        "screensAlt": ""
+      },
+      "ixbat-mobile": {
+        "name": "Gestion de chantiers",
+        "support": "Mobile",
+        "context": "L’application de chantier reliée à l’ERP ixbat.",
+        "contribution": "Le catalogue et les commandes de matériel, au dépôt ou chez les fournisseurs.",
+        "tags": [],
+        "note": "Nouvelles routes d’API REST en Java (Spring Boot) sur le back-end existant.",
+        "screensAlt": "Catalogue d’achats de l’application mobile de gestion de chantiers"
+      },
+      "potematch-game": {
+        "name": "Le jeu",
+        "support": "Web",
+        "context": "Pronostics, défis et trophées pour les supporters.",
+        "contribution": "De nouvelles fonctionnalités.",
+        "tags": [],
+        "note": "Nouveaux services Nest.js.",
+        "screensAlt": "Page trophées du jeu Pote&Match"
+      },
+      "potematch-dashboard": {
+        "name": "Tableau de bord clubs",
+        "support": "Web",
+        "context": "Le suivi de l’engagement des supporters, pour les clubs partenaires.",
+        "contribution": "",
+        "tags": [],
+        "note": "Nouveaux services Nest.js.",
+        "screensAlt": "Tableau de bord club de Pote&Match"
+      },
+      "pourliche": {
+        "name": "Pourliche",
+        "support": "",
+        "context": "Un calculateur de pourboires pour le service en restaurant.",
+        "contribution": "",
+        "tags": [],
+        "note": "",
+        "screensAlt": ""
       }
     }
   },

@@ -216,7 +216,7 @@
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Tags, captions, meta, carousel tabs."
+        "purpose": "Tags, captions, meta, segmented tabs."
       }
     },
     "shadows": [
@@ -301,7 +301,7 @@
       "name": "Tab Chip",
       "kind": "chip",
       "refersTo": "tab-chip",
-      "description": "Carousel tabs and language switcher: surface at rest, ink when current.",
+      "description": "Segmented tabs, carousel tabs and language switcher: surface at rest, ink when current.",
       "html": "<div class=\"ds-chip-row\"><button class=\"ds-chip\" aria-current=\"true\">Vancelian</button><button class=\"ds-chip\">PRO BTP</button><button class=\"ds-chip\">Oscaro Power</button></div>",
       "css": ".ds-chip-row { display: flex; flex-wrap: wrap; gap: 8px; } .ds-chip { padding: 6px 12px; border: none; border-radius: 10px 10px 10px 0; background: var(--surface, #f3f4f4); color: var(--ink-soft, #4a5354); font-family: 'League Spartan', var(--font-league-spartan, sans-serif); font-size: 14px; font-weight: 600; cursor: pointer; transition: color 150ms, background-color 150ms; } .ds-chip:hover { color: var(--ink, #151515); } .ds-chip[aria-current=true] { background: var(--ink, #151515); color: #ffffff; } .ds-chip:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(128,141,142,0.5); }"
     },

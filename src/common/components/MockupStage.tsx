@@ -3,40 +3,51 @@ import type { Mockup } from "@/content/shared";
 import { cn } from "cn";
 
 /**
- * Device mockups placed by percentage on a clipped stage. The stage's own classes set its
- * shape and background; `maxWidth` is its widest rendered width, used to pick image sizes.
+ * Device mockups side by side on a stage whose size comes from its container. Phones stand from the top
+ * edge and run past the bottom one (cropped), shrinking only when the row would be wider than the stage;
+ * a browser window sits centred within 88 % of the stage's width.
+ * The stage's own classes set its shape, size and background; `maxWidth` is its widest rendered width,
+ * used to pick image sizes.
  */
 export const MockupStage = ({
   mockups,
   maxWidth,
   alt,
   className,
-  itemClassName,
 }: {
   mockups: Mockup[];
   maxWidth: number;
   /** Describes the whole composition; the images themselves are decorative. */
   alt: string;
   className?: string;
-  itemClassName?: (index: number) => string | undefined;
 }) => {
+  const share = Math.round(maxWidth / mockups.length);
   return (
     <div
       role="img"
       aria-label={alt}
-      className={cn("relative overflow-hidden", className)}
+      className={cn("flex justify-center overflow-hidden px-[3%]", className)}
     >
-      {mockups.map(({ src, width, height, left, top, size }, index) => (
-        <Image
+      {mockups.map(({ src, width, height, kind }) => (
+        <div
           key={src}
-          src={src}
-          width={width}
-          height={height}
-          alt=""
-          sizes={`(min-width: 768px) ${Math.round((maxWidth * size) / 100)}px, ${Math.round(size)}vw`}
-          className={cn("absolute h-auto max-w-none", itemClassName?.(index))}
-          style={{ left: `${left}%`, top: `${top}%`, width: `${size}%` }}
-        />
+          className={cn(
+            "flex h-full min-w-0 justify-center",
+            kind === "phone" ? "items-start pt-[4%]" : "flex-1 items-center",
+          )}
+        >
+          <Image
+            src={src}
+            width={width}
+            height={height}
+            alt=""
+            sizes={`(min-width: 768px) ${share}px, ${Math.round(100 / mockups.length)}vw`}
+            className={cn(
+              "w-auto max-w-full object-contain",
+              kind === "phone" ? "h-[112%] object-top" : "h-auto max-h-[88%] max-w-[88%]",
+            )}
+          />
+        </div>
       ))}
     </div>
   );

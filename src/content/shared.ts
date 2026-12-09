@@ -5,7 +5,7 @@ import {
   Wrench,
   type LucideIcon,
 } from "lucide-react";
-import type { ProjectId, SkillGroupId } from "@/i18n/types";
+import type { AppId, CategoryId, ProjectId, SkillGroupId } from "@/i18n/types";
 
 export const contact = {
   email: "gabriel@curinga.corsica",
@@ -31,73 +31,62 @@ export type Mockup = {
   src: string;
   width: number;
   height: number;
-  /** Left and top edges, in % of the card's width and height. */
-  left: number;
-  top: number;
-  /** Width, in % of the card's width. */
-  size: number;
+  /** A phone fills the stage's height; a browser window fits its width. */
+  kind: "phone" | "browser";
 };
 
-export type ProjectVisual = {
-  id: ProjectId;
-  /** Listed back to front. */
+/** A product: the client it was built for, its own technologies and its screens. */
+export type Product = {
+  id: AppId;
+  client: ProjectId;
+  /** The product's own technologies (cross-cutting ones go in its technical note). */
+  tech: string[];
+  /** Listed left to right; empty until screens exist (the stage then stays empty). */
   mockups: Mockup[];
-  /** Technologies shown as tags. TODO: fill in for each project. */
-  stack: string[];
 };
 
-const phone = (name: string, left: number, top = -1.7, size = 42.2): Mockup => ({
-  src: `/realisations/${name}.png`,
-  width: 1696,
-  height: 2800,
-  left,
-  top,
-  size,
-});
+/** Phone mockups: transparent 1696 × 2800 PNGs with their frame and shadow. */
+const phones = (...names: string[]): Mockup[] =>
+  names.map((name) => ({ src: `/realisations/${name}.png`, width: 1696, height: 2800, kind: "phone" }));
 
-/** Three phones side by side. */
-const phoneRow = (names: [string, string, string]) => names.map((name, i) => phone(name, [-1.4, 29.2, 59.75][i]));
+/** A browser-window mockup. */
+const browser = (name: string, width: number, height: number): Mockup[] => [
+  { src: `/realisations/${name}.png`, width, height, kind: "browser" },
+];
 
 /** Clients named under the hero. */
 export const clients = ["Vancelian", "PRO BTP", "Audiens", "Oscaro Power", "CGSI", "Pote&Match"];
 
-/** Visuals and non-translated data, in display order. */
-export const projectVisuals: ProjectVisual[] = [
+/** Products in display order within their category. */
+const products = {
+  "vancelian-app": { client: "vancelian", tech: ["Flutter"], mockups: phones("vancelian-accueil", "vancelian-epargne", "vancelian-simulateur") },
+  "probtp-sante": { client: "pro-btp", tech: ["Swift", "Java", "Flutter"], mockups: phones("probtp", "msee") },
+  audiens: { client: "pro-btp", tech: [], mockups: phones("audiens") },
+  "probtp-stages": { client: "pro-btp", tech: [], mockups: [] },
+  coco: { client: "oscaro-power", tech: ["Flutter"], mockups: phones("oscaro-app-accueil", "oscaro-app-suivi") },
+  "potematch-game": { client: "pote-match", tech: ["Next.js"], mockups: phones("potematch-trophees") },
+  "vancelian-business": { client: "vancelian", tech: ["React"], mockups: [] },
+  "vancelian-customer": { client: "vancelian", tech: [], mockups: [] },
+  "ixbat-mobile": { client: "cgsi", tech: ["Flutter"], mockups: phones("ixbat-app") },
+  "potematch-dashboard": { client: "pote-match", tech: [], mockups: browser("potematch-dashboard", 2220, 1752) },
+  pourliche: { client: "pourliche", tech: [], mockups: [] },
+  "oscaro-shop": { client: "oscaro-power", tech: [], mockups: browser("oscaro-power-web", 2220, 1236) },
+  "oscaro-configurator": { client: "oscaro-power", tech: ["React"], mockups: [] },
+} satisfies Record<AppId, Omit<Product, "id">>;
+
+const pick = (...ids: AppId[]): Product[] => ids.map((id) => ({ id, ...products[id] }) as Product);
+
+/** The projects section's categories, in tab order, each with its products in display order. */
+export const productCategories: { id: CategoryId; products: Product[] }[] = [
   {
-    id: "vancelian",
-    mockups: phoneRow(["vancelian-accueil", "vancelian-epargne", "vancelian-simulateur"]),
-    stack: [],
+    id: "consumer",
+    products: pick("vancelian-app", "probtp-sante", "audiens", "probtp-stages", "coco", "potematch-game"),
   },
   {
-    id: "pro-btp",
-    mockups: phoneRow(["probtp", "audiens", "msee"]),
-    stack: [],
+    id: "business",
+    products: pick("vancelian-business", "vancelian-customer", "ixbat-mobile", "potematch-dashboard", "pourliche"),
   },
-  {
-    id: "oscaro-power",
-    mockups: [
-      { src: "/realisations/oscaro-power-web.png", width: 2220, height: 1236, left: 2, top: 19.8, size: 67.9 },
-      phone("oscaro-app-accueil", 39.25, 3.4, 38),
-      phone("oscaro-app-suivi", 66.4, 3.4, 38),
-    ],
-    stack: [],
-  },
-  {
-    id: "cgsi",
-    mockups: [
-      { src: "/realisations/ixbat-web.png", width: 2220, height: 1486, left: 0.6, top: 7.9, size: 78.1 },
-      phone("ixbat-app", 61.7),
-    ],
-    stack: [],
-  },
-  {
-    id: "pote-match",
-    mockups: [
-      { src: "/realisations/potematch-dashboard.png", width: 2220, height: 1752, left: 0.6, top: 5.8, size: 70 },
-      phone("potematch-trophees", 61.7),
-    ],
-    stack: [],
-  },
+  { id: "ecommerce", products: pick("oscaro-shop", "oscaro-configurator") },
 ];
 
 
