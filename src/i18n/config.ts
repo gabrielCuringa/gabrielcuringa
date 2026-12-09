@@ -1,10 +1,21 @@
-export const locales = ["fr", "en", "co"] as const;
-export type Locale = (typeof locales)[number];
+/** Every locale the site has copy for: dictionaries, names and types cover all of them. */
+export const configuredLocales = ["fr", "en", "co"] as const;
+export type Locale = (typeof configuredLocales)[number];
 export const defaultLocale: Locale = "fr";
 
 /**
+ * Configured but not published: no route, no static page, no entry in the switcher or the hreflang
+ * alternates, and their URLs fall back to French. Corsican waits for a native speaker's review.
+ * Empty this list to publish them again.
+ */
+const disabledLocales: readonly Locale[] = ["co"];
+
+/** The published locales, the only ones routing, metadata and the language switcher use. */
+export const locales: readonly Locale[] = configuredLocales.filter((locale) => !disabledLocales.includes(locale));
+
+/**
  * Each locale's name in its own language (an endonym): the same in every locale, so it lives here and
- * not in the dictionaries. Adding a locale to `locales` makes this fail to type-check until it is named.
+ * not in the dictionaries. Adding a locale to `configuredLocales` makes this fail to type-check until it is named.
  */
 export const localeNames: Record<Locale, string> = {
   fr: "Français",

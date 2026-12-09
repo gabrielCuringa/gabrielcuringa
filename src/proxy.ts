@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { defaultLocale, locales } from "@/i18n/config";
+import { configuredLocales, defaultLocale, locales } from "@/i18n/config";
 
 const prefixed = (pathname: string, locale: string) =>
   pathname === `/${locale}` || pathname.startsWith(`/${locale}/`);
@@ -15,6 +15,14 @@ export function proxy(request: NextRequest) {
   }
 
   if (locales.some((locale) => prefixed(pathname, locale))) return;
+
+  // A configured but unpublished locale (/co/...) sends visitors to the French page, temporarily.
+  const disabled = configuredLocales.find((locale) => prefixed(pathname, locale));
+  if (disabled) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.slice(disabled.length + 1) || "/";
+    return NextResponse.redirect(url, 307);
+  }
 
   // No prefix: render the French route while keeping the URL.
   const url = request.nextUrl.clone();

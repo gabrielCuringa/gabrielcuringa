@@ -60,7 +60,7 @@ export const MobileMenu = ({
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((value) => !value)}
-        className="flex size-10 items-center justify-center rounded-md rounded-bl-none bg-surface text-ink transition-colors duration-200 hover:bg-ink hover:text-white aria-expanded:bg-ink aria-expanded:text-white"
+        className="flex size-10 items-center justify-center rounded-md bg-surface text-ink transition-colors duration-200 hover:bg-ink hover:text-white aria-expanded:bg-ink aria-expanded:text-white"
       >
         <Icon className="size-5" aria-hidden />
         <span className="sr-only">{nav.menu}</span>
@@ -82,7 +82,9 @@ export const MobileMenu = ({
                   aria-current={id === active ? "location" : undefined}
                   className={cn(
                     "flex min-h-14 items-center font-heading text-2xl leading-tight transition-colors",
-                    id === active ? "font-bold text-ink" : "font-semibold text-ink-soft hover:text-ink",
+                    id === active
+                      ? "font-bold text-ink"
+                      : "font-semibold text-ink-soft hover:text-ink",
                   )}
                 >
                   {labels[id]}
@@ -93,7 +95,10 @@ export const MobileMenu = ({
           <LocaleLink
             href="#contact"
             onClick={close}
-            className={cn(buttonVariants({ size: "lg" }), "h-12 rounded-md rounded-bl-none text-base")}
+            className={cn(
+              buttonVariants({ size: "lg" }),
+              "h-12 rounded-md rounded-bl-none text-base",
+            )}
           >
             <span className="cap-center">{nav.contact}</span>
           </LocaleLink>

@@ -16,7 +16,7 @@ export const LanguageSwitcher = ({ label }: { label: string }) => {
   const locale = useLocale();
   return (
     <nav aria-label={label}>
-      <ButtonGroup className="gap-0.5 rounded-md rounded-bl-none bg-surface p-1">
+      <ButtonGroup className="gap-0.5 rounded-md bg-surface p-1">
         {locales.map((code) => {
           const current = code === locale;
           return (
@@ -34,7 +34,7 @@ export const LanguageSwitcher = ({ label }: { label: string }) => {
                 // Stretches the touch area to 44px high without changing the option's look.
                 "after:absolute after:inset-x-0 after:-inset-y-2",
                 current
-                  ? "rounded-bl-none bg-ink text-white"
+                  ? "bg-ink text-white"
                   : "text-ink-soft hover:bg-background hover:text-ink",
               )}
             >

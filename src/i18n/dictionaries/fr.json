@@ -19,7 +19,7 @@
     "tagline": "Ingénieur logiciel · mobile & web"
   },
   "hero": {
-    "kicker": "Ingénieur logiciel indépendant",
+    "kicker": "Ingénieur logiciel",
     "status": "Corse et à distance",
     "title": "Concevoir, développer, accompagner.",
     "lead": "Des solutions fiables et maintenables, au service de votre métier et de vos utilisateurs.",
@@ -234,10 +234,7 @@
         "support": "Mobile",
         "context": "Applications bancaires de la fintech sur un socle commun, pour deux zones réglementées : UE et Émirats.",
         "contribution": "KYC, comptes, épargne, cryptos et actifs numériques, simulateurs d’épargne, programme de fidélité.",
-        "tags": [
-          "+100k utilisateurs",
-          "Livraison hebdo."
-        ],
+        "tags": ["+100k utilisateurs", "Livraison hebdo."],
         "note": "Refonte en monorepo, Domain-Driven Design et Clean Architecture. KYC avec Onfido, CI/CD, tests, monitoring Sonar et Datadog.",
         "screensAlt": "Trois écrans de l’application Vancelian : accueil avec le solde, projet d’épargne et simulateur"
       },
@@ -246,10 +243,7 @@
         "support": "Web",
         "context": "Plateforme SaaS B2B qui ouvre les services Vancelian aux professionnels.",
         "contribution": "La gestion des portefeuilles rémunérés et l’achat-vente de crypto-actifs.",
-        "tags": [
-          "Clientèle professionnelle",
-          "Crypto-actifs"
-        ],
+        "tags": ["Clientèle professionnelle", "Crypto-actifs"],
         "note": "Monorepo partagé avec l’écosystème Vancelian, en Domain-Driven Design et Clean Architecture.",
         "screensAlt": ""
       },
@@ -258,10 +252,7 @@
         "support": "Web",
         "context": "Interface du service client, pour suivre et accompagner les utilisateurs.",
         "contribution": "L’administration et le pilotage des fonctionnalités développées pour les applications UE & AE.",
-        "tags": [
-          "Back-office",
-          "Conformité"
-        ],
+        "tags": ["Back-office", "Conformité"],
         "note": "Interfacé avec l’ensemble des prestataires de la fintech, du réglementaire au KYC.",
         "screensAlt": ""
       },
@@ -270,10 +261,7 @@
         "support": "Mobile",
         "context": "Application espace adhérent de sa protection sociale.",
         "contribution": "Nouvelles fonctionnalités du dossier de santé et maintenance de l’existant.",
-        "tags": [
-          "Marque blanche",
-          "+40 applications"
-        ],
+        "tags": ["Marque blanche", "+40 applications"],
         "note": "Socle commun en marque blanche, décliné pour Vinci ou Eiffage : évolution en natif Swift et Java, puis migration vers Flutter.",
         "screensAlt": "Écrans d’accueil des applications PRO BTP Santé, MSEE et Audiens, générées par le socle"
       },
@@ -282,10 +270,7 @@
         "support": "Mobile",
         "context": "Application de gestion d’une installation solaire et de suivi de la consommation/production énergétique.",
         "contribution": "Dashboard de suivi, paramètrage du hardware qui sert au pilotage",
-        "tags": [
-          "Temps réel",
-          "Domotique"
-        ],
+        "tags": ["Temps réel", "Domotique"],
         "note": "Connexion unique (SSO) avec OAuth 2.0, données temps réel transmises par SSE (Server-Sent Event).",
         "screensAlt": "Deux écrans de l’application Coco : accueil et suivi de la production"
       },
@@ -303,10 +288,7 @@
         "support": "Web",
         "context": "Configurateur web de kits solaires sur mesure.",
         "contribution": "Le configurateur et son API : un SDK calcule le kit selon les choix de l’utilisateur, et des articles sont mis en avant selon la période.",
-        "tags": [
-          "Visualisation 3D",
-          "Calepinage interactif"
-        ],
+        "tags": ["Visualisation 3D", "Calepinage interactif"],
         "note": "Microservices Nest.js qui orchestrent la création des kits, connexion unique (SSO) avec OAuth 2.0.",
         "screensAlt": "Deux écrans du configurateur Oscaro Power : le kit posé en 3D sur un toit, puis le calepinage des panneaux"
       },
@@ -315,9 +297,7 @@
         "support": "Mobile",
         "context": "Application de chantier reliée à l’ERP ixbat.",
         "contribution": "Le catalogue et les commandes de matériel, au dépôt ou chez les fournisseurs.",
-        "tags": [
-          "Connecté à l’ERP"
-        ],
+        "tags": ["Connecté à l’ERP"],
         "note": "Nouvelles routes d’API REST en Java (Spring Boot) sur le back-end existant.",
         "screensAlt": "Catalogue d’achats de l’application mobile de gestion de chantiers"
       },
@@ -326,9 +306,7 @@
         "support": "Web",
         "context": "Jeu de pronostics, défis et trophées pour les supporters.",
         "contribution": "Le programme de fidélité : arène, palmarès, quêtes avec progression XP, trophées et boutique du partenaire, briefing des jeux, et la landing.",
-        "tags": [
-          "Jeu"
-        ],
+        "tags": ["Jeu"],
         "note": "Interface Next.js aux couleurs du club partenaire : header, boutique et liens de sa communauté, sous une navigation persistante.",
         "screensAlt": "Trois écrans du jeu Pote&Match : les trophées et la boutique de récompenses, les matchs de la Coupe du monde 2026 et le classement des participants"
       },
@@ -337,10 +315,7 @@
         "support": "Web",
         "context": "Back-office des clubs partenaires : jeux, joueurs et programme de fidélité.",
         "contribution": "Côté admin, les briques du jeu : quêtes, trophées, boutique du partenaire et briefings.",
-        "tags": [
-          "Back-office",
-          "Programme de fidélité"
-        ],
+        "tags": ["Back-office", "Programme de fidélité"],
         "note": "Back-office Next.js qui configure les briques affichées dans le jeu : quêtes, trophées, boutique du partenaire et briefings.",
         "screensAlt": "Accueil du back-office Pote&Match : statistiques des jeux et liste des joueurs, floutée"
       },
@@ -349,9 +324,7 @@
         "support": "Web",
         "context": "Application de répartition des pourboires entre l’équipe d’un restaurant, service par service.",
         "contribution": "Présences par service, calcul de la répartition des pourboires par service, gestion de l'équipe",
-        "tags": [
-          "Micro SaaS"
-        ],
+        "tags": ["Micro SaaS"],
         "note": "Données et services de calcul de la répartition des pourboires sur Supabase.",
         "screensAlt": "Deux écrans de Pourliche : les pourboires du mois service par service, puis leur répartition par membre de l’équipe"
       },

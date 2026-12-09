@@ -31,7 +31,7 @@ Before calling a change done, run the type check and lint. For visual changes, l
 ```
 src/
   app/[lang]/          layout, page, not-found: the only route, under the [lang] root param
-  proxy.ts             French at the root (/), /fr → / redirect, /en and /co prefixed
+  proxy.ts             French at the root (/), /fr → / redirect, /en prefixed, unpublished locales (/co) → French
   i18n/                config (locales), get-dictionary, types (Dictionary), dictionaries/*.json, LocaleProvider, LocaleLink
   content/shared.ts    data that is NOT translated: contact, clients, mockup layouts, display order
   app/[lang]/_showcase/<section>/  one folder per page section: <Section>Section.tsx + components/ (private folder, not a route)
@@ -42,7 +42,7 @@ public/realisations/   device mockups (transparent PNGs with frame and shadow)
 
 ## Internationalisation
 
-- Locales: `fr` (default, served without prefix), `en`, `co`. Defined in `src/i18n/config.ts`.
+- Locales: `fr` (default, served without prefix), `en`, `co`. Defined in `src/i18n/config.ts`: `configuredLocales` has copy and types for all three; `locales` holds only the published ones (routing, metadata, switcher). `co` is switched off in `disabledLocales` until it is reviewed: keep its dictionary up to date anyway.
 - Every user-visible string, including `aria-label`s and alt texts, goes in `src/i18n/dictionaries/{fr,en,co}.json`. Never hard-code copy in a component.
 - Change the three files together. Their shape is `Dictionary` in `src/i18n/types.ts`; `get-dictionary.ts` checks each file with `satisfies`, so a missing or misspelled key fails `tsc`.
 - Server components call `getDictionary()` / `getLocale()` (they read the `lang` root param); pass the needed slice down as props. Client components never import the dictionaries.
