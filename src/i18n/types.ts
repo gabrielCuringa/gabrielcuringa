@@ -1,7 +1,7 @@
 /** Product categories of the projects section; their order and products are in `content/shared.ts`. */
 export type CategoryId = "consumer" | "business" | "ecommerce";
 
-export type ProjectId = "vancelian" | "pro-btp" | "oscaro-power" | "cgsi" | "pote-match" | "pourliche";
+export type ProjectId = "vancelian" | "pro-btp" | "oscaro-power" | "cgsi" | "pote-match" | "pourliche" | "muntalinu";
 
 /** The applications built for each project; which project they belong to and their screens are in `content/shared.ts`. */
 export type AppId =
@@ -9,15 +9,14 @@ export type AppId =
   | "vancelian-business"
   | "vancelian-customer"
   | "probtp-sante"
-  | "audiens"
-  | "probtp-stages"
   | "coco"
   | "oscaro-shop"
   | "oscaro-configurator"
   | "ixbat-mobile"
   | "potematch-game"
   | "potematch-dashboard"
-  | "pourliche";
+  | "pourliche"
+  | "muntalinu";
 
 /** Technical groups of the skills section; order and technologies are in `content/shared.ts`. */
 export type SkillGroupId = "frontend" | "mobile" | "backend" | "architecture" | "quality" | "cloud";
@@ -90,8 +89,10 @@ export type Dictionary = {
     next: string;
     /** Leads a product's contribution sentence, punctuation included. */
     contributionLabel: string;
-    /** Caption of a product's technical note. */
-    noteLabel: string;
+    /** Shown in place of the length for a product still being built. */
+    inProgress: string;
+    /** Buttons of the screens and of their full-screen view; `open` takes `{current}` and `{total}`. */
+    screens: { open: string; openSingle: string; close: string; previous: string; next: string };
     /** The clients, shared by their products. */
     items: Record<
       ProjectId,
@@ -99,8 +100,6 @@ export type Dictionary = {
         client: string;
         /** Length of the mission, e.g. "3 ans"; empty to show the client alone. */
         duration: string;
-        /** What the company does, in a few words; empty when the product is the company. */
-        about: string;
       }
     >;
     /** The products, each shown as a card in its category. Empty texts are not drawn. */
@@ -108,6 +107,8 @@ export type Dictionary = {
       AppId,
       {
         name: string;
+        /** Length of this product's work when it differs from the client's mission (e.g. "1 an"). */
+        duration?: string;
         /** "Mobile", "Web"…; empty until known. */
         support: string;
         /** What the product is for, in one sentence. */

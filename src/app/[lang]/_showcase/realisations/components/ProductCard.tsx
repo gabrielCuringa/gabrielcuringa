@@ -6,8 +6,11 @@ import type { Dictionary } from "@/i18n/types";
 
 type Projects = Dictionary["projects"];
 
-/** Stage of the product's screens: 4:3 below `lg`, the card's free height on `lg` (the section fits the screen). */
-const stage = "aspect-[4/3] w-full rounded-xl rounded-bl-none bg-surface lg:aspect-auto lg:h-full lg:contain-size";
+/**
+ * Stage of the product's screens: a fixed ratio (16:10, 2:1 on `lg`) on a card whose width never depends on
+ * the category, so the stage keeps the same size whichever category is selected.
+ */
+const stage = "aspect-[16/10] w-full rounded-xl rounded-bl-none bg-surface lg:aspect-[2/1]";
 
 /**
  * One product of the projects section: who it was built for and for how long, its screens, then its name
@@ -25,11 +28,12 @@ export const ProductCard = ({
   product: Product;
   copy: Projects["apps"][Product["id"]];
   client: Projects["items"][Product["client"]];
-  labels: Pick<Projects, "contributionLabel" | "noteLabel">;
+  labels: Pick<Projects, "contributionLabel" | "screens" | "inProgress">;
   /** Widest rendered width of the stage, in px, to pick image sizes. */
   stageWidth: number;
 }) => {
-  const caption = [copy.support, ...product.tech].filter(Boolean).join(" · ");
+  const duration = product.inProgress ? labels.inProgress : copy.duration || client.duration;
+  const tech = product.tech.join(" · ");
   return (
     <MediaCard
       className="h-full"
@@ -37,26 +41,38 @@ export const ProductCard = ({
         <>
           <p className="text-sm font-semibold text-ink">
             {client.client}
-            {client.duration && ` • ${client.duration}`}
+            {duration && ` • ${duration}`}
           </p>
-          {client.about && <p className="text-sm text-ink-muted">{client.about}</p>}
         </>
       }
       media={
         product.mockups.length > 0 ? (
-          <MockupStage mockups={product.mockups} maxWidth={stageWidth} alt={copy.screensAlt} className={stage} />
+          <MockupStage
+            mockups={product.mockups}
+            maxWidth={stageWidth}
+            alt={copy.screensAlt}
+            labels={labels.screens}
+            zoomable={!product.inProgress}
+            className={stage}
+          />
         ) : (
           <div aria-hidden className={stage} />
         )
       }
+      footer={
+        copy.note && <p className="border-t border-border pt-3 text-sm text-pretty text-ink-soft">{copy.note}</p>
+      }
     >
       <h3 className="flex flex-wrap items-baseline gap-x-2">
         <span className="font-heading text-xl leading-tight font-semibold text-ink">{copy.name}</span>
-        {caption && (
-          <span className="text-sm font-medium text-ink-muted">
-            {/* Flex drops the space between the two spans, so screen readers would hear "CocoMobile". */}
+        {(copy.support || tech) && (
+          <span className="text-sm font-medium">
+            {/* Flex drops the space between the spans, so screen readers would hear "CocoMobile". */}
             <span className="sr-only">, </span>
-            {caption}
+            {/* The support in Ash Grey, the technologies in ink: two kinds of fact, two tones. */}
+            {copy.support && <span className="text-ink-muted">{copy.support}</span>}
+            {copy.support && tech && <span className="text-ink-muted"> · </span>}
+            {tech && <span className="font-semibold text-ink">{tech}</span>}
           </span>
         )}
       </h3>
@@ -73,12 +89,6 @@ export const ProductCard = ({
       {copy.contribution && (
         <p className="text-base text-pretty text-ink">
           <span className="font-semibold">{labels.contributionLabel}</span> {copy.contribution}
-        </p>
-      )}
-      {copy.note && (
-        <p className="flex flex-col gap-0.5 border-t border-border pt-3 text-sm text-pretty text-ink-soft">
-          <span className="font-semibold text-ink-muted">{labels.noteLabel}</span>
-          {copy.note}
         </p>
       )}
     </MediaCard>
