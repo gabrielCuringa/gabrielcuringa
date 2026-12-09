@@ -19,18 +19,18 @@ export const ProjectSlide = ({
       <ProjectVisual visual={visual} alt={project.visualAlt} />
       <article className="flex flex-col gap-4">
         <div className="flex flex-col gap-1">
-          <p className="text-sm font-semibold text-muted-foreground">
+          <p className="text-sm font-semibold text-ink-muted">
             {project.client} • {project.support}
           </p>
           <h3 className="font-heading text-3xl font-semibold tracking-heading text-ink">{project.domain}</h3>
         </div>
         <dl className="flex flex-col gap-3 text-sm leading-relaxed">
           <div>
-            <dt className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">{labels.contextLabel}</dt>
+            <dt className="text-xs font-semibold tracking-wide text-ink-muted uppercase">{labels.contextLabel}</dt>
             <dd className="text-ink-soft">{project.context}</dd>
           </div>
           <div>
-            <dt className="text-xs font-semibold tracking-wide text-muted-foreground uppercase">{labels.contributionLabel}</dt>
+            <dt className="text-xs font-semibold tracking-wide text-ink-muted uppercase">{labels.contributionLabel}</dt>
             <dd className="text-ink-soft">{project.contribution}</dd>
           </div>
         </dl>

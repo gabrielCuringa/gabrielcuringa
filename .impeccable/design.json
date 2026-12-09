@@ -34,6 +34,21 @@
           "#f2f5f5"
         ]
       },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ash Grey",
+        "canonical": "#647071",
+        "tonalRamp": [
+          "#131717",
+          "#2f3333",
+          "#4e5252",
+          "#6f7373",
+          "#909494",
+          "#b4b8b8",
+          "#d7dbdb",
+          "#f1f5f5"
+        ]
+      },
       "muted": {
         "role": "neutral",
         "displayName": "Steel Grey",

@@ -4,6 +4,7 @@ description: One-page showcase of an independent mobile & web software engineer,
 colors:
   ink: "#151515"
   ink-soft: "#4a5354"
+  ink-muted: "#647071"
   muted: "#808d8e"
   background: "#ffffff"
   surface: "#f3f4f4"
@@ -158,7 +159,8 @@ A near-monochrome palette: ink, white and a cool grey family. The client screens
 
 ### Neutral
 - **Slate Grey** (ink-soft): body copy and secondary text on white. It is the lightest grey allowed for paragraphs.
-- **Steel Grey** (muted): captions, meta, and the logo's dot and comma. Short labels only: it is too light for paragraphs.
+- **Ash Grey** (ink-muted): captions and meta on white (the header's role line, « Références » and the client names, a project's client line and field labels, the slide counter). It is the lightest grey that reads at 4.5:1 on white (5.1:1).
+- **Steel Grey** (muted): the logo's dot and comma only. At 3.4:1 on white it never carries text.
 - **White** (background): the page.
 - **Very Light Grey** (surface): cards, step cards, project visuals, quiet chips, the icon chip's surround.
 - **Hairline Grey** (border): hairlines, separators, input borders, and the hover state of surface pieces.
@@ -168,7 +170,7 @@ A near-monochrome palette: ink, white and a cool grey family. The client screens
 ### Named Rules
 **The No Accent Rule.** The interface has no accent colour. If something needs to stand out, use ink, weight or size, never a new hue.
 
-**The Readable Grey Rule.** Paragraphs are Slate Grey or darker on white, Mist Grey or lighter on dark. Steel Grey never carries a sentence.
+**The Readable Grey Rule.** Paragraphs are Slate Grey or darker on white, Mist Grey or lighter on dark. Short captions may go down to Ash Grey; Steel Grey never carries text.
 
 ## Typography
 
@@ -225,7 +227,7 @@ Direct and solid: one strong action per block.
 - **Shape:** 16px radius with the comma corner, 52px high, 22px side padding.
 - **Primary:** Deep Black fill, white 16px text, optional trailing arrow. On hover the arrow nudges 4px to the right (300 ms).
 - **Secondary:** a text button, ink text with a 1.5px Hairline Grey underline offset 6px. On hover the underline turns ink. It is the same height as the primary.
-- **Focus:** a visible ring in Steel Grey at 50 % opacity on every interactive element.
+- **Focus:** one mark for every interactive element, set once in `globals.css`: a solid 2px outline in `--ring` (Deep Black), offset 2px (4px on text buttons and links whose shape is only text). The contact panel sets `--ring` to white. Never `outline-none` on a control: in Tailwind 4 it also removes the focus outline that `focus-visible:outline-*` would draw.
 
 ### Chips (tab chips, language switcher)
 - **Style:** a Very Light Grey fill with Slate Grey 14px semibold text, a 10px radius with the comma corner, and 6px × 12px padding.
@@ -239,9 +241,11 @@ Direct and solid: one strong action per block.
 - **Internal Padding:** 24px.
 
 ### Navigation
-- **Header:** sticky and 80px high, on a 90 % white blur. It carries the animated logo with its role line in Steel Grey, then the section links, the language switcher and the contact button.
+- **Header:** sticky and 80px high, on a 90 % white blur. It carries the animated logo with its role line in Ash Grey, then the section links, the language switcher and the contact button. Only the logo is the home link (the role line sits outside it), so the link's spoken name contains all its visible text.
+- **Skip link:** the keyboard's first stop, « Aller au contenu », hidden above the viewport until focused, then a Deep Black chip with the comma corner at the top left. It leads to `<main id="contenu">`.
+- **Language switcher:** each code's accessible name starts with the visible code (« fr, Français »); an invisible extension makes each one 44px high to the touch.
 - **Section links:** Body size (16px) medium, Slate Grey, ink on hover. The link of the section in view turns bold ink, and that is its only mark; a hidden bold copy of the label reserves its width so nothing shifts. It carries `aria-current="location"`. The section in view comes from `ActiveSectionProvider` (React context), which watches the `<main>` sections; the linked ids are `navSections` in `content/shared.ts`.
-- **Mobile:** the section links are hidden below `lg`.
+- **Mobile:** below `lg` the section links move to a menu button (40px Very Light Grey chip with the comma corner, Deep Black while open). It opens a panel hanging under the header: the section links in 24px semibold Slate Grey on hairlines, bold ink for the section in view, then a full-width Contact button. A disclosure, not a modal: Escape closes it and returns focus to the button; a link, a tap outside or widening past `lg` close it too.
 
 ### Service Card (signature)
 Tactile and crisp: a stylised physical button.

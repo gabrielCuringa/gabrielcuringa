@@ -6,7 +6,7 @@ import { ContactLinks } from "./components/ContactLinks";
 export const ContactSection = ({ contact }: { contact: Dictionary["contact"] }) => {
   return (
     <section id="contact" aria-labelledby="contact-title" className="screen-section flex flex-col">
-      <div className="flex flex-1 flex-col bg-surface-dark">
+      <div className="flex flex-1 flex-col bg-surface-dark [--ring:var(--background)]">
         <Reveal className="mx-auto flex w-full max-w-7xl flex-1 flex-col px-5 pt-14 pb-8 md:px-8 md:pt-20">
           <div className="flex flex-1 flex-col justify-center gap-10 md:flex-row md:items-center md:justify-between">
             <div className="flex flex-col gap-6">

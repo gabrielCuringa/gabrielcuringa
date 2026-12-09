@@ -10,6 +10,7 @@ import { useActiveSection } from "./ActiveSectionProvider";
 
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { LogoAnimation } from "./LogoAnimation";
+import { MobileMenu } from "./MobileMenu";
 import { cn } from "cn";
 
 export const Header = ({
@@ -44,17 +45,15 @@ export const Header = ({
       )}
     >
       <div className="mx-auto flex h-(--header-h) max-w-7xl items-center justify-between gap-4 px-5 md:px-8">
-        <LocaleLink
-          href="#hero"
-          aria-label={nav.home}
-          className="flex flex-col rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
-        >
-          <LogoAnimation className="text-[26px]" />
-          <span className="font-heading text-xs font-medium text-muted-foreground">
-            {tagline}
-          </span>
-        </LocaleLink>
-        <div className="flex items-center gap-4 lg:gap-8">
+        {/* Only the name is the link: its accessible name ("Gabriel Curinga, back to top") then
+         * contains all of the link's visible text, which voice control relies on. */}
+        <div className="flex flex-col">
+          <LocaleLink href="#hero" aria-label={nav.home} className="w-fit rounded-sm focus-visible:outline-offset-4">
+            <LogoAnimation className="text-[26px]" />
+          </LocaleLink>
+          <span className="font-heading text-xs font-medium text-ink-muted">{tagline}</span>
+        </div>
+        <div className="flex items-center gap-3 sm:gap-4 lg:gap-8">
           <nav aria-label={nav.primary} className="hidden lg:block">
             <ul className="flex items-center gap-7">
               {navSections.map((id) => {
@@ -66,7 +65,7 @@ export const Header = ({
                       aria-current={current ? "location" : undefined}
                       data-label={labels[id]}
                       className={cn(
-                        "flex flex-col items-center rounded-xs px-1 py-2 text-base outline-none transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                        "flex flex-col items-center rounded-xs px-1 py-2 text-base transition-colors duration-200",
                         // A hidden bold copy of the label reserves the bold width, so the menu does not
                         // shift when the item of the section in view turns bold.
                         "after:invisible after:h-0 after:overflow-hidden after:font-bold after:content-[attr(data-label)]",
@@ -90,6 +89,7 @@ export const Header = ({
           >
             {nav.contact}
           </LocaleLink>
+          <MobileMenu nav={nav} labels={labels} />
         </div>
       </div>
     </header>

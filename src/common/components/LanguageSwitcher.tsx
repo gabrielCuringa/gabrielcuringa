@@ -26,14 +26,17 @@ export const LanguageSwitcher = ({ label }: { label: string }) => {
                 title={names[code]}
                 aria-current={current ? "page" : undefined}
                 className={cn(
-                  "block rounded-[calc(var(--radius-sm)-2px)] px-2 py-1 text-xs font-semibold uppercase transition-colors",
+                  "relative block rounded-[calc(var(--radius-sm)-2px)] px-2 py-1 text-xs font-semibold uppercase transition-colors",
+                  // Stretches the touch area to 44px high without changing the pill's look.
+                  "after:absolute after:inset-x-0 after:-inset-y-2.5",
                   current
                     ? "bg-ink text-white"
                     : "text-ink-soft hover:text-ink",
                 )}
               >
-                <span aria-hidden>{code}</span>
-                <span className="sr-only">{names[code]}</span>
+                {/* The name starts with the visible code, so "EN" can be said to a voice control. */}
+                {code}
+                <span className="sr-only">, {names[code]}</span>
               </a>
             </li>
           );

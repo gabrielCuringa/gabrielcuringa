@@ -5,6 +5,8 @@
   },
   "nav": {
     "primary": "Main navigation",
+    "skip": "Skip to content",
+    "menu": "Menu",
     "home": "Gabriel Curinga, back to top",
     "services": "Services",
     "method": "Method",
