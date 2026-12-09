@@ -51,7 +51,7 @@ export const SurfaceTab = ({
       )}
       <span
         className={cn(
-          "min-w-0 font-heading text-sm leading-tight font-semibold hyphens-auto text-ink transition-colors duration-75 ease-out group-data-active:text-white sm:text-base sm:whitespace-nowrap sm:hyphens-none",
+          "cap-center min-w-0 font-heading text-sm leading-tight font-semibold hyphens-auto text-ink transition-colors duration-75 ease-out group-data-active:text-white sm:text-base sm:whitespace-nowrap sm:hyphens-none",
           labelClassName,
         )}
       >

@@ -1,5 +1,5 @@
-import { ActiveSectionProvider } from "@/common/components/ActiveSectionProvider";
-import { Header } from "@/common/components/Header";
+import { ActiveSectionProvider } from "@/app/[lang]/_showcase/components/ActiveSectionProvider";
+import { Header } from "@/app/[lang]/_showcase/components/Header";
 import { SkipLink } from "@/common/components/SkipLink";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { ContactSection } from "@/app/[lang]/_showcase/contact/ContactSection";

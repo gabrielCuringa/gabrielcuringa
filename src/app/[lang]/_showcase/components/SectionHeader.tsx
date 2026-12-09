@@ -1,5 +1,5 @@
 import { cn } from "cn";
-import { Highlighted } from "./Highlighted";
+import { Highlighted } from "@/common/components/Highlighted";
 
 /**
  * A section's heading: the h2 and its description, nothing above them. The description sits under the

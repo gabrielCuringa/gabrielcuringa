@@ -24,7 +24,7 @@ export const MethodStep = ({
         aria-hidden
         className="flex size-8 items-center justify-center rounded-sm rounded-bl-none bg-ink font-heading text-sm font-semibold text-white tabular-nums"
       >
-        {index + 1}
+        <span className="cap-center">{index + 1}</span>
       </span>
       <h3 className="self-start font-heading text-xl leading-tight font-semibold text-balance text-ink">{step.title}</h3>
       <p className="flex items-center gap-1.5 text-sm font-medium text-ink-soft">

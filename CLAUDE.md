@@ -35,7 +35,8 @@ src/
   i18n/                config (locales), get-dictionary, types (Dictionary), dictionaries/*.json, LocaleProvider, LocaleLink
   content/shared.ts    data that is NOT translated: contact, clients, mockup layouts, display order
   app/[lang]/_showcase/<section>/  one folder per page section: <Section>Section.tsx + components/ (private folder, not a route)
-  common/components/   reusable pieces: Header, Brand (Logo, Semicolon), Carousel, MockupStage, Reveal, SectionHeader, Highlighted, PrimaryButton, SecondaryButton, ui/
+  app/[lang]/_showcase/components/ pieces shared by the showcase's sections: Header, MobileMenu, ActiveSectionProvider, SectionHeader
+  common/components/   pieces any app of the site could use: Brand (Logo, Semicolon), PrimaryButton, SecondaryButton, Carousel, MockupStage, Reveal, Highlighted, Tag, SurfaceTabs, ui/
 public/realisations/   device mockups (transparent PNGs with frame and shadow)
 ```
 
@@ -57,7 +58,7 @@ public/realisations/   device mockups (transparent PNGs with frame and shadow)
 
 - Components are arrow functions in a `const` (`export const Header = (…) => {…};`); Next.js special files declare the `const` then `export default` it. Hooks, helpers and Next.js functions (`generateMetadata`, `proxy`) stay `function` declarations.
 - Server components by default. Add `"use client"` only for state, effects or event handlers, and keep that component small (e.g. `ServicesShowcase`, `Carousel`, `Reveal`).
-- A section component composes; its parts go in the section's `components/` folder. Anything used by two sections moves to `src/common/components`.
+- A section component composes; its parts go in the section's `components/` folder. A piece shared by the showcase's sections (tied to the one-page: its sections, its navigation) goes in `app/[lang]/_showcase/components`; a piece any app of the site could use (design-system building blocks: buttons, tags, tabs, carousel…) goes in `src/common/components`.
 - Brand-specific data (positions, ids, order) goes in `content/shared.ts`, not in components.
 - New mockups: add the PNG to `public/realisations/`, then place it with a `Mockup` (`left`/`top`/`size` in % of the stage) in `shared.ts`; `MockupStage` renders it.
 - Accessibility is part of done: keyboard reachable, visible focus, `motion-reduce:` fallbacks on every animation, `inert` on off-screen content, decorative images with `alt=""` and a label on the composition.
