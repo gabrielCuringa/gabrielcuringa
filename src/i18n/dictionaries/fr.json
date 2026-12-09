@@ -170,55 +170,172 @@
   },
   "projects": {
     "title": "Des applications utilisées au quotidien",
-    "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
-    "carouselLabel": "Réalisations",
+    "lead": "**Finance, protection sociale, énergie, BTP, sport** : des applications mobiles et web en production, pour des secteurs exigeants.",
+    "categoriesLabel": "Catégories de réalisations",
+    "categories": {
+      "consumer": {
+        "label": "Grand public",
+        "title": "Applications grand public"
+      },
+      "business": {
+        "label": "Métier · SaaS",
+        "title": "Applications métier et SaaS"
+      },
+      "ecommerce": {
+        "label": "E-commerce",
+        "title": "E-commerce"
+      }
+    },
     "slideLabel": "{current} sur {total}",
-    "previous": "Réalisation précédente",
-    "next": "Réalisation suivante",
-    "contextLabel": "Le besoin",
-    "contributionLabel": "Contribution",
+    "previous": "Réalisations précédentes",
+    "next": "Réalisations suivantes",
+    "contributionLabel": "Contribution :",
+    "inProgress": "En cours de développement",
+    "screens": {
+      "open": "Agrandir l’écran {current} sur {total}",
+      "openSingle": "Agrandir l’écran",
+      "close": "Fermer",
+      "previous": "Écran précédent",
+      "next": "Écran suivant"
+    },
     "items": {
       "vancelian": {
         "client": "Vancelian",
-        "visualAlt": "Trois écrans de l’application Vancelian : accueil avec le solde, projet d’épargne et simulateur",
-        "support": "Mobile & web",
-        "domain": "Finance",
-        "context": "Une application bancaire grand public, enrichie chaque semaine sans interrompre le service.",
-        "contribution": "Développement des parcours comptes, épargne, cryptos et actifs numériques, et des simulateurs d’épargne, sur mobile et web.",
-        "impact": "Plus de 100 000 utilisateurs"
+        "duration": "3 ans"
       },
       "pro-btp": {
         "client": "PRO BTP",
-        "visualAlt": "Écrans d’accueil et de santé des applications PRO BTP, Audiens et MSEE",
-        "support": "Mobile",
-        "domain": "Protection sociale",
-        "context": "De grands acteurs de la protection sociale veulent chacun une application de mutuelle à leurs couleurs.",
-        "contribution": "Un socle commun décliné en applications dédiées (espace adhérent, santé) pour PRO BTP, Audiens, Eiffage et Vinci.",
-        "impact": "Un socle, plusieurs applications"
+        "duration": "2 ans"
       },
       "oscaro-power": {
         "client": "Oscaro Power",
-        "visualAlt": "Page produit d’un kit solaire sur la boutique Oscaro Power et deux écrans de l’application de suivi",
-        "support": "Web & mobile",
-        "domain": "Énergie solaire",
-        "context": "Vendre des kits solaires adaptés à chaque installation, puis suivre les clients une fois les panneaux en service.",
-        "contribution": "Boutique en ligne avec configurateur de kits sur mesure, et application mobile de suivi de la production et de la consommation en temps réel."
+        "duration": "1 an et demi"
       },
       "cgsi": {
         "client": "CGSI",
-        "visualAlt": "Tableau de bord du logiciel ixbat et catalogue d’achats de l’application mobile",
-        "support": "Mobile",
-        "domain": "BTP",
-        "context": "Permettre aux chefs de chantier de commander leur matériel directement depuis le terrain.",
-        "contribution": "Application mobile reliée au logiciel de gestion ixbat : catalogue et commandes au dépôt ou chez les fournisseurs."
+        "duration": "1 an"
       },
       "pote-match": {
         "client": "Pote&Match",
-        "visualAlt": "Tableau de bord club de Pote&Match et page trophées de l’application supporters",
-        "support": "Mobile & web",
-        "domain": "Sport",
-        "context": "Faire vivre jeux, pronostics et récompenses aux supporters, et montrer aux clubs l’engagement de leur communauté.",
-        "contribution": "Nouvelles fonctionnalités sur l’application supporters et sur le tableau de bord des clubs."
+        "duration": "2 mois"
+      },
+      "pourliche": {
+        "client": "Pourliche",
+        "duration": "1 semaine"
+      },
+      "muntalinu": {
+        "client": "Muntalinu",
+        "duration": ""
+      }
+    },
+    "apps": {
+      "vancelian-app": {
+        "name": "Vancelian UE & AE",
+        "support": "Mobile",
+        "context": "Applications bancaires de la fintech sur un socle commun, pour deux zones réglementées : UE et Émirats.",
+        "contribution": "KYC, comptes, épargne, cryptos et actifs numériques, simulateurs d’épargne, programme de fidélité.",
+        "tags": ["+100k utilisateurs", "Livraison hebdo."],
+        "note": "Refonte en monorepo, Domain-Driven Design et Clean Architecture. KYC avec Onfido, CI/CD, tests, monitoring Sonar et Datadog.",
+        "screensAlt": "Trois écrans de l’application Vancelian : accueil avec le solde, projet d’épargne et simulateur"
+      },
+      "vancelian-business": {
+        "name": "Vancelian Business",
+        "support": "Web",
+        "context": "Plateforme SaaS B2B qui ouvre les services Vancelian aux professionnels.",
+        "contribution": "La gestion des portefeuilles rémunérés et l’achat-vente de crypto-actifs.",
+        "tags": ["Clientèle professionnelle", "Crypto-actifs"],
+        "note": "Monorepo partagé avec l’écosystème Vancelian, en Domain-Driven Design et Clean Architecture.",
+        "screensAlt": ""
+      },
+      "vancelian-customer": {
+        "name": "Customer Dashboard",
+        "support": "Web",
+        "context": "Interface du service client, pour suivre et accompagner les utilisateurs.",
+        "contribution": "L’administration et le pilotage des fonctionnalités développées pour les applications UE & AE.",
+        "tags": ["Back-office", "Conformité"],
+        "note": "Interfacé avec l’ensemble des prestataires de la fintech, du réglementaire au KYC.",
+        "screensAlt": ""
+      },
+      "probtp-sante": {
+        "name": "PRO BTP Santé",
+        "support": "Mobile",
+        "context": "Application espace adhérent de sa protection sociale.",
+        "contribution": "Nouvelles fonctionnalités du dossier de santé et maintenance de l’existant.",
+        "tags": ["Marque blanche", "+40 applications"],
+        "note": "Socle commun en marque blanche, décliné pour Vinci ou Eiffage : évolution en natif Swift et Java, puis migration vers Flutter.",
+        "screensAlt": "Écrans d’accueil des applications PRO BTP Santé, MSEE et Audiens, générées par le socle"
+      },
+      "coco": {
+        "name": "Coco",
+        "support": "Mobile",
+        "context": "Application de gestion d’une installation solaire et de suivi de la consommation/production énergétique.",
+        "contribution": "Dashboard de suivi, paramètrage du hardware qui sert au pilotage",
+        "tags": ["Temps réel", "Domotique"],
+        "note": "Connexion unique (SSO) avec OAuth 2.0, données temps réel transmises par SSE (Server-Sent Event).",
+        "screensAlt": "Deux écrans de l’application Coco : accueil et suivi de la production"
+      },
+      "oscaro-shop": {
+        "name": "Boutique en ligne",
+        "support": "Web",
+        "context": "Site e-commerce des kits et du matériel solaire.",
+        "contribution": "Le plugin Shopify qui génère les kits solaires, et le design de la boutique.",
+        "tags": [],
+        "note": "Microservices Nest.js qui orchestrent la création des kits, partagés par les applications et le support.",
+        "screensAlt": "Page produit d’un kit solaire sur la boutique Oscaro Power"
+      },
+      "oscaro-configurator": {
+        "name": "Configurateur de kits",
+        "support": "Web",
+        "context": "Configurateur web de kits solaires sur mesure.",
+        "contribution": "Le configurateur et son API : un SDK calcule le kit selon les choix de l’utilisateur, et des articles sont mis en avant selon la période.",
+        "tags": ["Visualisation 3D", "Calepinage interactif"],
+        "note": "Microservices Nest.js qui orchestrent la création des kits, connexion unique (SSO) avec OAuth 2.0.",
+        "screensAlt": "Deux écrans du configurateur Oscaro Power : le kit posé en 3D sur un toit, puis le calepinage des panneaux"
+      },
+      "ixbat-mobile": {
+        "name": "Gestion de chantiers",
+        "support": "Mobile",
+        "context": "Application de chantier reliée à l’ERP ixbat.",
+        "contribution": "Le catalogue et les commandes de matériel, au dépôt ou chez les fournisseurs.",
+        "tags": ["Connecté à l’ERP"],
+        "note": "Nouvelles routes d’API REST en Java (Spring Boot) sur le back-end existant.",
+        "screensAlt": "Catalogue d’achats de l’application mobile de gestion de chantiers"
+      },
+      "potematch-game": {
+        "name": "Pote&Match",
+        "support": "Web",
+        "context": "Jeu de pronostics, défis et trophées pour les supporters.",
+        "contribution": "Le programme de fidélité : arène, palmarès, quêtes avec progression XP, trophées et boutique du partenaire, briefing des jeux, et la landing.",
+        "tags": ["Jeu"],
+        "note": "Interface Next.js aux couleurs du club partenaire : header, boutique et liens de sa communauté, sous une navigation persistante.",
+        "screensAlt": "Trois écrans du jeu Pote&Match : les trophées et la boutique de récompenses, les matchs de la Coupe du monde 2026 et le classement des participants"
+      },
+      "potematch-dashboard": {
+        "name": "Tableau de bord clubs",
+        "support": "Web",
+        "context": "Back-office des clubs partenaires : jeux, joueurs et programme de fidélité.",
+        "contribution": "Côté admin, les briques du jeu : quêtes, trophées, boutique du partenaire et briefings.",
+        "tags": ["Back-office", "Programme de fidélité"],
+        "note": "Back-office Next.js qui configure les briques affichées dans le jeu : quêtes, trophées, boutique du partenaire et briefings.",
+        "screensAlt": "Accueil du back-office Pote&Match : statistiques des jeux et liste des joueurs, floutée"
+      },
+      "pourliche": {
+        "name": "Pourliche",
+        "support": "Web",
+        "context": "Application de répartition des pourboires entre l’équipe d’un restaurant, service par service.",
+        "contribution": "Présences par service, calcul de la répartition des pourboires par service, gestion de l'équipe",
+        "tags": ["Micro SaaS"],
+        "note": "Données et services de calcul de la répartition des pourboires sur Supabase.",
+        "screensAlt": "Deux écrans de Pourliche : les pourboires du mois service par service, puis leur répartition par membre de l’équipe"
+      },
+      "muntalinu": {
+        "name": "Muntalinu",
+        "support": "Web",
+        "context": "Site e-commerce pour un castanéiculteur.",
+        "contribution": "Design de la boutique et mise en place d’un CMS.",
+        "tags": [],
+        "note": "Payload CMS intégré à l’application Next.js et configuré pour que l’exploitation gère ses produits et ses contenus en autonomie.",
+        "screensAlt": "Page d’accueil du site Muntalinu, floutée en attendant sa mise en ligne"
       }
     }
   },

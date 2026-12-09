@@ -183,55 +183,197 @@
   },
   "projects": {
     "title": "Applications people use every day",
-    "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
-    "carouselLabel": "Projects",
+    "lead": "**Finance, social protection, energy, construction, sport**: mobile and web apps in production, for demanding industries.",
+    "categoriesLabel": "Project categories",
+    "categories": {
+      "consumer": {
+        "label": "Consumer",
+        "title": "Consumer apps"
+      },
+      "business": {
+        "label": "Business · SaaS",
+        "title": "Business apps and SaaS"
+      },
+      "ecommerce": {
+        "label": "E-commerce",
+        "title": "E-commerce"
+      }
+    },
     "slideLabel": "{current} of {total}",
-    "previous": "Previous project",
-    "next": "Next project",
-    "contextLabel": "The need",
-    "contributionLabel": "What I built",
+    "previous": "Previous projects",
+    "next": "Next projects",
+    "contributionLabel": "Contribution:",
+    "inProgress": "In development",
+    "screens": {
+      "open": "Enlarge screen {current} of {total}",
+      "openSingle": "Enlarge the screen",
+      "close": "Close",
+      "previous": "Previous screen",
+      "next": "Next screen"
+    },
     "items": {
       "vancelian": {
         "client": "Vancelian",
-        "visualAlt": "Three Vancelian app screens: home with balance, savings project and simulator",
-        "support": "Mobile & web",
-        "domain": "Finance",
-        "context": "A consumer banking app, extended every week without ever interrupting service.",
-        "contribution": "Built the accounts, savings, crypto and digital-asset journeys, plus the savings simulators, on mobile and web.",
-        "impact": "100,000+ users"
+        "duration": "3 years"
       },
       "pro-btp": {
         "client": "PRO BTP",
-        "visualAlt": "Home and health screens from the PRO BTP, Audiens and MSEE apps",
-        "support": "Mobile",
-        "domain": "Social protection",
-        "context": "Major social protection providers each want a health-insurance app in their own colours.",
-        "contribution": "A shared foundation turned into dedicated apps (member area, health) for PRO BTP, Audiens, Eiffage and Vinci.",
-        "impact": "One foundation, several apps"
+        "duration": "2 years"
       },
       "oscaro-power": {
         "client": "Oscaro Power",
-        "visualAlt": "Solar kit product page on the Oscaro Power store and two screens of the monitoring app",
-        "support": "Web & mobile",
-        "domain": "Solar energy",
-        "context": "Sell solar kits tailored to each installation, then keep customers engaged once the panels are running.",
-        "contribution": "Online store with a custom kit configurator, and a mobile app to follow production and consumption in real time."
+        "duration": "1.5 years"
       },
       "cgsi": {
         "client": "CGSI",
-        "visualAlt": "ixbat management software dashboard and the mobile app’s purchasing catalogue",
-        "support": "Mobile",
-        "domain": "Construction",
-        "context": "Let site managers order their equipment straight from the building site.",
-        "contribution": "Mobile app connected to the ixbat management software: catalogue and orders from the depot or suppliers."
+        "duration": "1 year"
       },
       "pote-match": {
         "client": "Pote&Match",
-        "visualAlt": "Pote&Match club dashboard and trophies page of the fan app",
-        "support": "Mobile & web",
-        "domain": "Sport",
-        "context": "Bring games, predictions and rewards to fans, and show clubs how engaged their community is.",
-        "contribution": "New features in the fan app and in the clubs’ dashboard."
+        "duration": "2 months"
+      },
+      "pourliche": {
+        "client": "Pourliche",
+        "duration": "1 week"
+      },
+      "muntalinu": {
+        "client": "Muntalinu",
+        "duration": ""
+      }
+    },
+    "apps": {
+      "vancelian-app": {
+        "name": "Vancelian EU & AE",
+        "support": "Mobile",
+        "context": "Banking apps for the fintech on a shared base, for two regulated zones: the EU and the UAE.",
+        "contribution": "KYC, accounts, savings, crypto and digital assets, savings simulators, loyalty programme.",
+        "tags": [
+          "100k+ users",
+          "Weekly releases"
+        ],
+        "note": "Overhauled into a monorepo, Domain-Driven Design and Clean Architecture. KYC with Onfido, CI/CD, tests, Sonar and Datadog monitoring.",
+        "screensAlt": "Three Vancelian app screens: home with balance, savings project and simulator"
+      },
+      "vancelian-business": {
+        "name": "Vancelian Business",
+        "support": "Web",
+        "context": "B2B SaaS platform that opens Vancelian’s services to businesses.",
+        "contribution": "Interest-bearing wallet management and crypto-asset buying and selling.",
+        "tags": [
+          "Business clients",
+          "Crypto assets"
+        ],
+        "note": "Monorepo shared with the Vancelian ecosystem, built on Domain-Driven Design and Clean Architecture.",
+        "screensAlt": ""
+      },
+      "vancelian-customer": {
+        "name": "Customer Dashboard",
+        "support": "Web",
+        "context": "Customer service interface, to follow and support users.",
+        "contribution": "The admin and control side of the features built for the EU & AE apps.",
+        "tags": [
+          "Internal tool",
+          "KYC compliance"
+        ],
+        "note": "Connected to all of the fintech’s providers, from regulatory to KYC.",
+        "screensAlt": ""
+      },
+      "probtp-sante": {
+        "name": "PRO BTP Santé and Audiens",
+        "support": "Mobile",
+        "context": "Member-area app for one’s social protection.",
+        "contribution": "New health-record features and maintenance of the existing apps.",
+        "tags": [
+          "White label",
+          "40+ apps"
+        ],
+        "note": "Shared white-label platform, rolled out for Vinci and Eiffage: evolved in native Swift and Java, then migrated to Flutter.",
+        "screensAlt": "Home screens of the PRO BTP Santé, MSEE and Audiens apps, generated by the platform"
+      },
+      "coco": {
+        "name": "Coco",
+        "support": "Mobile",
+        "context": "App to manage a solar installation and track energy consumption.",
+        "contribution": "Real-time display of production and consumption.",
+        "tags": [
+          "Real time"
+        ],
+        "note": "Nest.js microservices shared with the other Oscaro Power apps and customer support, single sign-on (SSO) with OAuth 2.0.",
+        "screensAlt": "Two Coco app screens: home and production tracking"
+      },
+      "oscaro-shop": {
+        "name": "Online shop",
+        "support": "Web",
+        "context": "E-commerce site for solar kits and equipment.",
+        "contribution": "The Shopify plugin that generates the solar kits, and the shop’s design.",
+        "tags": [],
+        "note": "Nest.js microservices orchestrating kit creation, shared by the apps and customer support.",
+        "screensAlt": "Product page of a solar kit on the Oscaro Power shop"
+      },
+      "oscaro-configurator": {
+        "name": "Kit configurator",
+        "support": "Web",
+        "context": "Web configurator for custom solar kits.",
+        "contribution": "The configurator and its API: an SDK works out the kit from the user’s choices, and chosen items are promoted at set times.",
+        "tags": [
+          "3D preview",
+          "Interactive panel layout"
+        ],
+        "note": "Nest.js microservices orchestrating kit creation, single sign-on (SSO) with OAuth 2.0.",
+        "screensAlt": "Two Oscaro Power configurator screens: the kit shown in 3D on a roof, then the panel layout"
+      },
+      "ixbat-mobile": {
+        "name": "Site management",
+        "support": "Mobile",
+        "context": "Construction site app connected to the ixbat ERP.",
+        "contribution": "The catalogue and material orders, from the depot or suppliers.",
+        "tags": [
+          "Field use",
+          "ERP-connected"
+        ],
+        "note": "New REST API routes in Java (Spring Boot) on the existing back end.",
+        "screensAlt": "Purchase catalogue of the site management mobile app"
+      },
+      "potematch-game": {
+        "name": "The game",
+        "support": "Web",
+        "context": "Prediction game with challenges and trophies for fans.",
+        "contribution": "The loyalty programme: arena, hall of fame, quests with XP progress, trophies and partner shop, game briefings, and the landing page.",
+        "tags": [],
+        "note": "Next.js interface in the partner club’s colours: header, shop and community links, under a persistent navigation bar.",
+        "screensAlt": "Three Pote&Match game screens: the trophies and rewards shop, the 2026 World Cup matches and the players’ leaderboard"
+      },
+      "potematch-dashboard": {
+        "name": "Club dashboard",
+        "support": "Web",
+        "context": "Partner clubs’ back office: games, players and loyalty programme.",
+        "contribution": "On the admin side, the game’s building blocks: quests, trophies, partner shop and briefings.",
+        "tags": [
+          "Back office",
+          "Loyalty programme"
+        ],
+        "note": "Next.js back office that configures the building blocks shown in the game: quests, trophies, partner shop and briefings.",
+        "screensAlt": "Pote&Match back-office home: game statistics and the player list, blurred"
+      },
+      "pourliche": {
+        "name": "Pourliche",
+        "support": "Web",
+        "context": "App splitting tips among a restaurant team, shift by shift.",
+        "contribution": "The whole app, designed and built in a week.",
+        "tags": [
+          "Built end to end"
+        ],
+        "note": "Data and the tip-splitting calculation services on Supabase.",
+        "screensAlt": "Two Pourliche screens: the month’s tips shift by shift, then how they are split among the team"
+      },
+      "muntalinu": {
+        "name": "Muntalinu",
+        "support": "Web",
+        "context": "E-commerce site for a chestnut grower.",
+        "contribution": "Shop design and CMS setup.",
+        "tags": [],
+        "note": "Payload CMS built into the Next.js app and configured so the farm manages its own products and content.",
+        "screensAlt": "Muntalinu home page, blurred until the site goes live"
       }
     }
   },
