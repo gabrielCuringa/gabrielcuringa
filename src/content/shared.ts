@@ -1,89 +1,256 @@
-import { CodeXml, Plug, ScanSearch, Wrench, type LucideIcon } from "lucide-react";
-import type { ProjectId } from "@/i18n/types";
+import {
+  CodeXml,
+  Plug,
+  ScanSearch,
+  Wrench,
+  type LucideIcon,
+} from "lucide-react";
+import type { AppId, CategoryId, ProjectId, SkillGroupId } from "@/i18n/types";
 
 export const contact = {
   email: "gabriel@curinga.corsica",
   phone: "+33 6 35 52 47 62",
   phoneHref: "+33635524762",
+  linkedin: "https://www.linkedin.com/in/gabriel-curinga/",
+  /** Shown in place of the full URL. */
+  linkedinLabel: "linkedin.com/in/gabriel-curinga",
 };
 
 /**
  * Icon of each service card, in the order of `services.items`.
  * TODO: key the services by id (like `projects.items`) once en and co have the four categories.
  */
-export const prestationIcons: LucideIcon[] = [CodeXml, Wrench, Plug, ScanSearch];
+export const prestationIcons: LucideIcon[] = [
+  CodeXml,
+  Wrench,
+  Plug,
+  ScanSearch,
+];
+
+/** Sections linked from the header's navigation, in menu order (their `section` ids). */
+export const navSections = [
+  "services",
+  "methode",
+  "realisations",
+  "competences",
+] as const;
+export type NavSection = (typeof navSections)[number];
 
 /** A device mockup (transparent PNG with frame and shadow), placed in the project card. */
 export type Mockup = {
   src: string;
   width: number;
   height: number;
-  /** Left and top edges, in % of the card's width and height. */
-  left: number;
-  top: number;
-  /** Width, in % of the card's width. */
-  size: number;
+  /** Phones and browser windows each have their own size on the stage (see `MockupStage`). */
+  kind: "phone" | "browser";
 };
 
-export type ProjectVisual = {
-  id: ProjectId;
-  /** Listed back to front. */
+/** A product: the client it was built for, its own technologies and its screens. */
+export type Product = {
+  id: AppId;
+  client: ProjectId;
+  /** The product's own technologies (cross-cutting ones go in its technical note). */
+  tech: string[];
+  /** Listed left to right; empty until screens exist (the stage then stays empty). */
   mockups: Mockup[];
-  /** Technologies shown as tags. TODO: fill in for each project. */
-  stack: string[];
+  /** Still being built: the card says so in place of the length, and its (blurred) screens do not open. */
+  inProgress?: boolean;
 };
 
-const phone = (name: string, left: number, top = -1.7, size = 42.2): Mockup => ({
-  src: `/realisations/${name}.png`,
-  width: 1696,
-  height: 2800,
-  left,
-  top,
-  size,
-});
+/** Phone mockups: transparent 1696 × 2800 PNGs with their frame and shadow. */
+const phones = (...names: string[]): Mockup[] =>
+  names.map((name) => ({
+    src: `/realisations/${name}.png`,
+    width: 1696,
+    height: 2800,
+    kind: "phone",
+  }));
 
-/** Three phones side by side. */
-const phoneRow = (names: [string, string, string]) => names.map((name, i) => phone(name, [-1.4, 29.2, 59.75][i]));
-
-/** Clients named under the hero. */
-export const clients = ["Vancelian", "PRO BTP", "Audiens", "Oscaro Power", "CGSI", "Pote&Match"];
-
-/** Visuals and non-translated data, in display order. */
-export const projectVisuals: ProjectVisual[] = [
-  {
-    id: "vancelian",
-    mockups: phoneRow(["vancelian-accueil", "vancelian-epargne", "vancelian-simulateur"]),
-    stack: [],
-  },
-  {
-    id: "pro-btp",
-    mockups: phoneRow(["probtp", "audiens", "msee"]),
-    stack: [],
-  },
-  {
-    id: "oscaro-power",
-    mockups: [
-      { src: "/realisations/oscaro-power-web.png", width: 2220, height: 1236, left: 2, top: 19.8, size: 67.9 },
-      phone("oscaro-app-accueil", 39.25, 3.4, 38),
-      phone("oscaro-app-suivi", 66.4, 3.4, 38),
-    ],
-    stack: [],
-  },
-  {
-    id: "cgsi",
-    mockups: [
-      { src: "/realisations/ixbat-web.png", width: 2220, height: 1486, left: 0.6, top: 7.9, size: 78.1 },
-      phone("ixbat-app", 61.7),
-    ],
-    stack: [],
-  },
-  {
-    id: "pote-match",
-    mockups: [
-      { src: "/realisations/potematch-dashboard.png", width: 2220, height: 1752, left: 0.6, top: 5.8, size: 70 },
-      phone("potematch-trophees", 61.7),
-    ],
-    stack: [],
-  },
+/** A browser-window mockup. */
+const browser = (name: string, width: number, height: number): Mockup[] => [
+  { src: `/realisations/${name}.png`, width, height, kind: "browser" },
 ];
 
+/** Clients named under the hero. */
+export const clients = [
+  "Vancelian",
+  "PRO BTP",
+  "Audiens",
+  "Oscaro Power",
+  "CGSI",
+  "Pote&Match",
+];
+
+/** Products in display order within their category. */
+const products = {
+  "vancelian-app": {
+    client: "vancelian",
+    tech: ["Flutter"],
+    mockups: phones(
+      "vancelian-accueil",
+      "vancelian-epargne",
+      "vancelian-simulateur",
+    ),
+  },
+  "probtp-sante": {
+    client: "pro-btp",
+    tech: ["Swift", "Java", "Flutter"],
+    mockups: phones("probtp", "msee", "audiens"),
+  },
+  coco: {
+    client: "oscaro-power",
+    tech: ["Flutter"],
+    mockups: phones("oscaro-app-accueil", "oscaro-app-suivi"),
+  },
+  "potematch-game": {
+    client: "pote-match",
+    tech: ["Next.js"],
+    mockups: phones(
+      "potematch-trophees",
+      "potematch-matchs",
+      "potematch-classement-cdm",
+    ),
+  },
+  "vancelian-business": { client: "vancelian", tech: ["Next.js"], mockups: [] },
+  "vancelian-customer": { client: "vancelian", tech: [], mockups: [] },
+  "ixbat-mobile": {
+    client: "cgsi",
+    tech: ["Flutter"],
+    mockups: phones("ixbat-app"),
+  },
+  "potematch-dashboard": {
+    client: "pote-match",
+    tech: ["Next.js"],
+    mockups: browser("potematch-admin", 2220, 1361),
+  },
+  pourliche: {
+    client: "pourliche",
+    tech: ["Angular", "Supabase"],
+    mockups: phones("pourliche-services", "pourliche-equipe"),
+  },
+  "oscaro-shop": {
+    client: "oscaro-power",
+    tech: [],
+    mockups: browser("oscaro-power-web", 2220, 1236),
+  },
+  "oscaro-configurator": {
+    client: "oscaro-power",
+    tech: ["React"],
+    mockups: [
+      ...browser("oscaro-configurateur-3d", 2220, 1445),
+      ...browser("oscaro-configurateur-calepinage", 2220, 1513),
+    ],
+  },
+  muntalinu: {
+    client: "muntalinu",
+    tech: ["Next.js"],
+    mockups: browser("muntalinu-accueil", 2220, 1579),
+    inProgress: true,
+  },
+} satisfies Record<AppId, Omit<Product, "id">>;
+
+const pick = (...ids: AppId[]): Product[] =>
+  ids.map((id) => ({ id, ...products[id] }) as Product);
+
+/** The projects section's categories, in tab order, each with its products in display order. */
+export const productCategories: { id: CategoryId; products: Product[] }[] = [
+  {
+    id: "consumer",
+    products: pick(
+      "vancelian-app",
+      "coco",
+      "oscaro-configurator",
+      "potematch-game",
+      "probtp-sante",
+    ),
+  },
+  {
+    id: "business",
+    products: pick(
+      "vancelian-business",
+      "vancelian-customer",
+      "ixbat-mobile",
+      "potematch-dashboard",
+      "pourliche",
+    ),
+  },
+  { id: "ecommerce", products: pick("oscaro-shop", "muntalinu") },
+];
+
+/**
+ * Skills section, in display order: each group's technologies (names, not translated) and,
+ * among them, the main stack (`core`), drawn in ink.
+ */
+export const skillGroups: {
+  id: SkillGroupId;
+  tech: string[];
+  core: string[];
+}[] = [
+  {
+    id: "frontend",
+    tech: [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "HTML5",
+      "CSS3",
+      "Angular",
+    ],
+    core: ["TypeScript", "React", "Next.js"],
+  },
+  {
+    id: "mobile",
+    tech: ["Flutter", "Swift", "Kotlin", "Java", "Gradle", "CocoaPods"],
+    core: ["Flutter"],
+  },
+  {
+    id: "backend",
+    tech: ["Node.js", "Nest.js", "API REST", "SQL", "PostgreSQL", "MongoDB"],
+    core: ["Nest.js", "SQL", "PostgreSQL"],
+  },
+  {
+    id: "architecture",
+    tech: [
+      "Clean Architecture",
+      "Domain-Driven Design",
+      "Event-Driven",
+      "Microservices",
+      "RabbitMQ",
+      "Monorepo (pnpm, Turbopack, melos)",
+      "TanStack Query",
+      "BLoC",
+      "SSE",
+    ],
+    core: ["Clean Architecture", "Domain-Driven Design"],
+  },
+  {
+    id: "quality",
+    tech: [
+      "Playwright",
+      "Jest",
+      "Vitest",
+      "Patrol",
+      "GitHub Actions",
+      "Bitbucket Pipelines",
+      "Fastlane",
+      "Sentry",
+      "Datadog",
+      "Sonar",
+    ],
+    core: [],
+  },
+  {
+    id: "cloud",
+    tech: [
+      "AWS",
+      "Google Cloud Platform",
+      "Docker",
+      "Firebase",
+      "Claude Code",
+      "pen.dev",
+    ],
+    core: ["Claude Code"],
+  },
+];

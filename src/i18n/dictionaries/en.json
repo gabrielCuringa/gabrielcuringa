@@ -1,234 +1,367 @@
 {
   "meta": {
     "title": "Gabriel Curinga · Mobile & web software engineer",
-    "description": "Custom mobile apps, websites and business software, designed and built in Corsica and remotely."
+    "description": "Design and development of custom mobile apps, websites and business software, in Corsica and remotely."
   },
   "nav": {
     "primary": "Main navigation",
+    "skip": "Skip to content",
+    "menu": "Menu",
     "home": "Gabriel Curinga, back to top",
     "services": "Services",
     "method": "Method",
     "projects": "Work",
-    "contact": "Get in touch",
+    "skills": "Skills",
+    "contact": "Contact",
     "language": "Language"
   },
   "brand": {
     "tagline": "Software engineer · mobile & web"
   },
   "hero": {
-    "kicker": "Independent software engineer",
+    "kicker": "Software engineer",
     "status": "Corsica and remote",
     "title": "Design, build, support.",
-    "lead": "Mobile and web apps, from first idea to launch. A single contact to design, build and evolve your product.",
+    "lead": "Reliable, maintainable solutions that serve your business and your users.",
     "cta": "Let’s talk about your project",
-    "secondary": "See my work",
-    "clientsLabel": "Trusted by"
+    "scroll": "Explore the services",
+    "clientsLabel": "Clients"
   },
   "services": {
-    "title": "What I do for you",
-    "lead": "Reliable, lasting applications that grow with you.",
-    "listLabel": "What I offer",
-    "agile": "Agile methodology: short cycles and a demo at every step",
+    "title": "Grow your business",
+    "lead": "8+ years of expertise to **design**, **connect** and **future-proof** your applications.",
+    "listLabel": "Services",
+    "agile": "The project moves forward the agile way, in short cycles, and you follow every step.",
     "items": [
       {
-        "title": "Web, iOS and Android apps",
-        "summary": "A custom app for your customers or your teams, published on the stores.",
-        "lead": "One app, designed around your users and available everywhere: on iPhone, on Android and in the browser.",
+        "title": "Custom development",
+        "summary": "Mobile and web apps and business software, built for your needs.",
+        "lead": "You bring the idea, **we build it together**, step by step, **all the way to launch**.",
         "offers": [
           {
-            "title": "User journeys and screen design",
-            "description": ""
+            "title": "Online presence",
+            "description": "A showcase website or an online store, to get known and sell online."
           },
           {
-            "title": "Publishing on the App Store and Google Play",
-            "description": ""
+            "title": "Applications",
+            "description": "iOS and Android mobile apps, and web apps, serving your customers."
           },
           {
-            "title": "Support and updates after launch",
-            "description": ""
+            "title": "Productivity",
+            "description": "Business software, back offices and SaaS platforms that save your teams time."
           }
         ]
       },
       {
-        "title": "Business software & SaaS",
-        "summary": "Management tools, customer portals and cloud-hosted platforms.",
-        "lead": "Tools shaped around your processes: internal management, a customer portal or a SaaS platform you offer to your own clients.",
+        "title": "Maintenance and evolution",
+        "summary": "Updates, fixes and new features for your live application.",
+        "lead": "Your application stays **up to date, secure and fast**, and evolves with your business, **whether it was built here or elsewhere**.",
         "offers": [
           {
-            "title": "Dashboards and access management",
-            "description": ""
+            "title": "Preventive maintenance",
+            "description": "Security updates and monitoring of errors and performance, to head off problems."
           },
           {
-            "title": "Cloud hosting, available anywhere",
-            "description": ""
+            "title": "Perfective maintenance",
+            "description": "New features and improvements, based on your feedback and your users’."
           },
           {
-            "title": "Updates at the pace of your business",
-            "description": ""
-          }
-        ]
-      },
-      {
-        "title": "E-commerce",
-        "summary": "Online stores and configurators connected to your logistics.",
-        "lead": "An online store that sells: a smooth checkout, product configurators and a direct link to your logistics.",
-        "offers": [
-          {
-            "title": "Catalogue, cart and online payment",
-            "description": ""
+            "title": "Adaptive maintenance",
+            "description": "Framework, iOS and Android upgrades, so your application stays compatible."
           },
           {
-            "title": "Custom product configurators",
-            "description": ""
-          },
-          {
-            "title": "Connection to your stock and management software",
-            "description": ""
-          }
-        ]
-      },
-      {
-        "title": "Audit & Redesign",
-        "summary": "A review of what exists, modernisation and migration without downtime.",
-        "lead": "Is your app ageing or slowing down? I review what you have and propose a roadmap to modernise it, without interrupting your business.",
-        "offers": [
-          {
-            "title": "Technical and usability audit",
-            "description": ""
-          },
-          {
-            "title": "Prioritised redesign plan",
-            "description": ""
-          },
-          {
-            "title": "Gradual migration, without downtime",
-            "description": ""
+            "title": "Corrective maintenance",
+            "description": "Bug diagnosis and fixes, and service restored after an outage."
           }
         ]
       },
       {
         "title": "Integration",
         "summary": "Connecting your tools, your payment solutions and AI assistants.",
-        "lead": "Your tools work together: I connect your app to your software, your payment methods and artificial intelligence assistants.",
+        "lead": "**Your tools work together**: your application talks to your software, takes your payments and relies on **AI to automate your tasks**.",
         "offers": [
           {
-            "title": "Connection to your management software and your store",
-            "description": ""
+            "title": "Connecting your software",
+            "description": "Sync with your ERP, your CRM or your accounting, so you never re-enter your data."
           },
           {
-            "title": "Secure online payment",
-            "description": ""
+            "title": "Online payment",
+            "description": "Card payments, recurring subscriptions and invoices sent automatically."
           },
           {
-            "title": "AI assistants to automate your tasks",
-            "description": ""
+            "title": "AI features",
+            "description": "Smart search, document summaries or a conversational assistant, built on existing AI models."
+          },
+          {
+            "title": "Automation",
+            "description": "Workflows that chain your tools and AI to handle emails, quotes or documents with no manual work."
+          }
+        ]
+      },
+      {
+        "title": "Audit",
+        "summary": "A clear diagnosis of your application and a roadmap to improve it.",
+        "lead": "Is your application ageing, slowing down or costly to evolve? The audit reviews **the code, the architecture and security**, and gives you **prioritised recommendations**.",
+        "offers": [
+          {
+            "title": "Code and architecture",
+            "description": "Code quality, technical debt, outdated dependencies and architecture choices."
+          },
+          {
+            "title": "Security",
+            "description": "Known vulnerabilities, access management and protection of sensitive data."
+          },
+          {
+            "title": "Performance",
+            "description": "Response times, resource usage and hosting costs."
+          },
+          {
+            "title": "Roadmap",
+            "description": "A clear report and prioritised recommendations, so you know what to fix first."
           }
         ]
       }
     ]
   },
   "method": {
-    "title": "An agile method, clear steps",
-    "intro": "Every step ends with a concrete deliverable you sign off. You watch your application take shape and stay in control of priorities.",
+    "title": "A project that moves forward step by step",
+    "intro": "Each step ends with **a concrete result** that you approve before moving on. You see your application take shape and **you set the priorities**.",
     "deliverableLabel": "Deliverable",
     "steps": [
       {
-        "title": "Scoping",
-        "description": "Discovery workshop: your goals, your users, your constraints.",
-        "deliverable": "Functional scope and quote",
-        "duration": "1–2 weeks"
+        "title": "Understand your needs",
+        "description": "A conversation to pin down your goals, your users and your constraints.",
+        "deliverable": "A clear project description and a quote",
+        "duration": "1 to 2 weeks"
       },
       {
-        "title": "Design",
-        "description": "User journeys and interactive mockups, tested before a line of code is written.",
-        "deliverable": "Approved mockups and prioritised backlog",
-        "duration": "2–4 weeks"
-      },
-      {
-        "title": "Development",
-        "description": "Short cycles, each ending with a demo and a test build.",
-        "deliverable": "A usable version every cycle",
+        "title": "Design and build",
+        "description": "In short cycles, each part of the application is designed, built, then presented for you to try. Your feedback shapes the next cycle.",
+        "deliverable": "A version to test every cycle",
         "duration": "2-week cycles"
       },
       {
-        "title": "Launch",
-        "description": "Testing, app store publishing and production deployment.",
-        "deliverable": "Live application and documentation",
-        "duration": "1–2 weeks"
+        "title": "Go live",
+        "description": "Final testing, publishing on the App Store and Google Play, and launch.",
+        "deliverable": "Your application live and documented",
+        "duration": "1 to 2 weeks"
       },
       {
-        "title": "Support & growth",
-        "description": "Maintenance, monitoring and new features driven by your feedback.",
+        "title": "Keep the application alive",
+        "description": "Updates, monitoring and new features, based on your feedback.",
         "deliverable": "Long-term support",
         "duration": "Ongoing"
       }
     ],
     "principles": [
       {
-        "title": "One point of contact",
-        "description": "From the first call to maintenance."
+        "title": "A single point of contact",
+        "description": "The same person, from the first conversation to maintenance."
       },
       {
-        "title": "Transparency",
-        "description": "Shared backlog and regular demos."
+        "title": "A visible project",
+        "description": "You follow progress and try the application regularly."
       },
       {
-        "title": "Your code",
-        "description": "Maintainable, documented, and yours to keep."
+        "title": "Your code belongs to you",
+        "description": "It is documented and can be taken over by other developers."
       }
     ]
   },
   "projects": {
     "title": "Applications people use every day",
-    "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
-    "carouselLabel": "Projects",
+    "lead": "**Finance, social protection, energy, construction, sport**: mobile and web apps in production, for demanding industries.",
+    "categoriesLabel": "Project categories",
+    "categories": {
+      "consumer": {
+        "label": "Consumer",
+        "title": "Consumer apps"
+      },
+      "business": {
+        "label": "Business · SaaS",
+        "title": "Business apps and SaaS"
+      },
+      "ecommerce": {
+        "label": "E-commerce",
+        "title": "E-commerce"
+      }
+    },
     "slideLabel": "{current} of {total}",
-    "previous": "Previous project",
-    "next": "Next project",
-    "contextLabel": "The need",
-    "contributionLabel": "What I built",
+    "previous": "Previous projects",
+    "next": "Next projects",
+    "contributionLabel": "Contribution:",
+    "inProgress": "In development",
+    "screens": {
+      "open": "Enlarge screen {current} of {total}",
+      "openSingle": "Enlarge the screen",
+      "close": "Close",
+      "previous": "Previous screen",
+      "next": "Next screen"
+    },
     "items": {
       "vancelian": {
         "client": "Vancelian",
-        "visualAlt": "Three Vancelian app screens: home with balance, savings project and simulator",
-        "support": "Mobile & web",
-        "domain": "Finance",
-        "context": "A consumer banking app, extended every week without ever interrupting service.",
-        "contribution": "Built the accounts, savings, crypto and digital-asset journeys, plus the savings simulators, on mobile and web.",
-        "impact": "100,000+ users"
+        "duration": "3 years"
       },
       "pro-btp": {
         "client": "PRO BTP",
-        "visualAlt": "Home and health screens from the PRO BTP, Audiens and MSEE apps",
-        "support": "Mobile",
-        "domain": "Social protection",
-        "context": "Major social protection providers each want a health-insurance app in their own colours.",
-        "contribution": "A shared foundation turned into dedicated apps (member area, health) for PRO BTP, Audiens, Eiffage and Vinci.",
-        "impact": "One foundation, several apps"
+        "duration": "2 years"
       },
       "oscaro-power": {
         "client": "Oscaro Power",
-        "visualAlt": "Solar kit product page on the Oscaro Power store and two screens of the monitoring app",
-        "support": "Web & mobile",
-        "domain": "Solar energy",
-        "context": "Sell solar kits tailored to each installation, then keep customers engaged once the panels are running.",
-        "contribution": "Online store with a custom kit configurator, and a mobile app to follow production and consumption in real time."
+        "duration": "1.5 years"
       },
       "cgsi": {
         "client": "CGSI",
-        "visualAlt": "ixbat management software dashboard and the mobile app’s purchasing catalogue",
-        "support": "Mobile",
-        "domain": "Construction",
-        "context": "Let site managers order their equipment straight from the building site.",
-        "contribution": "Mobile app connected to the ixbat management software: catalogue and orders from the depot or suppliers."
+        "duration": "1 year"
       },
       "pote-match": {
         "client": "Pote&Match",
-        "visualAlt": "Pote&Match club dashboard and trophies page of the fan app",
-        "support": "Mobile & web",
-        "domain": "Sport",
-        "context": "Bring games, predictions and rewards to fans, and show clubs how engaged their community is.",
-        "contribution": "New features in the fan app and in the clubs’ dashboard."
+        "duration": "2 months"
+      },
+      "pourliche": {
+        "client": "Pourliche",
+        "duration": "1 week"
+      },
+      "muntalinu": {
+        "client": "Muntalinu",
+        "duration": ""
+      }
+    },
+    "apps": {
+      "vancelian-app": {
+        "name": "Vancelian EU & AE",
+        "support": "Mobile",
+        "context": "The fintech’s banking apps on a shared base, for two regulated zones: the EU and the Emirates.",
+        "contribution": "KYC, accounts, savings, crypto and digital assets, savings simulators, loyalty programme.",
+        "tags": ["100k+ users", "Weekly releases"],
+        "note": "Monorepo rebuild, Domain-Driven Design and Clean Architecture. Onfido KYC, CI/CD, tests, Sonar and Datadog monitoring.",
+        "screensAlt": "Three Vancelian app screens: home with the balance, savings project and simulator"
+      },
+      "vancelian-business": {
+        "name": "Vancelian Business",
+        "support": "Web",
+        "context": "B2B SaaS platform that opens Vancelian’s services to professionals.",
+        "contribution": "Interest-bearing wallet management and crypto-asset buying and selling.",
+        "tags": ["Professional clients", "Crypto assets"],
+        "note": "Monorepo shared with the Vancelian ecosystem, with Domain-Driven Design and Clean Architecture.",
+        "screensAlt": ""
+      },
+      "vancelian-customer": {
+        "name": "Customer Dashboard",
+        "support": "Web",
+        "context": "Customer service interface, to follow and support users.",
+        "contribution": "Administration and control of the features built for the EU & AE apps.",
+        "tags": ["Back office", "Compliance"],
+        "note": "Connected to all of the fintech’s providers, from regulatory to KYC.",
+        "screensAlt": ""
+      },
+      "probtp-sante": {
+        "name": "PRO BTP Santé",
+        "support": "Mobile",
+        "context": "Members’ app for managing their social protection.",
+        "contribution": "New health-record features and maintenance of the existing app.",
+        "tags": ["White label", "40+ apps"],
+        "note": "Shared white-label base, rolled out for Vinci or Eiffage: evolved in native Swift and Java, then migrated to Flutter.",
+        "screensAlt": "Home screens of the PRO BTP Santé, MSEE and Audiens apps, generated from the base"
+      },
+      "coco": {
+        "name": "Coco",
+        "support": "Mobile",
+        "context": "App to manage a solar installation and track energy consumption and production.",
+        "contribution": "Monitoring dashboard, and setup of the hardware used to control the installation.",
+        "tags": ["Real time", "Home automation"],
+        "note": "Single sign-on (SSO) with OAuth 2.0, real-time data streamed with SSE (Server-Sent Events).",
+        "screensAlt": "Two Coco app screens: home and production tracking"
+      },
+      "oscaro-shop": {
+        "name": "Online shop",
+        "support": "Web",
+        "context": "E-commerce site for solar kits and equipment.",
+        "contribution": "The Shopify plugin that generates the solar kits, and the shop’s design.",
+        "tags": [],
+        "note": "Nest.js microservices orchestrating kit creation, shared by the apps and customer support.",
+        "screensAlt": "Product page of a solar kit on the Oscaro Power shop"
+      },
+      "oscaro-configurator": {
+        "name": "Kit configurator",
+        "support": "Web",
+        "context": "Web configurator for custom solar kits.",
+        "contribution": "The configurator and its API: an SDK works out the kit from the user’s choices, and items are promoted depending on the season.",
+        "tags": ["3D view", "Interactive panel layout"],
+        "note": "Nest.js microservices orchestrating kit creation, single sign-on (SSO) with OAuth 2.0.",
+        "screensAlt": "Two Oscaro Power configurator screens: the kit shown in 3D on a roof, then the panel layout"
+      },
+      "ixbat-mobile": {
+        "name": "Site management",
+        "support": "Mobile",
+        "context": "Construction site app connected to the ixbat ERP.",
+        "contribution": "The catalogue and material orders, from the depot or from suppliers.",
+        "tags": ["ERP-connected"],
+        "note": "New REST API routes in Java (Spring Boot) on the existing back end.",
+        "screensAlt": "Purchase catalogue of the site management mobile app"
+      },
+      "potematch-game": {
+        "name": "Pote&Match",
+        "support": "Web",
+        "context": "Prediction game with challenges and trophies for fans.",
+        "contribution": "The loyalty programme: arena, hall of fame, quests with XP progress, trophies and partner shop, game briefings, and the landing page.",
+        "tags": ["Game"],
+        "note": "Next.js interface in the partner club’s colours: header, shop and community links, under a persistent navigation bar.",
+        "screensAlt": "Three Pote&Match game screens: the trophies and rewards shop, the 2026 World Cup matches and the players’ leaderboard"
+      },
+      "potematch-dashboard": {
+        "name": "Club dashboard",
+        "support": "Web",
+        "context": "Partner clubs’ back office: games, players and loyalty programme.",
+        "contribution": "On the admin side, the game’s building blocks: quests, trophies, partner shop and briefings.",
+        "tags": ["Back office", "Loyalty programme"],
+        "note": "Next.js back office that configures the building blocks shown in the game: quests, trophies, partner shop and briefings.",
+        "screensAlt": "Pote&Match back-office home: game statistics and the player list, blurred"
+      },
+      "pourliche": {
+        "name": "Pourliche",
+        "support": "Web",
+        "context": "App that splits tips among a restaurant team, shift by shift.",
+        "contribution": "Attendance per shift, tip-split calculation per shift, team management.",
+        "tags": ["Micro SaaS"],
+        "note": "Data and the tip-splitting calculation services on Supabase.",
+        "screensAlt": "Two Pourliche screens: the month’s tips shift by shift, then how they are split among the team"
+      },
+      "muntalinu": {
+        "name": "Muntalinu",
+        "support": "Web",
+        "context": "E-commerce site for a chestnut grower.",
+        "contribution": "Shop design and CMS setup.",
+        "tags": [],
+        "note": "Payload CMS built into the Next.js app and configured so the farm manages its own products and content.",
+        "screensAlt": "Muntalinu home page, blurred until the site goes live"
+      }
+    }
+  },
+  "skills": {
+    "title": "Technical skills",
+    "lead": "**Full-stack developer with 8+ years of experience**, for **short or long engagements**, in Corsica or remotely.",
+    "techLabel": "{group} technologies",
+    "coreLegend": "Main stack",
+    "items": {
+      "frontend": {
+        "title": "Front end"
+      },
+      "mobile": {
+        "title": "Mobile"
+      },
+      "backend": {
+        "title": "Back end"
+      },
+      "architecture": {
+        "title": "Architecture"
+      },
+      "quality": {
+        "title": "Quality and CI/CD"
+      },
+      "cloud": {
+        "title": "Cloud and tools"
       }
     }
   },

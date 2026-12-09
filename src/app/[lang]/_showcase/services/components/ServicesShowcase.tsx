@@ -2,10 +2,11 @@
 
 import { Tabs } from "@base-ui/react/tabs";
 import { cn } from "cn";
-import { Repeat } from "lucide-react";
+import { ArrowDown, Repeat } from "lucide-react";
 import { prestationIcons } from "@/content/shared";
 import type { Dictionary } from "@/i18n/types";
-import { ServiceCard } from "./ServiceCard";
+import { LocaleLink } from "@/i18n/LocaleLink";
+import { SurfaceTab } from "@/common/components/SurfaceTab";
 import { PrestationDetail } from "./PrestationDetail";
 
 /**
@@ -45,10 +46,10 @@ export const ServicesShowcase = ({
           className="grid grid-cols-2 gap-1.5 lg:flex lg:flex-wrap"
         >
           {services.items.map((prestation, index) => (
-            <ServiceCard
+            <SurfaceTab
               key={prestation.title}
               value={index}
-              prestation={prestation}
+              label={prestation.title}
               icon={prestationIcons[index]}
             />
           ))}
@@ -63,7 +64,7 @@ export const ServicesShowcase = ({
               // room in the grid cell; `data-hidden` stays for styling and `invisible` hides them instead.
               render={(props) => <div {...props} hidden={undefined} />}
               className={cn(
-                "group/panel col-start-1 row-start-1 outline-none",
+                "group/panel col-start-1 row-start-1 rounded-lg focus-visible:-outline-offset-2",
                 // Hidden panels keep their room (they set the height) but cannot be seen or reached.
                 // Exit: a 150ms fade, then `invisible` once it is over (visibility waits for the fade).
                 "data-hidden:invisible data-hidden:animate-out data-hidden:fade-out data-hidden:fill-mode-forwards data-hidden:duration-150 data-hidden:ease-out",
@@ -76,10 +77,23 @@ export const ServicesShowcase = ({
           ))}
         </div>
       </div>
-      <p className="flex items-center gap-2.5 text-sm font-semibold text-ink-soft">
-        <Repeat className="size-4 shrink-0" aria-hidden />
-        {services.agile}
-      </p>
+      {/* The agile promise in one line, leading to the method section right below for the details. */}
+      <LocaleLink
+        href="#methode"
+        className="group flex w-fit items-start gap-2.5 self-start rounded-xs text-sm font-semibold text-ink-soft transition-colors duration-300 hover:text-ink focus-visible:outline-offset-4"
+      >
+        <Repeat className="mt-0.5 size-4 shrink-0" aria-hidden />
+        {/* The arrow follows the last word, so it stays next to the text when the line wraps. */}
+        <span className="text-pretty">
+          <span className="underline decoration-border decoration-[1.5px] underline-offset-[5px] transition-colors duration-300 group-hover:decoration-ink">
+            {services.agile}
+          </span>
+          <ArrowDown
+            className="ml-1.5 inline size-4 align-[-3px] transition-transform duration-300 group-hover:translate-y-0.5 motion-reduce:group-hover:translate-y-0"
+            aria-hidden
+          />
+        </span>
+      </LocaleLink>
     </Tabs.Root>
   );
 };

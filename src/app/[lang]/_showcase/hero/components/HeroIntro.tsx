@@ -2,12 +2,11 @@ import { Semicolon } from "@/common/components/Brand";
 import type { Dictionary } from "@/i18n/types";
 import { cn } from "cn";
 import { PrimaryButton } from "@/common/components/PrimaryButton";
-import { SecondaryButton } from "@/common/components/SecondaryButton";
 
 const enter =
   "animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700 ease-out motion-reduce:animate-none";
 
-/** Centred hero: who I am, the slogan, one sentence and the two ways in. */
+/** Centred hero: who I am, the slogan, one sentence and the call to action. */
 export const HeroIntro = ({
   hero,
   className,
@@ -29,7 +28,9 @@ export const HeroIntro = ({
         )}
       >
         <Semicolon className="text-lg" />
-        {hero.kicker} · {hero.status}
+        <span className="cap-center">
+          {hero.kicker} · {hero.status}
+        </span>
       </p>
       <h1
         id="hero-title"
@@ -50,16 +51,12 @@ export const HeroIntro = ({
       >
         {hero.lead}
       </p>
-      <div
-        className={cn(
-          "flex flex-wrap items-center justify-center gap-4 pt-2",
-          enter,
-          "delay-300",
-        )}
+      <PrimaryButton
+        href="#contact"
+        className={cn("mt-2", enter, "delay-300")}
       >
-        <PrimaryButton href="#contact">{hero.cta}</PrimaryButton>
-        <SecondaryButton href="#services">{hero.secondary}</SecondaryButton>
-      </div>
+        {hero.cta}
+      </PrimaryButton>
     </div>
   );
 };

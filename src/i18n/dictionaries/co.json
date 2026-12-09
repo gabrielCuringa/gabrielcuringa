@@ -5,10 +5,13 @@
   },
   "nav": {
     "primary": "Navigazione principale",
+    "skip": "Andà à u cuntenutu",
+    "menu": "Menu",
     "home": "Gabriel Curinga, ritornu in cima di a pagina",
     "services": "Servizii",
     "method": "Metoda",
     "projects": "Rializazioni",
+    "skills": "Compétences",
     "contact": "Cuntattami",
     "language": "Lingua"
   },
@@ -21,7 +24,7 @@
     "title": "Cuncepisce, sviluppà, accumpagnà.",
     "lead": "Applicazioni mobile è web, da l’idea à a messa in linea. Un solu interlocutore per cuncepisce, sviluppà è fà evulve u vostru pruduttu.",
     "cta": "Parlemu di u vostru prughjettu",
-    "secondary": "Vede e mo rializazioni",
+    "scroll": "Scopre e prestazioni",
     "clientsLabel": "M’anu fattu fiducia"
   },
   "services": {
@@ -181,54 +184,222 @@
   "projects": {
     "title": "Applicazioni aduprate ogni ghjornu",
     "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
-    "carouselLabel": "Rializazioni",
+    "categoriesLabel": "Catégories de réalisations",
+    "categories": {
+      "consumer": {
+        "label": "Grand public",
+        "title": "Applications grand public"
+      },
+      "business": {
+        "label": "Métier · SaaS",
+        "title": "Applications métier et SaaS"
+      },
+      "ecommerce": {
+        "label": "E-commerce",
+        "title": "E-commerce"
+      }
+    },
     "slideLabel": "{current} nant’à {total}",
-    "previous": "Rializazione precedente",
-    "next": "Rializazione seguente",
-    "contextLabel": "U bisognu",
-    "contributionLabel": "U mo cuntributu",
+    "previous": "Réalisations précédentes",
+    "next": "Réalisations suivantes",
+    "contributionLabel": "Contribution :",
+    "inProgress": "En cours de développement",
+    "screens": {
+      "open": "Agrandir l’écran {current} sur {total}",
+      "openSingle": "Agrandir l’écran",
+      "close": "Fermer",
+      "previous": "Écran précédent",
+      "next": "Écran suivant"
+    },
     "items": {
       "vancelian": {
         "client": "Vancelian",
-        "visualAlt": "Trè screni di l’applicazione Vancelian : accolta cù u saldu, prughjettu di sparagnu è simulatore",
-        "support": "Mobile & web",
-        "domain": "Finanza",
-        "context": "Un’applicazione bancaria per u grande publicu, arricchita ogni settimana senza mai interrompe u serviziu.",
-        "contribution": "Sviluppu di i percorsi conti, sparagnu, cripto è attivi numerichi, è di i simulatori di sparagnu, nant’à mobile è web.",
-        "impact": "Più di 100 000 utilizatori"
+        "duration": "3 ans"
       },
       "pro-btp": {
         "client": "PRO BTP",
-        "visualAlt": "Screni d’accolta è di salute di l’applicazioni PRO BTP, Audiens è MSEE",
-        "support": "Mobile",
-        "domain": "Prutezzione suciale",
-        "context": "Grandi attori di a prutezzione suciale volenu ognunu un’applicazione di mutuale à i so culori.",
-        "contribution": "Una basa cumuna declinata in applicazioni dedicate (spaziu aderente, salute) per PRO BTP, Audiens, Eiffage è Vinci.",
-        "impact": "Una basa, parechje applicazioni"
+        "duration": "2 ans"
       },
       "oscaro-power": {
         "client": "Oscaro Power",
-        "visualAlt": "Pagina pruduttu d’un kit sulare nant’à a buttea Oscaro Power è dui screni di l’applicazione di seguitu",
-        "support": "Web & mobile",
-        "domain": "Energia sulare",
-        "context": "Vende kit sulari adattati à ogni stallazione, po seguità i clienti una volta i pannelli in serviziu.",
-        "contribution": "Buttea in linea cù un cunfiguratore di kit à misura, è un’applicazione mobile per seguità a pruduzzione è u cunsumu in tempu reale."
+        "duration": "1 an et demi"
       },
       "cgsi": {
         "client": "CGSI",
-        "visualAlt": "Tavulinu di bordu di u prugramma ixbat è catalogu di cumpre di l’applicazione mobile",
-        "support": "Mobile",
-        "domain": "Custruzzione",
-        "context": "Permette à i capi di cantiere di cummandà u so materiale direttamente da u terrenu.",
-        "contribution": "Applicazione mobile ligata à u prugramma di gestione ixbat : catalogu è cumande à u depositu o ind’è i furnitori."
+        "duration": "1 an"
       },
       "pote-match": {
         "client": "Pote&Match",
-        "visualAlt": "Tavulinu di bordu di club Pote&Match è pagina trofei di l’applicazione di i tifosi",
-        "support": "Mobile & web",
-        "domain": "Sport",
-        "context": "Fà campà ghjochi, prunostichi è ricumpense à i tifosi, è mustrà à i club l’impegnu di a so cumunità.",
-        "contribution": "Funzioni nove nant’à l’applicazione di i tifosi è nant’à u tavulinu di bordu di i club."
+        "duration": "2 mois"
+      },
+      "pourliche": {
+        "client": "Pourliche",
+        "duration": "1 semaine"
+      },
+      "muntalinu": {
+        "client": "Muntalinu",
+        "duration": ""
+      }
+    },
+    "apps": {
+      "vancelian-app": {
+        "name": "Vancelian UE & AE",
+        "support": "Mobile",
+        "context": "Applications bancaires de la fintech sur un socle commun, pour deux zones réglementées : UE et Émirats.",
+        "contribution": "KYC, comptes, épargne, cryptos et actifs numériques, simulateurs d’épargne, programme de fidélité.",
+        "tags": [
+          "+100k utilisateurs",
+          "Livraison hebdo."
+        ],
+        "note": "Refonte en monorepo, Domain-Driven Design et Clean Architecture. KYC avec Onfido, CI/CD, tests, monitoring Sonar et Datadog.",
+        "screensAlt": "Trois écrans de l’application Vancelian : accueil avec le solde, projet d’épargne et simulateur"
+      },
+      "vancelian-business": {
+        "name": "Vancelian Business",
+        "support": "Web",
+        "context": "Plateforme SaaS B2B qui ouvre les services Vancelian aux professionnels.",
+        "contribution": "La gestion des portefeuilles rémunérés et l’achat-vente de crypto-actifs.",
+        "tags": [
+          "Clientèle professionnelle",
+          "Crypto-actifs"
+        ],
+        "note": "Monorepo partagé avec l’écosystème Vancelian, en Domain-Driven Design et Clean Architecture.",
+        "screensAlt": ""
+      },
+      "vancelian-customer": {
+        "name": "Customer Dashboard",
+        "support": "Web",
+        "context": "Interface du service client, pour suivre et accompagner les utilisateurs.",
+        "contribution": "L’administration et le pilotage des fonctionnalités développées pour les applications UE & AE.",
+        "tags": [
+          "Outil interne",
+          "Conformité KYC"
+        ],
+        "note": "Interfacé avec l’ensemble des prestataires de la fintech, du réglementaire au KYC.",
+        "screensAlt": ""
+      },
+      "probtp-sante": {
+        "name": "PRO BTP Santé et Audiens",
+        "support": "Mobile",
+        "context": "Application espace adhérent de sa protection sociale.",
+        "contribution": "Nouvelles fonctionnalités du dossier de santé et maintenance de l’existant.",
+        "tags": [
+          "Marque blanche",
+          "Plus de 40 applications"
+        ],
+        "note": "Socle commun en marque blanche, décliné pour Vinci ou Eiffage : évolution en natif Swift et Java, puis migration vers Flutter.",
+        "screensAlt": "Écrans d’accueil des applications PRO BTP Santé, MSEE et Audiens, générées par le socle"
+      },
+      "coco": {
+        "name": "Coco",
+        "support": "Mobile",
+        "context": "Application de gestion d’une installation solaire et de suivi de la consommation énergétique.",
+        "contribution": "L’affichage en temps réel de la production et de la consommation.",
+        "tags": [
+          "Temps réel"
+        ],
+        "note": "Microservices Nest.js partagés avec les autres applications Oscaro Power et le support, connexion unique (SSO) avec OAuth 2.0.",
+        "screensAlt": "Deux écrans de l’application Coco : accueil et suivi de la production"
+      },
+      "oscaro-shop": {
+        "name": "Boutique en ligne",
+        "support": "Web",
+        "context": "Site e-commerce des kits et du matériel solaire.",
+        "contribution": "Le plugin Shopify qui génère les kits solaires, et le design de la boutique.",
+        "tags": [],
+        "note": "Microservices Nest.js qui orchestrent la création des kits, partagés par les applications et le support.",
+        "screensAlt": "Page produit d’un kit solaire sur la boutique Oscaro Power"
+      },
+      "oscaro-configurator": {
+        "name": "Configurateur de kits",
+        "support": "Web",
+        "context": "Configurateur web de kits solaires sur mesure.",
+        "contribution": "Le configurateur et son API : un SDK calcule le kit selon les choix de l’utilisateur, et des articles sont mis en avant selon la période.",
+        "tags": [
+          "Visualisation 3D",
+          "Calepinage interactif"
+        ],
+        "note": "Microservices Nest.js qui orchestrent la création des kits, connexion unique (SSO) avec OAuth 2.0.",
+        "screensAlt": "Deux écrans du configurateur Oscaro Power : le kit posé en 3D sur un toit, puis le calepinage des panneaux"
+      },
+      "ixbat-mobile": {
+        "name": "Gestion de chantiers",
+        "support": "Mobile",
+        "context": "Application de chantier reliée à l’ERP ixbat.",
+        "contribution": "Le catalogue et les commandes de matériel, au dépôt ou chez les fournisseurs.",
+        "tags": [
+          "Usage terrain",
+          "Connecté à l’ERP"
+        ],
+        "note": "Nouvelles routes d’API REST en Java (Spring Boot) sur le back-end existant.",
+        "screensAlt": "Catalogue d’achats de l’application mobile de gestion de chantiers"
+      },
+      "potematch-game": {
+        "name": "Le jeu",
+        "support": "Web",
+        "context": "Jeu de pronostics, défis et trophées pour les supporters.",
+        "contribution": "Le programme de fidélité : arène, palmarès, quêtes avec progression XP, trophées et boutique du partenaire, briefing des jeux, et la landing.",
+        "tags": [],
+        "note": "Interface Next.js aux couleurs du club partenaire : header, boutique et liens de sa communauté, sous une navigation persistante.",
+        "screensAlt": "Trois écrans du jeu Pote&Match : les trophées et la boutique de récompenses, les matchs de la Coupe du monde 2026 et le classement des participants"
+      },
+      "potematch-dashboard": {
+        "name": "Tableau de bord clubs",
+        "support": "Web",
+        "context": "Back-office des clubs partenaires : jeux, joueurs et programme de fidélité.",
+        "contribution": "Côté admin, les briques du jeu : quêtes, trophées, boutique du partenaire et briefings.",
+        "tags": [
+          "Back-office",
+          "Programme de fidélité"
+        ],
+        "note": "Back-office Next.js qui configure les briques affichées dans le jeu : quêtes, trophées, boutique du partenaire et briefings.",
+        "screensAlt": "Accueil du back-office Pote&Match : statistiques des jeux et liste des joueurs, floutée"
+      },
+      "pourliche": {
+        "name": "Pourliche",
+        "support": "Web",
+        "context": "Application de répartition des pourboires entre l’équipe d’un restaurant, service par service.",
+        "contribution": "Toute l’application, conçue et développée en une semaine.",
+        "tags": [
+          "Conçu de A à Z"
+        ],
+        "note": "Données et services de calcul de la répartition des pourboires sur Supabase.",
+        "screensAlt": "Deux écrans de Pourliche : les pourboires du mois service par service, puis leur répartition par membre de l’équipe"
+      },
+      "muntalinu": {
+        "name": "Muntalinu",
+        "support": "Web",
+        "context": "Site e-commerce pour un castanéiculteur.",
+        "contribution": "Design de la boutique et mise en place d’un CMS.",
+        "tags": [],
+        "note": "Payload CMS intégré à l’application Next.js et configuré pour que l’exploitation gère ses produits et ses contenus en autonomie.",
+        "screensAlt": "Page d’accueil du site Muntalinu, floutée en attendant sa mise en ligne"
+      }
+    }
+  },
+  "skills": {
+    "title": "Compétences techniques",
+    "lead": "**Développeur full stack, plus de 8 ans d’expérience**, pour des **missions courtes ou longues**, en Corse ou à distance.",
+    "techLabel": "Technologies {group}",
+    "coreLegend": "Stack principale",
+    "items": {
+      "frontend": {
+        "title": "Front-end"
+      },
+      "mobile": {
+        "title": "Mobile"
+      },
+      "backend": {
+        "title": "Back-end"
+      },
+      "architecture": {
+        "title": "Architecture"
+      },
+      "quality": {
+        "title": "Qualité et CI/CD"
+      },
+      "cloud": {
+        "title": "Cloud et outils"
       }
     }
   },

@@ -5,30 +5,33 @@
   },
   "nav": {
     "primary": "Navigation principale",
+    "skip": "Aller au contenu",
+    "menu": "Menu",
     "home": "Gabriel Curinga, retour en haut de page",
     "services": "Services",
     "method": "Méthode",
     "projects": "Réalisations",
-    "contact": "Me contacter",
+    "skills": "Compétences",
+    "contact": "Contact",
     "language": "Langue"
   },
   "brand": {
     "tagline": "Ingénieur logiciel · mobile & web"
   },
   "hero": {
-    "kicker": "Ingénieur logiciel indépendant",
+    "kicker": "Ingénieur logiciel",
     "status": "Corse et à distance",
     "title": "Concevoir, développer, accompagner.",
-    "lead": "Je conçois des solutions fiables et maintenables au service des besoins métier et des utilisateurs.",
+    "lead": "Des solutions fiables et maintenables, au service de votre métier et de vos utilisateurs.",
     "cta": "Parlons de votre projet",
-    "secondary": "Mes prestations en détail",
-    "clientsLabel": "Ils m’ont fait confiance"
+    "scroll": "Découvrir les prestations",
+    "clientsLabel": "Références"
   },
   "services": {
     "title": "Développez votre activité",
-    "lead": "Quatre expertises pour **concevoir**, **connecter** et **faire durer** vos applications.",
-    "listLabel": "Mes prestations",
-    "agile": "Méthodologie Agile : cycles courts et démonstration à chaque étape",
+    "lead": "+8 années d'expertises pour **concevoir**, **connecter** et **pérenniser** vos applications.",
+    "listLabel": "Prestations",
+    "agile": "Le projet avance en mode agile, par cycles courts, et vous en suivez chaque étape.",
     "items": [
       {
         "title": "Développement sur mesure",
@@ -52,168 +55,313 @@
       {
         "title": "Maintenance et évolution",
         "summary": "Mises à jour, corrections et nouvelles fonctionnalités pour votre application en ligne.",
-        "lead": "Votre application est en ligne : je la garde **à jour, sûre et performante**, et je la fais évoluer au rythme de votre activité, **même si elle a été développée par quelqu’un d’autre**.",
+        "lead": "Votre application reste **à jour, sûre et performante**, et évolue avec votre activité, **qu’elle ait été développée ici ou ailleurs**.",
         "offers": [
           {
-            "title": "Sécurité et mises à jour",
-            "description": "Mises à jour iOS, Android et des dépendances, correctifs de sécurité."
+            "title": "Maintenance préventive",
+            "description": "Mises à jour de sécurité et surveillance des erreurs et des performances, pour anticiper les problèmes."
           },
           {
-            "title": "Suivi",
-            "description": "Surveillance des erreurs et des performances, pour agir avant vos utilisateurs."
+            "title": "Maintenance évolutive",
+            "description": "Nouvelles fonctionnalités et améliorations, selon vos retours et ceux de vos utilisateurs."
           },
           {
-            "title": "Évolutions",
-            "description": "Nouvelles fonctionnalités, selon vos retours et ceux de vos utilisateurs."
+            "title": "Maintenance adaptative",
+            "description": "Montées de version des frameworks, d’iOS et d’Android, pour que votre application reste compatible."
           },
           {
-            "title": "Refonte",
-            "description": "Refonte d’une application existante et modernisation progressive, sans tout réécrire."
+            "title": "Maintenance corrective",
+            "description": "Diagnostic et correction des bugs, remise en service en cas de panne."
           }
         ]
       },
       {
         "title": "Intégration",
         "summary": "Connexion à vos outils, à vos solutions de paiement et à des assistants IA.",
-        "lead": "**Vos outils travaillent ensemble** : je relie votre application à vos logiciels, à vos moyens de paiement et à des assistants d’intelligence artificielle.",
+        "lead": "**Vos outils travaillent ensemble** : votre application échange avec vos logiciels, encaisse vos paiements et s’appuie sur **l’IA pour automatiser vos tâches**.",
         "offers": [
           {
-            "title": "Outils de gestion",
-            "description": "Connexion à votre ERP, CRM ou logiciel de gestion, et synchronisation de vos données."
+            "title": "Connexion à vos logiciels",
+            "description": "Synchronisation avec votre ERP, votre CRM ou votre comptabilité, pour ne plus ressaisir vos données."
           },
           {
-            "title": "Paiement",
-            "description": "Paiement en ligne sécurisé et abonnements."
+            "title": "Paiement en ligne",
+            "description": "Paiement par carte, abonnements récurrents et factures envoyées automatiquement."
           },
           {
-            "title": "Intelligence artificielle",
-            "description": "Assistants IA pour automatiser vos tâches répétitives."
+            "title": "Fonctionnalités IA",
+            "description": "Recherche intelligente, résumé de documents ou assistant conversationnel, branchés sur les modèles d’IA existants."
+          },
+          {
+            "title": "Automatisation",
+            "description": "Des workflows qui enchaînent vos outils et l’IA pour traiter e‑mails, devis ou documents sans intervention manuelle."
           }
         ]
       },
       {
         "title": "Audit",
         "summary": "Un diagnostic clair de votre application et une feuille de route pour l’améliorer.",
-        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? J’analyse **le code, l’architecture et l’expérience utilisateur**, et je vous remets des **recommandations priorisées**.",
+        "lead": "Votre application vieillit, ralentit ou coûte cher à faire évoluer ? L’audit passe en revue **le code, l’architecture et la sécurité**, et vous livre des **recommandations priorisées**.",
         "offers": [
           {
-            "title": "Technique",
-            "description": "Code, architecture et sécurité : l’état réel de votre application."
+            "title": "Code et architecture",
+            "description": "Qualité du code, dette technique, dépendances obsolètes et choix d’architecture."
           },
           {
-            "title": "Expérience",
-            "description": "Ergonomie et performances, du point de vue de vos utilisateurs."
+            "title": "Sécurité",
+            "description": "Failles connues, gestion des accès et protection des données sensibles."
+          },
+          {
+            "title": "Performances",
+            "description": "Temps de réponse, consommation des ressources et coûts d’hébergement."
           },
           {
             "title": "Feuille de route",
-            "description": "Un rapport clair et des recommandations priorisées."
+            "description": "Un rapport clair et des recommandations priorisées, pour savoir quoi corriger en premier."
           }
         ]
       }
     ]
   },
   "method": {
-    "title": "Une méthode agile, des étapes claires",
-    "intro": "Chaque étape se termine par un **livrable concret** que vous validez. Vous voyez votre application avancer, et vous **gardez la main** sur les priorités.",
+    "title": "Un projet qui avance étape par étape",
+    "intro": "Chaque étape se termine par **un résultat concret** que vous validez avant de passer à la suite. Vous voyez votre application prendre forme et vous **décidez des priorités**.",
     "deliverableLabel": "Livrable",
     "steps": [
       {
-        "title": "Cadrage",
-        "description": "Atelier de découverte : vos objectifs, vos utilisateurs, vos contraintes.",
-        "deliverable": "Périmètre fonctionnel et devis",
-        "duration": "1 à 2 semaines"
+        "title": "Comprendre votre besoin",
+        "description": "Un échange pour cerner vos objectifs, vos utilisateurs et vos contraintes.",
+        "deliverable": "Une description claire du projet et un devis",
+        "duration": "1 à 2 semaines"
       },
       {
-        "title": "Conception",
-        "description": "Parcours utilisateurs et maquettes interactives, testés avant d’écrire une ligne de code.",
-        "deliverable": "Maquettes validées et backlog priorisé",
-        "duration": "2 à 4 semaines"
+        "title": "Concevoir et développer",
+        "description": "Par cycles courts, chaque partie de l’application est dessinée, développée, puis présentée pour que vous l’essayiez. Vos retours orientent le cycle suivant.",
+        "deliverable": "Une version à tester à chaque cycle",
+        "duration": "Cycles de 2 semaines"
       },
       {
-        "title": "Développement",
-        "description": "Cycles courts conclus par une démonstration et une version de test.",
-        "deliverable": "Une version utilisable à chaque cycle",
-        "duration": "Cycles de 2 semaines"
+        "title": "Mettre en ligne",
+        "description": "Derniers tests, publication sur l’App Store et Google Play, et mise en service.",
+        "deliverable": "Votre application disponible et documentée",
+        "duration": "1 à 2 semaines"
       },
       {
-        "title": "Mise en ligne",
-        "description": "Tests, publication sur les stores et déploiement en production.",
-        "deliverable": "Application en ligne et documentation",
-        "duration": "1 à 2 semaines"
-      },
-      {
-        "title": "Suivi & évolution",
-        "description": "Maintenance, surveillance et nouvelles fonctionnalités selon vos retours.",
-        "deliverable": "Accompagnement dans la durée",
+        "title": "Faire vivre l’application",
+        "description": "Mises à jour, surveillance et nouvelles fonctionnalités, selon vos retours.",
+        "deliverable": "Un accompagnement dans la durée",
         "duration": "En continu"
       }
     ],
     "principles": [
       {
         "title": "Un seul interlocuteur",
-        "description": "Du premier échange à la maintenance."
+        "description": "La même personne, du premier échange à la maintenance."
       },
       {
-        "title": "Transparence",
-        "description": "Backlog partagé et démonstrations régulières."
+        "title": "Un projet visible",
+        "description": "Vous suivez l’avancement et essayez l’application régulièrement."
       },
       {
-        "title": "Code à vous",
-        "description": "Maintenable, documenté, et vous en êtes propriétaire."
+        "title": "Votre code vous appartient",
+        "description": "Il est documenté et peut être repris par d’autres développeurs."
       }
     ]
   },
   "projects": {
     "title": "Des applications utilisées au quotidien",
-    "lead": "**Finance, protection sociale, énergie, BTP, sport** : des projets concrets, pour des secteurs exigeants.",
-    "carouselLabel": "Réalisations",
+    "lead": "**Finance, protection sociale, énergie, BTP, sport** : des applications mobiles et web en production, pour des secteurs exigeants.",
+    "categoriesLabel": "Catégories de réalisations",
+    "categories": {
+      "consumer": {
+        "label": "Grand public",
+        "title": "Applications grand public"
+      },
+      "business": {
+        "label": "Métier · SaaS",
+        "title": "Applications métier et SaaS"
+      },
+      "ecommerce": {
+        "label": "E-commerce",
+        "title": "E-commerce"
+      }
+    },
     "slideLabel": "{current} sur {total}",
-    "previous": "Réalisation précédente",
-    "next": "Réalisation suivante",
-    "contextLabel": "Le besoin",
-    "contributionLabel": "Ma contribution",
+    "previous": "Réalisations précédentes",
+    "next": "Réalisations suivantes",
+    "contributionLabel": "Contribution :",
+    "inProgress": "En cours de développement",
+    "screens": {
+      "open": "Agrandir l’écran {current} sur {total}",
+      "openSingle": "Agrandir l’écran",
+      "close": "Fermer",
+      "previous": "Écran précédent",
+      "next": "Écran suivant"
+    },
     "items": {
       "vancelian": {
         "client": "Vancelian",
-        "visualAlt": "Trois écrans de l’application Vancelian : accueil avec le solde, projet d’épargne et simulateur",
-        "support": "Mobile & web",
-        "domain": "Finance",
-        "context": "Une application bancaire grand public, enrichie chaque semaine sans interrompre le service.",
-        "contribution": "Développement des parcours comptes, épargne, cryptos et actifs numériques, et des simulateurs d’épargne, sur mobile et web.",
-        "impact": "Plus de 100 000 utilisateurs"
+        "duration": "3 ans"
       },
       "pro-btp": {
         "client": "PRO BTP",
-        "visualAlt": "Écrans d’accueil et de santé des applications PRO BTP, Audiens et MSEE",
-        "support": "Mobile",
-        "domain": "Protection sociale",
-        "context": "De grands acteurs de la protection sociale veulent chacun une application de mutuelle à leurs couleurs.",
-        "contribution": "Un socle commun décliné en applications dédiées (espace adhérent, santé) pour PRO BTP, Audiens, Eiffage et Vinci.",
-        "impact": "Un socle, plusieurs applications"
+        "duration": "2 ans"
       },
       "oscaro-power": {
         "client": "Oscaro Power",
-        "visualAlt": "Page produit d’un kit solaire sur la boutique Oscaro Power et deux écrans de l’application de suivi",
-        "support": "Web & mobile",
-        "domain": "Énergie solaire",
-        "context": "Vendre des kits solaires adaptés à chaque installation, puis suivre les clients une fois les panneaux en service.",
-        "contribution": "Boutique en ligne avec configurateur de kits sur mesure, et application mobile de suivi de la production et de la consommation en temps réel."
+        "duration": "1 an et demi"
       },
       "cgsi": {
         "client": "CGSI",
-        "visualAlt": "Tableau de bord du logiciel ixbat et catalogue d’achats de l’application mobile",
-        "support": "Mobile",
-        "domain": "BTP",
-        "context": "Permettre aux chefs de chantier de commander leur matériel directement depuis le terrain.",
-        "contribution": "Application mobile reliée au logiciel de gestion ixbat : catalogue et commandes au dépôt ou chez les fournisseurs."
+        "duration": "1 an"
       },
       "pote-match": {
         "client": "Pote&Match",
-        "visualAlt": "Tableau de bord club de Pote&Match et page trophées de l’application supporters",
-        "support": "Mobile & web",
-        "domain": "Sport",
-        "context": "Faire vivre jeux, pronostics et récompenses aux supporters, et montrer aux clubs l’engagement de leur communauté.",
-        "contribution": "Nouvelles fonctionnalités sur l’application supporters et sur le tableau de bord des clubs."
+        "duration": "2 mois"
+      },
+      "pourliche": {
+        "client": "Pourliche",
+        "duration": "1 semaine"
+      },
+      "muntalinu": {
+        "client": "Muntalinu",
+        "duration": ""
+      }
+    },
+    "apps": {
+      "vancelian-app": {
+        "name": "Vancelian UE & AE",
+        "support": "Mobile",
+        "context": "Applications bancaires de la fintech sur un socle commun, pour deux zones réglementées : UE et Émirats.",
+        "contribution": "KYC, comptes, épargne, cryptos et actifs numériques, simulateurs d’épargne, programme de fidélité.",
+        "tags": ["+100k utilisateurs", "Livraison hebdo."],
+        "note": "Refonte en monorepo, Domain-Driven Design et Clean Architecture. KYC avec Onfido, CI/CD, tests, monitoring Sonar et Datadog.",
+        "screensAlt": "Trois écrans de l’application Vancelian : accueil avec le solde, projet d’épargne et simulateur"
+      },
+      "vancelian-business": {
+        "name": "Vancelian Business",
+        "support": "Web",
+        "context": "Plateforme SaaS B2B qui ouvre les services Vancelian aux professionnels.",
+        "contribution": "La gestion des portefeuilles rémunérés et l’achat-vente de crypto-actifs.",
+        "tags": ["Clientèle professionnelle", "Crypto-actifs"],
+        "note": "Monorepo partagé avec l’écosystème Vancelian, en Domain-Driven Design et Clean Architecture.",
+        "screensAlt": ""
+      },
+      "vancelian-customer": {
+        "name": "Customer Dashboard",
+        "support": "Web",
+        "context": "Interface du service client, pour suivre et accompagner les utilisateurs.",
+        "contribution": "L’administration et le pilotage des fonctionnalités développées pour les applications UE & AE.",
+        "tags": ["Back-office", "Conformité"],
+        "note": "Interfacé avec l’ensemble des prestataires de la fintech, du réglementaire au KYC.",
+        "screensAlt": ""
+      },
+      "probtp-sante": {
+        "name": "PRO BTP Santé",
+        "support": "Mobile",
+        "context": "Application espace adhérent de sa protection sociale.",
+        "contribution": "Nouvelles fonctionnalités du dossier de santé et maintenance de l’existant.",
+        "tags": ["Marque blanche", "+40 applications"],
+        "note": "Socle commun en marque blanche, décliné pour Vinci ou Eiffage : évolution en natif Swift et Java, puis migration vers Flutter.",
+        "screensAlt": "Écrans d’accueil des applications PRO BTP Santé, MSEE et Audiens, générées par le socle"
+      },
+      "coco": {
+        "name": "Coco",
+        "support": "Mobile",
+        "context": "Application de gestion d’une installation solaire et de suivi de la consommation/production énergétique.",
+        "contribution": "Dashboard de suivi, paramètrage du hardware qui sert au pilotage",
+        "tags": ["Temps réel", "Domotique"],
+        "note": "Connexion unique (SSO) avec OAuth 2.0, données temps réel transmises par SSE (Server-Sent Event).",
+        "screensAlt": "Deux écrans de l’application Coco : accueil et suivi de la production"
+      },
+      "oscaro-shop": {
+        "name": "Boutique en ligne",
+        "support": "Web",
+        "context": "Site e-commerce des kits et du matériel solaire.",
+        "contribution": "Le plugin Shopify qui génère les kits solaires, et le design de la boutique.",
+        "tags": [],
+        "note": "Microservices Nest.js qui orchestrent la création des kits, partagés par les applications et le support.",
+        "screensAlt": "Page produit d’un kit solaire sur la boutique Oscaro Power"
+      },
+      "oscaro-configurator": {
+        "name": "Configurateur de kits",
+        "support": "Web",
+        "context": "Configurateur web de kits solaires sur mesure.",
+        "contribution": "Le configurateur et son API : un SDK calcule le kit selon les choix de l’utilisateur, et des articles sont mis en avant selon la période.",
+        "tags": ["Visualisation 3D", "Calepinage interactif"],
+        "note": "Microservices Nest.js qui orchestrent la création des kits, connexion unique (SSO) avec OAuth 2.0.",
+        "screensAlt": "Deux écrans du configurateur Oscaro Power : le kit posé en 3D sur un toit, puis le calepinage des panneaux"
+      },
+      "ixbat-mobile": {
+        "name": "Gestion de chantiers",
+        "support": "Mobile",
+        "context": "Application de chantier reliée à l’ERP ixbat.",
+        "contribution": "Le catalogue et les commandes de matériel, au dépôt ou chez les fournisseurs.",
+        "tags": ["Connecté à l’ERP"],
+        "note": "Nouvelles routes d’API REST en Java (Spring Boot) sur le back-end existant.",
+        "screensAlt": "Catalogue d’achats de l’application mobile de gestion de chantiers"
+      },
+      "potematch-game": {
+        "name": "Pote&Match",
+        "support": "Web",
+        "context": "Jeu de pronostics, défis et trophées pour les supporters.",
+        "contribution": "Le programme de fidélité : arène, palmarès, quêtes avec progression XP, trophées et boutique du partenaire, briefing des jeux, et la landing.",
+        "tags": ["Jeu"],
+        "note": "Interface Next.js aux couleurs du club partenaire : header, boutique et liens de sa communauté, sous une navigation persistante.",
+        "screensAlt": "Trois écrans du jeu Pote&Match : les trophées et la boutique de récompenses, les matchs de la Coupe du monde 2026 et le classement des participants"
+      },
+      "potematch-dashboard": {
+        "name": "Tableau de bord clubs",
+        "support": "Web",
+        "context": "Back-office des clubs partenaires : jeux, joueurs et programme de fidélité.",
+        "contribution": "Côté admin, les briques du jeu : quêtes, trophées, boutique du partenaire et briefings.",
+        "tags": ["Back-office", "Programme de fidélité"],
+        "note": "Back-office Next.js qui configure les briques affichées dans le jeu : quêtes, trophées, boutique du partenaire et briefings.",
+        "screensAlt": "Accueil du back-office Pote&Match : statistiques des jeux et liste des joueurs, floutée"
+      },
+      "pourliche": {
+        "name": "Pourliche",
+        "support": "Web",
+        "context": "Application de répartition des pourboires entre l’équipe d’un restaurant, service par service.",
+        "contribution": "Présences par service, calcul de la répartition des pourboires par service, gestion de l'équipe",
+        "tags": ["Micro SaaS"],
+        "note": "Données et services de calcul de la répartition des pourboires sur Supabase.",
+        "screensAlt": "Deux écrans de Pourliche : les pourboires du mois service par service, puis leur répartition par membre de l’équipe"
+      },
+      "muntalinu": {
+        "name": "Muntalinu",
+        "support": "Web",
+        "context": "Site e-commerce pour un castanéiculteur.",
+        "contribution": "Design de la boutique et mise en place d’un CMS.",
+        "tags": [],
+        "note": "Payload CMS intégré à l’application Next.js et configuré pour que l’exploitation gère ses produits et ses contenus en autonomie.",
+        "screensAlt": "Page d’accueil du site Muntalinu, floutée en attendant sa mise en ligne"
+      }
+    }
+  },
+  "skills": {
+    "title": "Compétences techniques",
+    "lead": "**Développeur full stack, plus de 8 ans d’expérience**, pour des **missions courtes ou longues**, en Corse ou à distance.",
+    "techLabel": "Technologies {group}",
+    "coreLegend": "Stack principale",
+    "items": {
+      "frontend": {
+        "title": "Front-end"
+      },
+      "mobile": {
+        "title": "Mobile"
+      },
+      "backend": {
+        "title": "Back-end"
+      },
+      "architecture": {
+        "title": "Architecture"
+      },
+      "quality": {
+        "title": "Qualité et CI/CD"
+      },
+      "cloud": {
+        "title": "Cloud et outils"
       }
     }
   },
