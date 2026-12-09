@@ -7,7 +7,7 @@ export const SkipLink = ({ label }: { label: string }) => {
       href="#contenu"
       className="fixed top-3 left-3 z-60 -translate-y-[calc(100%+1rem)] rounded-md rounded-bl-none bg-ink px-4 py-2.5 text-sm font-semibold text-white transition-transform duration-200 ease-out focus:translate-y-0 motion-reduce:transition-none"
     >
-      {label}
+      <span className="cap-center">{label}</span>
     </LocaleLink>
   );
 };

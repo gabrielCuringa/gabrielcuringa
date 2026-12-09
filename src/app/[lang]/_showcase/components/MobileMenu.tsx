@@ -95,7 +95,7 @@ export const MobileMenu = ({
             onClick={close}
             className={cn(buttonVariants({ size: "lg" }), "h-12 rounded-md rounded-bl-none text-base")}
           >
-            {nav.contact}
+            <span className="cap-center">{nav.contact}</span>
           </LocaleLink>
         </div>
       </nav>

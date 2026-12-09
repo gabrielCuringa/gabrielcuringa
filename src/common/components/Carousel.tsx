@@ -133,7 +133,7 @@ export const Carousel = ({
                   index === first ? "bg-ink text-white" : "bg-surface text-ink-soft hover:text-ink",
                 )}
               >
-                {slide.label}
+                <span className="cap-center">{slide.label}</span>
               </button>
             </li>
           ))}

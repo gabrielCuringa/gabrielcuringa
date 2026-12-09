@@ -8,8 +8,8 @@ import { navSections, type NavSection } from "@/content/shared";
 
 import { useActiveSection } from "./ActiveSectionProvider";
 
-import { LanguageSwitcher } from "./LanguageSwitcher";
-import { LogoAnimation } from "./LogoAnimation";
+import { LanguageSwitcher } from "@/common/components/LanguageSwitcher";
+import { LogoAnimation } from "@/common/components/LogoAnimation";
 import { MobileMenu } from "./MobileMenu";
 import { cn } from "cn";
 
@@ -87,7 +87,7 @@ export const Header = ({
               "hidden h-10 rounded-md rounded-bl-none px-4 sm:inline-flex",
             )}
           >
-            {nav.contact}
+            <span className="cap-center">{nav.contact}</span>
           </LocaleLink>
           <MobileMenu nav={nav} labels={labels} />
         </div>

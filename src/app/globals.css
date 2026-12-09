@@ -219,6 +219,21 @@
 }
 
 /*
+ * Centres a label on its capitals inside a shape (button, tab, tag, chip). League Spartan keeps more room
+ * below the capitals than above, so a plainly centred line sits about 0.13em high. The box is trimmed to
+ * the capitals and the margin gives back what was trimmed, split evenly: the element keeps its height
+ * (one line-height per line) and only the letters move. Put it on the label, not on the shape (whose
+ * background would shrink). Browsers without `text-box` keep the plain layout.
+ */
+@utility cap-center {
+  @supports (text-box: trim-both cap alphabetic) {
+    display: block;
+    text-box: trim-both cap alphabetic;
+    margin-block: calc((1lh - 1cap) / 2);
+  }
+}
+
+/*
  * Logo animation.
  * 1. Intro, once on load: a text cursor blinks, types the name, then turns into the semicolon (~2.6 s).
  * 2. Idle, every 10 s: the dot hops and the comma absorbs its landing (~0.9 s at the end of each cycle).

@@ -24,7 +24,7 @@ export const Tag = ({
         className,
       )}
     >
-      {children}
+      <span className="cap-center">{children}</span>
     </Element>
   );
 };

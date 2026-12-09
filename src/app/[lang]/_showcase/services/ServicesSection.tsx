@@ -1,5 +1,5 @@
 import { Reveal } from "@/common/components/Reveal";
-import { SectionHeader } from "@/common/components/SectionHeader";
+import { SectionHeader } from "@/app/[lang]/_showcase/components/SectionHeader";
 import type { Dictionary } from "@/i18n/types";
 import { ServicesShowcase } from "./components/ServicesShowcase";
 

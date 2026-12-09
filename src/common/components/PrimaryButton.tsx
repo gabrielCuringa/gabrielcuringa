@@ -27,7 +27,7 @@ export const PrimaryButton = ({
         className,
       )}
     >
-      {children}
+      <span className="cap-center">{children}</span>
       {Icon && (
         <Icon
           className="size-[18px] transition-transform duration-300 group-hover:translate-x-1"

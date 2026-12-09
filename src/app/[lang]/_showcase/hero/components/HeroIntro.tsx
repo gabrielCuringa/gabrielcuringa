@@ -29,7 +29,9 @@ export const HeroIntro = ({
         )}
       >
         <Semicolon className="text-lg" />
-        {hero.kicker} · {hero.status}
+        <span className="cap-center">
+          {hero.kicker} · {hero.status}
+        </span>
       </p>
       <h1
         id="hero-title"

@@ -193,6 +193,8 @@ A near-monochrome palette: ink, white and a cool grey family. The client screens
 ### Named Rules
 **The Sentence Case Rule.** Sentence case everywhere. There are no all-caps labels, except the two-letter language codes.
 
+**The Cap Centring Rule.** League Spartan keeps more room below its capitals than above, so a line centred plainly in a shape sits about 0.13em high. Every label inside a shape (buttons, tabs, tags, chips, badges, the language switcher) is centred on its capitals with the `cap-center` utility: its box is trimmed to the capitals (`text-box`) and the trimmed room is given back evenly as margin, so the shape keeps its size and only the letters move. Put it on the label, never on the shape. Never name a utility `text-*`: `cn` would merge it away against the text size and colour classes.
+
 **The Keyword Rule.** Inside a description, a few keywords may stand out in semibold ink against the Slate Grey text. They are marked `**…**` in the dictionary and rendered by `Highlighted`. Titles never highlight a single word.
 
 ## Layout
@@ -243,7 +245,7 @@ Direct and solid: one strong action per block.
 ### Navigation
 - **Header:** sticky and 80px high, on a 90 % white blur. It carries the animated logo with its role line in Ash Grey, then the section links, the language switcher and the contact button. Only the logo is the home link (the role line sits outside it), so the link's spoken name contains all its visible text.
 - **Skip link:** the keyboard's first stop, « Aller au contenu », hidden above the viewport until focused, then a Deep Black chip with the comma corner at the top left. It leads to `<main id="contenu">`.
-- **Language switcher:** each code's accessible name starts with the visible code (« fr, Français »); an invisible extension makes each one 44px high to the touch.
+- **Language switcher:** one option per locale of `i18n/config` (`locales`, named by `localeNames`), drawn like the Surface Tabs: the options sit on a Very Light Grey surface that surrounds them (14px radius with the comma corner, 4px inset), each a 28px-high, 10px-radius option in 12px semibold uppercase Slate Grey, centred on its capitals (see the Cap Centring Rule). Hover lifts an option to white and ink; the current locale is Deep Black with white text and the comma corner; a press sinks it like a tab. A shadcn ButtonGroup holds them, without joining their corners. Each code's accessible name starts with the visible code (« fr, Français »); an invisible extension makes each one 44px high to the touch.
 - **Section links:** Body size (16px) medium, Slate Grey, ink on hover. The link of the section in view turns bold ink, and that is its only mark; a hidden bold copy of the label reserves its width so nothing shifts. It carries `aria-current="location"`. The section in view comes from `ActiveSectionProvider` (React context), which watches the `<main>` sections; the linked ids are `navSections` in `content/shared.ts`.
 - **Mobile:** below `lg` the section links move to a menu button (40px Very Light Grey chip with the comma corner, Deep Black while open). It opens a panel hanging under the header: the section links in 24px semibold Slate Grey on hairlines, bold ink for the section in view, then a full-width Contact button. A disclosure, not a modal: Escape closes it and returns focus to the button; a link, a tap outside or widening past `lg` close it too.
 

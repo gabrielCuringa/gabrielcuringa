@@ -1,6 +1,6 @@
 import { Carousel } from "@/common/components/Carousel";
 import { Reveal } from "@/common/components/Reveal";
-import { SectionHeader } from "@/common/components/SectionHeader";
+import { SectionHeader } from "@/app/[lang]/_showcase/components/SectionHeader";
 import { SurfaceTabs } from "@/common/components/SurfaceTabs";
 import { productCategories } from "@/content/shared";
 import type { Dictionary } from "@/i18n/types";
