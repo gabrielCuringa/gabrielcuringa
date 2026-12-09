@@ -18,6 +18,10 @@ export type Dictionary = {
   meta: { title: string; description: string };
   nav: {
     primary: string;
+    /** Skip link, first stop of the keyboard. */
+    skip: string;
+    /** Name of the menu button below `lg`. */
+    menu: string;
     home: string;
     services: string;
     method: string;

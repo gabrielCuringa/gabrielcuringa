@@ -22,9 +22,9 @@ export const ServiceCard = ({
     <Tabs.Tab
       value={value}
       className={cn(
-        "group flex min-h-11 items-center gap-2.5 rounded-lg py-2 pr-3 pl-2 text-left outline-none select-none sm:gap-3 sm:py-2.5 sm:pr-5 sm:pl-2.5",
+        "group flex min-h-11 items-center gap-2.5 rounded-lg py-2 pr-3 pl-2 text-left select-none sm:gap-3 sm:py-2.5 sm:pr-5 sm:pl-2.5",
         // At rest the card is part of the shared surface; hover lifts it to white, selection to ink.
-        "hover:bg-background focus-visible:ring-3 focus-visible:ring-ring/50",
+        "hover:bg-background",
         "data-active:rounded-bl-none data-active:bg-ink data-active:hover:bg-ink",
         // Release: quick colour switch, springy return to full size.
         "[transition:scale_350ms_var(--ease-spring),background-color_75ms_ease-out,border-radius_75ms_ease-out]",

@@ -1,4 +1,4 @@
-import { ArrowRight, type LucideIcon } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { LocaleLink } from "@/i18n/LocaleLink";
 import { cn } from "cn";
@@ -24,7 +24,7 @@ export const SecondaryButton = ({
     <LocaleLink
       href={href}
       className={cn(
-        "group inline-flex h-[52px] w-fit shrink-0 items-center gap-2 rounded-xs text-base font-semibold whitespace-nowrap text-ink outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring",
+        "group inline-flex h-[52px] w-fit shrink-0 items-center gap-2 rounded-xs text-base font-semibold whitespace-nowrap text-ink focus-visible:outline-offset-4",
         className,
       )}
     >

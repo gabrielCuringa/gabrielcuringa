@@ -51,7 +51,7 @@ export const Carousel = ({
   className?: string;
 }) => {
   const baseId = useId();
-  const trackRef = useRef<HTMLUListElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
   const total = slides.length;
   const slideId = (slide: CarouselSlide) => `${baseId}-${slide.id}`;
@@ -100,6 +100,10 @@ export const Carousel = ({
   };
 
   const pad = (n: number) => String(n).padStart(2, "0");
+  const slideName = (index: number) =>
+    labels.slide
+      .replace("{current}", String(index + 1))
+      .replace("{total}", String(total));
   const arrows = [
     {
       label: labels.previous,
@@ -155,7 +159,7 @@ export const Carousel = ({
           {counter && (
             <span
               aria-hidden
-              className="font-heading text-sm font-semibold tabular-nums text-muted-foreground"
+              className="font-heading text-sm font-semibold tabular-nums text-ink-muted"
             >
               {pad(active + 1)} / {pad(total)}
             </span>
@@ -175,29 +179,34 @@ export const Carousel = ({
         </div>
       </div>
 
-      <ul
+      {/* Says which slide is now in view, however it was reached; the slides themselves only toggle
+       * `inert`, which a live region would not announce. */}
+      <p aria-live="polite" aria-atomic className="sr-only">
+        {slides[active] &&
+          `${slides[active].label}, ${slideName(active)}`}
+      </p>
+
+      {/* Plain divs: a list may not hold the slides' group role. */}
+      <div
         ref={trackRef}
         tabIndex={0}
-        aria-live="polite"
         className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain rounded-xl rounded-bl-none [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring [&::-webkit-scrollbar]:hidden"
       >
         {slides.map((slide, index) => (
-          <li
+          <div
             key={slide.id}
             id={slideId(slide)}
             data-index={index}
             role="group"
             aria-roledescription="slide"
-            aria-label={labels.slide
-              .replace("{current}", String(index + 1))
-              .replace("{total}", String(total))}
+            aria-label={slideName(index)}
             inert={index !== active}
             className="w-full shrink-0 snap-start snap-always"
           >
             {slide.content}
-          </li>
+          </div>
         ))}
-      </ul>
+      </div>
     </div>
   );
 };

@@ -51,6 +51,7 @@
   --color-card: var(--card);
   --color-ink: var(--ink);
   --color-ink-soft: var(--ink-soft);
+  --color-ink-muted: var(--ink-muted);
   --color-surface: var(--surface);
   --color-surface-dark: var(--surface-dark);
   --color-surface-dark-raised: var(--surface-dark-raised);
@@ -123,9 +124,11 @@
   --destructive: oklch(0.577 0.245 27.325);
   --border: #dde1e1;
   --input: #dde1e1;
-  --ring: #808d8e;
+  --ring: #151515;
   --ink: #151515;
   --ink-soft: #4a5354;
+  /* Captions and meta: the lightest grey that still reads at 4.5:1 on white (5.1:1). */
+  --ink-muted: #647071;
   --surface: #f3f4f4;
   --surface-dark: #151515;
   --surface-dark-raised: #222324;
@@ -184,7 +187,13 @@
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border outline-ring;
+  }
+  /* One focus mark for every control: a solid ink outline, 3:1 or more on every light surface.
+   * A dark section sets --ring to white for its own controls. */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
   }
   body {
     @apply bg-background text-foreground;
