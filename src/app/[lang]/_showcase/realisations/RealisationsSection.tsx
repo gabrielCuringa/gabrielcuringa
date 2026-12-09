@@ -1,7 +1,7 @@
 import { Carousel } from "@/common/components/Carousel";
 import { Reveal } from "@/common/components/Reveal";
 import { SectionHeader } from "@/common/components/SectionHeader";
-import { SegmentedTabs } from "@/common/components/SegmentedTabs";
+import { SurfaceTabs } from "@/common/components/SurfaceTabs";
 import { productCategories } from "@/content/shared";
 import type { Dictionary } from "@/i18n/types";
 import { ProductCard } from "./components/ProductCard";
@@ -63,7 +63,7 @@ export const RealisationsSection = ({ projects }: { projects: Dictionary["projec
           <SectionHeader id="realisations-title" title={projects.title} description={projects.lead} />
         </Reveal>
         <Reveal delay={1}>
-          <SegmentedTabs label={projects.categoriesLabel} tabs={tabs} />
+          <SurfaceTabs label={projects.categoriesLabel} tabs={tabs} className="lg:gap-5" />
         </Reveal>
       </div>
     </section>
