@@ -6,7 +6,7 @@ import { ArrowDown, Repeat } from "lucide-react";
 import { prestationIcons } from "@/content/shared";
 import type { Dictionary } from "@/i18n/types";
 import { LocaleLink } from "@/i18n/LocaleLink";
-import { ServiceCard } from "./ServiceCard";
+import { SurfaceTab } from "@/common/components/SurfaceTab";
 import { PrestationDetail } from "./PrestationDetail";
 
 /**
@@ -46,10 +46,10 @@ export const ServicesShowcase = ({
           className="grid grid-cols-2 gap-1.5 lg:flex lg:flex-wrap"
         >
           {services.items.map((prestation, index) => (
-            <ServiceCard
+            <SurfaceTab
               key={prestation.title}
               value={index}
-              prestation={prestation}
+              label={prestation.title}
               icon={prestationIcons[index]}
             />
           ))}
