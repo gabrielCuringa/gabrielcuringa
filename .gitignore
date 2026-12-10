@@ -16,6 +16,8 @@
 # next.js
 /.next/
 /out/
+# WebP mockups pre-rendered by scripts/optimize-images.mjs
+/public/_optimized/
 
 # production
 /build

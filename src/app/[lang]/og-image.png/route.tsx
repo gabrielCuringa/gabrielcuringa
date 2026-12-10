@@ -7,10 +7,13 @@ import { loadDictionary } from "@/i18n/get-dictionary";
 import { LinkPreview, linkPreviewSize } from "./LinkPreview";
 
 /**
- * The link preview declared by the layout's metadata (Open Graph and X), as a PNG.
- * A plain route handler rather than the `opengraph-image` convention, whose automatic tag would point
- * French to /fr/…, a URL the proxy redirects.
+ * The link preview declared by the layout's metadata (Open Graph and X), written as a PNG file at build
+ * time (one per locale). A plain route handler rather than the `opengraph-image` convention, whose
+ * automatic tag would point French to /fr/…, a path the export moves to the root.
  */
+export const dynamic = "force-static";
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
@@ -18,7 +21,7 @@ export function generateStaticParams() {
 const font = (weight: number) =>
   readFile(join(process.cwd(), `src/assets/fonts/LeagueSpartan-${weight}.ttf`));
 
-export async function GET(_request: Request, { params }: RouteContext<"/[lang]/og-image">) {
+export async function GET(_request: Request, { params }: RouteContext<"/[lang]/og-image.png">) {
   const { lang } = await params;
   const dict = await loadDictionary(hasLocale(lang) ? lang : "fr");
   const [medium, bold] = await Promise.all([font(500), font(700)]);
@@ -33,11 +36,6 @@ export async function GET(_request: Request, { params }: RouteContext<"/[lang]/o
     ),
     {
       ...linkPreviewSize,
-      // Rendered on request (it reads the locale param): let browsers and the CDN keep it for a day,
-      // and serve the stale copy for a week while it renders again after a copy change.
-      headers: {
-        "Cache-Control": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800",
-      },
       fonts: [
         { name: "League Spartan", data: medium, weight: 500, style: "normal" },
         { name: "League Spartan", data: bold, weight: 700, style: "normal" },

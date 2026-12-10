@@ -5,7 +5,7 @@ export const defaultLocale: Locale = "fr";
 
 /**
  * Configured but not published: no route, no static page, no entry in the switcher or the hreflang
- * alternates, and their URLs fall back to French. Corsican waits for a native speaker's review.
+ * alternates, and their URLs are 404s. Corsican waits for a native speaker's review.
  * Empty this list to publish them again.
  */
 const disabledLocales: readonly Locale[] = ["co"];
@@ -39,7 +39,7 @@ export function localePath(locale: Locale, hash = ""): string {
   return `${base}${hash}`;
 }
 
-/** The link preview served by `app/[lang]/og-image/route.tsx`, at its public URL (French without a prefix). */
+/** The link preview written by `app/[lang]/og-image.png/route.tsx`, at its public URL (French without a prefix). */
 export function ogImagePath(locale: Locale): string {
-  return `${locale === defaultLocale ? "" : `/${locale}`}/og-image`;
+  return `${locale === defaultLocale ? "" : `/${locale}`}/og-image.png`;
 }
