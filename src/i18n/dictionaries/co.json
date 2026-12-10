@@ -168,16 +168,16 @@
     ],
     "principles": [
       {
-        "title": "Un solu interlucutore",
-        "description": "Da u primu scambiu à u mantenimentu."
+        "title": "Un bugettu tenutu",
+        "description": "U prughjettu hè spartutu in lotti chjifrati in anticipu ; e priurità ponu cambià in corsu di strada."
       },
       {
-        "title": "Trasparenza",
-        "description": "Backlog spartutu è dimustrazioni regulare."
+        "title": "L’essenziale in linea prima",
+        "description": "Una prima versione cù e funzioni chjave esce prestu ; u seguitu si decide secondu l’usu veru."
       },
       {
-        "title": "Codice vostru",
-        "description": "Mantenibile, ducumentatu, è ne site i pruprietarii."
+        "title": "Testi à ogni consegna",
+        "description": "Testi automatichi verificanu l’esistente à ogni ciclu : e nuvità ùn rompenu ciò chì funziona."
       }
     ]
   },

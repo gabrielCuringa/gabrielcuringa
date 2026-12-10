@@ -155,16 +155,16 @@
     ],
     "principles": [
       {
-        "title": "Un seul interlocuteur",
-        "description": "La même personne, du premier échange à la maintenance."
+        "title": "Un budget maîtrisé",
+        "description": "Le projet est découpé en lots chiffrés en amont ; les priorités, elles, peuvent évoluer en cours de route."
       },
       {
-        "title": "Un projet visible",
-        "description": "Vous suivez l’avancement et essayez l’application régulièrement."
+        "title": "L’essentiel en ligne d’abord",
+        "description": "Une première version avec les fonctionnalités clés sort vite ; la suite se décide sur l’usage réel."
       },
       {
-        "title": "Votre code vous appartient",
-        "description": "Il est documenté et peut être repris par d’autres développeurs."
+        "title": "Des tests à chaque livraison",
+        "description": "Des tests automatisés vérifient l’existant à chaque cycle : les nouveautés ne cassent pas ce qui fonctionne."
       }
     ]
   },
@@ -331,7 +331,7 @@
       "muntalinu": {
         "name": "Muntalinu",
         "support": "Web",
-        "context": "Site e-commerce pour un castanéiculteur.",
+        "context": "Site e-commerce pour un artisan castanéiculteur.",
         "contribution": "Design de la boutique et mise en place d’un CMS.",
         "tags": [],
         "note": "Payload CMS intégré à l’application Next.js et configuré pour que l’exploitation gère ses produits et ses contenus en autonomie.",
@@ -341,7 +341,7 @@
   },
   "skills": {
     "title": "Compétences techniques",
-    "lead": "**Développeur full stack, plus de 8 ans d’expérience**, pour des **missions courtes ou longues**, en Corse ou à distance.",
+    "lead": "**Développeur full stack**, pour des missions courtes ou longues, en Corse ou à distance.",
     "techLabel": "Technologies {group}",
     "coreLegend": "Stack principale",
     "items": {
