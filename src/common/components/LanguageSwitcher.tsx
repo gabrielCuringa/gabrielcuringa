@@ -1,6 +1,6 @@
 "use client";
 
-import { localeNames, localePath, locales } from "@/i18n/config";
+import { localeNames, localePath, locales, withBasePath } from "@/i18n/config";
 import { useLocale } from "@/i18n/LocaleProvider";
 import { ButtonGroup } from "@/common/components/ui/button-group";
 import { cn } from "cn";
@@ -22,7 +22,7 @@ export const LanguageSwitcher = ({ label }: { label: string }) => {
           return (
             <a
               key={code}
-              href={localePath(code)}
+              href={withBasePath(localePath(code))}
               hrefLang={code}
               lang={code}
               title={localeNames[code]}
