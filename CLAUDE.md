@@ -50,6 +50,8 @@ public/realisations/   device mockups (transparent PNGs with frame and shadow); 
 
 - French is served at the root, English under `/en`. The app routes both under `/[lang]`; in the export, `scripts/finalize-export.mjs` moves `out/fr*` to the root, and in development `next.config.ts` rewrites `/` to `/fr`. `/fr` and unpublished locales (`/co`) are 404s in production (no server to redirect).
 - Deployment: GitHub Actions builds and publishes to GitHub Pages on every push to `main` (`develop` and PRs are checked only). `SITE_URL` is set in the workflow.
+- Base path: the path of `SITE_URL` becomes Next's `basePath` (`/gabrielcuringa` while the site lives at gabrielcuringa.github.io/gabrielcuringa; empty on gabriel.curinga.corsica). next/link and metadata URLs get it on their own; plain anchors and image URLs go through `withBasePath` (`i18n/config`), which `LocaleLink`, `LanguageSwitcher` and `image-loader.ts` already use. Never write a raw site path (`/…`) in an `href` or `src`.
+- Switching to the custom domain: once DNS points to GitHub Pages, set `SITE_URL: https://gabriel.curinga.corsica` in `.github/workflows/ci-cd.yml` and the custom domain in Settings → Pages.
 
 ## Internationalisation
 

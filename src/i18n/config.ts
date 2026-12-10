@@ -33,6 +33,15 @@ export const ogLocales: Record<Locale, string> = {
   co: "co_FR",
 };
 
+/**
+ * Prefixes a site path with the base path the site is served under (next.config.ts derives it from
+ * SITE_URL: "/gabrielcuringa" on github.io, "" on the custom domain). Only for plain anchors: next/link
+ * and metadata URLs get it on their own.
+ */
+export function withBasePath(path: string): string {
+  return `${process.env.BASE_PATH ?? ""}${path}`;
+}
+
 /** Public URL for a locale: French lives at the root, the others under their prefix. */
 export function localePath(locale: Locale, hash = ""): string {
   const base = locale === defaultLocale ? "/" : `/${locale}`;

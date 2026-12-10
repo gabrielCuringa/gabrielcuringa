@@ -15,8 +15,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      # Not a secret: the public origin (see .env.example), used for canonical URLs, the sitemap and JSON-LD.
-      SITE_URL: https://gabriel.curinga.corsica
+      # Not a secret: the public address (see .env.example), used for canonical URLs, the sitemap and
+      # JSON-LD; its path becomes Next's basePath. Until the domain is set up, the site is served from the
+      # project's GitHub Pages folder; once DNS points to Pages, switch to https://gabriel.curinga.corsica
+      # (and set the custom domain in Settings → Pages).
+      SITE_URL: https://gabrielcuringa.github.io/gabrielcuringa
     steps:
       - uses: actions/checkout@v4
 
