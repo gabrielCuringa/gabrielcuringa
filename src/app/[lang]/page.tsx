@@ -1,6 +1,7 @@
 import { ActiveSectionProvider } from "@/app/[lang]/_showcase/components/ActiveSectionProvider";
 import { Header } from "@/app/[lang]/_showcase/components/Header";
 import { SkipLink } from "@/common/components/SkipLink";
+import { StructuredData } from "@/app/[lang]/_showcase/components/StructuredData";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { ContactSection } from "@/app/[lang]/_showcase/contact/ContactSection";
 import { HeroSection } from "@/app/[lang]/_showcase/hero/HeroSection";
@@ -14,6 +15,7 @@ const Home = async () => {
   return (
     // The header highlights the menu item of the section in view (see ActiveSectionProvider).
     <ActiveSectionProvider>
+      <StructuredData meta={dict.meta} jobTitle={dict.brand.tagline} />
       <SkipLink label={dict.nav.skip} />
       <Header nav={dict.nav} tagline={dict.brand.tagline} />
       <main id="contenu" className="flex-1">

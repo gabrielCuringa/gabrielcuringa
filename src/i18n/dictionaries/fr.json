@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Gabriel Curinga · Ingénieur logiciel mobile & web",
-    "description": "Conception et développement d’applications mobiles, sites et logiciels métiers sur mesure, en Corse et à distance."
+    "title": "Développeur en Corse · Création d’applications et de sites web · Gabriel Curinga",
+    "description": "Création d’applications mobiles, de sites web et de logiciels métiers sur mesure, par un développeur en Corse. Ajaccio, Bastia, toute l’île et à distance."
   },
   "nav": {
     "primary": "Navigation principale",
@@ -22,7 +22,7 @@
     "kicker": "Ingénieur logiciel",
     "status": "Corse et à distance",
     "title": "Concevoir, développer, accompagner.",
-    "lead": "Des solutions fiables et maintenables, au service de votre métier et de vos utilisateurs.",
+    "lead": "Création d’applications et de sites web en Corse : des solutions fiables et maintenables, au service de votre métier et de vos utilisateurs.",
     "cta": "Parlons de votre projet",
     "scroll": "Découvrir les prestations",
     "clientsLabel": "Références"
@@ -35,12 +35,12 @@
     "items": [
       {
         "title": "Développement sur mesure",
-        "summary": "Applications mobiles, web et logiciels métiers, conçus pour votre besoin.",
+        "summary": "Création d’applications mobiles, de sites web et de logiciels métiers, conçus pour votre besoin.",
         "lead": "Vous apportez l’idée, **nous la construisons ensemble**, étape par étape, **jusqu’à la mise en ligne**.",
         "offers": [
           {
             "title": "Présence en ligne",
-            "description": "Site vitrine ou boutique e-commerce, pour vous faire connaître et vendre en ligne."
+            "description": "Création de site vitrine ou de boutique e-commerce, pour vous faire connaître et vendre en ligne."
           },
           {
             "title": "Applications",
@@ -368,7 +368,8 @@
   "contact": {
     "title": "Vous avez un projet d’application ?",
     "lead": "Faisons un premier entretien, sans engagement.",
-    "footer": "© Gabriel Curinga · Ingénieur logiciel mobile & web"
+    "footer": "© Gabriel Curinga · Ingénieur logiciel mobile & web",
+    "newTab": "(s’ouvre dans un nouvel onglet)"
   },
   "notFound": {
     "title": "Cette page n’existe pas.",

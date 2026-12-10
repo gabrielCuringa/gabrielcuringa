@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Gabriel Curinga · Mobile & web software engineer",
-    "description": "Design and development of custom mobile apps, websites and business software, in Corsica and remotely."
+    "title": "Developer in Corsica · Apps and websites built to measure · Gabriel Curinga",
+    "description": "Custom mobile apps, websites and business software, built by a developer based in Corsica. Ajaccio, Bastia, the whole island and remotely."
   },
   "nav": {
     "primary": "Main navigation",
@@ -22,7 +22,7 @@
     "kicker": "Software engineer",
     "status": "Corsica and remote",
     "title": "Design, build, support.",
-    "lead": "Reliable, maintainable solutions that serve your business and your users.",
+    "lead": "Apps and websites built in Corsica: reliable, maintainable solutions that serve your business and your users.",
     "cta": "Let’s talk about your project",
     "scroll": "Explore the services",
     "clientsLabel": "Clients"
@@ -35,12 +35,12 @@
     "items": [
       {
         "title": "Custom development",
-        "summary": "Mobile and web apps and business software, built for your needs.",
+        "summary": "Mobile apps, websites and business software, built for your needs.",
         "lead": "You bring the idea, **we build it together**, step by step, **all the way to launch**.",
         "offers": [
           {
             "title": "Online presence",
-            "description": "A showcase website or an online store, to get known and sell online."
+            "description": "A showcase website or an online store built for you, to get known and sell online."
           },
           {
             "title": "Applications",
@@ -368,7 +368,8 @@
   "contact": {
     "title": "Got an app project in mind?",
     "lead": "Let’s have a first conversation, no strings attached.",
-    "footer": "© Gabriel Curinga · Mobile & web software engineer"
+    "footer": "© Gabriel Curinga · Mobile & web software engineer",
+    "newTab": "(opens in a new tab)"
   },
   "notFound": {
     "title": "This page doesn’t exist.",

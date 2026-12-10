@@ -21,7 +21,7 @@ export const ContactSection = ({ contact }: { contact: Dictionary["contact"] }) 
                 <p className="text-lg text-on-dark-muted">{contact.lead}</p>
               </div>
             </div>
-            <ContactLinks />
+            <ContactLinks newTabLabel={contact.newTab} />
           </div>
           <p className="mt-14 border-t border-white/10 pt-6 text-sm text-on-dark-muted">{contact.footer}</p>
         </Reveal>

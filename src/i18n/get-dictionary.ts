@@ -19,5 +19,10 @@ export async function getLocale(): Promise<Locale> {
 }
 
 export async function getDictionary(): Promise<Dictionary> {
-  return dictionaries[await getLocale()]();
+  return loadDictionary(await getLocale());
+}
+
+/** For code outside the root layout's tree (metadata image routes), where root params cannot be read. */
+export function loadDictionary(locale: Locale): Promise<Dictionary> {
+  return dictionaries[locale]();
 }
