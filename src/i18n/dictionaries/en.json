@@ -155,16 +155,16 @@
     ],
     "principles": [
       {
-        "title": "A single point of contact",
-        "description": "The same person, from the first conversation to maintenance."
+        "title": "A budget under control",
+        "description": "The project is split into work packages priced upfront; priorities can still shift along the way."
       },
       {
-        "title": "A visible project",
-        "description": "You follow progress and try the application regularly."
+        "title": "The essentials live first",
+        "description": "A first version with the key features ships early; what comes next is decided on real usage."
       },
       {
-        "title": "Your code belongs to you",
-        "description": "It is documented and can be taken over by other developers."
+        "title": "Tests with every delivery",
+        "description": "Automated tests check existing features every cycle, so new ones don’t break what works."
       }
     ]
   },
