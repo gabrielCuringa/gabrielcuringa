@@ -11,16 +11,17 @@ Visual rules live in [DESIGN.md](DESIGN.md) (tokens in its YAML front matter, ru
 
 ```bash
 npm run dev          # dev server on http://localhost:3000
-npm run build        # production build
+npm run build        # static export to out/ (prebuild: WebP mockups; postbuild: French moved to the root)
+npm run preview      # serve out/ the way GitHub Pages does
 npm run lint         # ESLint (next core-web-vitals + typescript)
-npx tsc --noEmit     # type check: also validates the translation JSON files
+npm run typecheck    # tsc --noEmit: also validates the translation JSON files
 ```
 
 Before calling a change done, run the type check and lint. For visual changes, look at the page (desktop ~1440 px and narrow ~500 px).
 
 ## Stack
 
-- Next.js 16.5, App Router, `cacheComponents`. Read `node_modules/next/dist/docs/` before using an API you are not sure of (see AGENTS.md).
+- Next.js 16.5, App Router, **static export** (`output: "export"`) for GitHub Pages: no server at runtime, so no proxy, rewrites, redirects, headers, Cache Components or image optimisation server. Every route must be fully static (`generateStaticParams`, `dynamicParams = false`, `dynamic = "force-static"` on route handlers). Read `node_modules/next/dist/docs/` before using an API you are not sure of (see AGENTS.md).
 - React 19.3, TypeScript.
 - Tailwind CSS 4, CSS-first: every token is in `src/app/globals.css` (`@theme`). There is no `tailwind.config`.
 - shadcn (`base-nova` style, Base UI primitives) for `src/common/components/ui`, lucide-react for icons.
@@ -30,17 +31,25 @@ Before calling a change done, run the type check and lint. For visual changes, l
 
 ```
 src/
-  app/[lang]/          layout, page, not-found: the only route, under the [lang] root param
-  app/[lang]/og-image/ link preview (Open Graph, X) drawn with next/og; fonts in src/assets/fonts
+  app/[lang]/          layout, page, not-found: the only route, under the [lang] root param; 404/ exports the not-found page as a file
+  app/[lang]/og-image.png/  link preview (Open Graph, X) drawn with next/og at build time; fonts in src/assets/fonts
   app/robots.ts, app/sitemap.ts   on `siteUrl` (src/site-url.ts, from the SITE_URL env var: see .env.example); JSON-LD is _showcase/components/StructuredData
-  proxy.ts             French at the root (/), /fr → / redirect, /en prefixed, unpublished locales (/co) → French
+  image-loader.ts      next/image loader: points mockups to the WebP files pre-rendered by scripts/optimize-images.mjs
+scripts/               optimize-images (prebuild), finalize-export (postbuild: out/fr → out/), image-widths
+.github/workflows/     ci-cd.yml: lint, types and build on every push and PR; a push to main deploys to GitHub Pages
+public/CNAME           the custom domain, gabriel.curinga.corsica
   i18n/                config (locales), get-dictionary, types (Dictionary), dictionaries/*.json, LocaleProvider, LocaleLink
   content/shared.ts    data that is NOT translated: contact, clients, mockup layouts, display order
   app/[lang]/_showcase/<section>/  one folder per page section: <Section>Section.tsx + components/ (private folder, not a route)
   app/[lang]/_showcase/components/ pieces shared by the showcase's sections: Header, MobileMenu, ActiveSectionProvider, SectionHeader
   common/components/   pieces any app of the site could use: Brand (Logo, Semicolon), PrimaryButton, Carousel, MockupStage, Reveal, Highlighted, Tag, SurfaceTabs, ui/
-public/realisations/   device mockups (transparent PNGs with frame and shadow)
+public/realisations/   device mockups (transparent PNGs with frame and shadow); public/_optimized/ is generated, gitignored
 ```
+
+## Routing and deployment
+
+- French is served at the root, English under `/en`. The app routes both under `/[lang]`; in the export, `scripts/finalize-export.mjs` moves `out/fr*` to the root, and in development `next.config.ts` rewrites `/` to `/fr`. `/fr` and unpublished locales (`/co`) are 404s in production (no server to redirect).
+- Deployment: GitHub Actions builds and publishes to GitHub Pages on every push to `main` (`develop` and PRs are checked only). `SITE_URL` is set in the workflow.
 
 ## Internationalisation
 
@@ -58,10 +67,10 @@ public/realisations/   device mockups (transparent PNGs with frame and shadow)
 
 ## Conventions
 
-- Components are arrow functions in a `const` (`export const Header = (…) => {…};`); Next.js special files declare the `const` then `export default` it. Hooks, helpers and Next.js functions (`generateMetadata`, `proxy`) stay `function` declarations.
+- Components are arrow functions in a `const` (`export const Header = (…) => {…};`); Next.js special files declare the `const` then `export default` it. Hooks, helpers and Next.js functions (`generateMetadata`, route handlers' `GET`) stay `function` declarations.
 - Server components by default. Add `"use client"` only for state, effects or event handlers, and keep that component small (e.g. `ServicesShowcase`, `Carousel`, `Reveal`).
 - A section component composes; its parts go in the section's `components/` folder. A piece shared by the showcase's sections (tied to the one-page: its sections, its navigation) goes in `app/[lang]/_showcase/components`; a piece any app of the site could use (design-system building blocks: buttons, tags, tabs, carousel…) goes in `src/common/components`.
 - Brand-specific data (positions, ids, order) goes in `content/shared.ts`, not in components.
-- New mockups: add the PNG to `public/realisations/`, then place it with a `Mockup` (`left`/`top`/`size` in % of the stage) in `shared.ts`; `MockupStage` renders it.
+- New mockups: add the PNG to `public/realisations/` (the build makes the WebP sizes), then place it with a `Mockup` (`left`/`top`/`size` in % of the stage) in `shared.ts`; `MockupStage` renders it.
 - Accessibility is part of done: keyboard reachable, visible focus, `motion-reduce:` fallbacks on every animation, `inert` on off-screen content, decorative images with `alt=""` and a label on the composition.
 - Comments explain why or describe a non-obvious contract, in English. No commented-out code.

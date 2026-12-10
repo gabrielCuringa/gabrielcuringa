@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { League_Spartan } from "next/font/google";
 import { localePath, locales, ogImagePath, ogLocales } from "@/i18n/config";
 import { siteUrl } from "@/site-url";
-import { linkPreviewSize } from "./og-image/LinkPreview";
+import { linkPreviewSize } from "./og-image.png/LinkPreview";
 import { getDictionary, getLocale } from "@/i18n/get-dictionary";
 import { LocaleProvider } from "@/i18n/LocaleProvider";
 import "../globals.css";
@@ -12,6 +12,9 @@ const leagueSpartan = League_Spartan({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700", "900"],
 });
+
+/** Only the published locales exist: the static export has no server to render any other. */
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
