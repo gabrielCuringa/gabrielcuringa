@@ -1,6 +1,5 @@
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import { leagueSpartanFonts } from "@/assets/fonts/league-spartan";
 import { business } from "@/content/shared";
 import { hasLocale, locales } from "@/i18n/config";
 import { loadDictionary } from "@/i18n/get-dictionary";
@@ -18,13 +17,9 @@ export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
-const font = (weight: number) =>
-  readFile(join(process.cwd(), `src/assets/fonts/LeagueSpartan-${weight}.ttf`));
-
 export async function GET(_request: Request, { params }: RouteContext<"/[lang]/og-image.png">) {
   const { lang } = await params;
   const dict = await loadDictionary(hasLocale(lang) ? lang : "fr");
-  const [medium, bold] = await Promise.all([font(500), font(700)]);
 
   return new ImageResponse(
     (
@@ -36,10 +31,7 @@ export async function GET(_request: Request, { params }: RouteContext<"/[lang]/o
     ),
     {
       ...linkPreviewSize,
-      fonts: [
-        { name: "League Spartan", data: medium, weight: 500, style: "normal" },
-        { name: "League Spartan", data: bold, weight: 700, style: "normal" },
-      ],
+      fonts: await leagueSpartanFonts(),
     },
   );
 }

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { League_Spartan } from "next/font/google";
-import { localePath, locales, ogImagePath, ogLocales } from "@/i18n/config";
+import { localePath, locales, ogImagePath, ogLocales, withBasePath } from "@/i18n/config";
 import { siteUrl } from "@/site-url";
 import { linkPreviewSize } from "./og-image.png/LinkPreview";
 import { getDictionary, getLocale } from "@/i18n/get-dictionary";
@@ -28,6 +28,12 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(siteUrl),
     title: dict.meta.title,
     description: dict.meta.description,
+    // Written by app/icon.png and app/apple-icon.png at build time. Next keeps icon URLs as written
+    // (no metadataBase, no base path), so the base path is added here.
+    icons: {
+      icon: [{ url: withBasePath("/icon.png"), type: "image/png", sizes: "512x512" }],
+      apple: [{ url: withBasePath("/apple-icon.png"), sizes: "180x180" }],
+    },
     openGraph: {
       type: "website",
       siteName: "Gabriel Curinga",
