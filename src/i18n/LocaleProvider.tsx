@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, type ReactNode } from "react";
-import { localePath, type Locale } from "./config";
+import { localePath, withBasePath, type Locale } from "./config";
 
 const LocaleContext = createContext<Locale | null>(null);
 
@@ -17,13 +17,13 @@ export function useLocale(): Locale {
 }
 
 /**
- * Maps a site-relative href to the current locale's URL: "/" → the locale's home,
+ * Maps a site-relative href to the current locale's URL, under the base path: "/" → the locale's home,
  * "#contact" or "/#contact" → that anchor on it. Any other href is returned unchanged.
  */
 export function toLocaleHref(locale: Locale, href: string): string {
-  if (href === "/") return localePath(locale);
-  if (href.startsWith("#")) return localePath(locale, href);
-  if (href.startsWith("/#")) return localePath(locale, href.slice(1));
+  if (href === "/") return withBasePath(localePath(locale));
+  if (href.startsWith("#")) return withBasePath(localePath(locale, href));
+  if (href.startsWith("/#")) return withBasePath(localePath(locale, href.slice(1)));
   return href;
 }
 
