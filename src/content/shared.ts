@@ -14,6 +14,25 @@ export const contact = {
   linkedin: "https://www.linkedin.com/in/gabriel-curinga/",
   /** Shown in place of the full URL. */
   linkedinLabel: "linkedin.com/in/gabriel-curinga",
+  /** The workplace, shown in the contact panel and given to search engines (structured data). */
+  address: {
+    place: "AVVIà Tiers lieu – A VELA",
+    street: "Port de Toga",
+    postalCode: "20200",
+    city: "Bastia",
+    mapsUrl:
+      "https://www.google.com/maps/search/?api=1&query=AVVI%C3%A0%20A%20VELA%2C%20Port%20de%20Toga%2C%2020200%20Bastia",
+  },
+};
+
+/** Where the business is and works, for the structured data (schema.org names, not shown on the page). */
+export const business = {
+  name: "Gabriel Curinga",
+  region: "Corse",
+  country: "FR",
+  /** Its street address is `contact.address`. */
+  /** Corsica on site; France and beyond remotely. */
+  areaServed: ["Corse", "France"],
 };
 
 /**

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Gabriel Curinga · Ingegneru di prugrammi mobile & web",
-    "description": "Cuncezzione è sviluppu d’applicazioni mobile, siti è prugrammi prufessiunali fatti à misura, in Corsica è à distanza."
+    "title": "Sviluppatore in Corsica · Creazione d’applicazioni è di siti web · Gabriel Curinga",
+    "description": "Creazione d’applicazioni mobile, di siti web è di prugrammi prufessiunali fatti à misura, da un sviluppatore in Corsica. Aiacciu, Bastia, tutta l’isula è à distanza."
   },
   "nav": {
     "primary": "Navigazione principale",
@@ -406,7 +406,8 @@
   "contact": {
     "title": "Avete un prughjettu d’applicazione ?",
     "lead": "Femu un primu scambiu, senza impegnu.",
-    "footer": "© Gabriel Curinga · Ingegneru di prugrammi mobile & web"
+    "footer": "© Gabriel Curinga · Ingegneru di prugrammi mobile & web",
+    "newTab": "(s’apre in una nova tabella)"
   },
   "notFound": {
     "title": "Sta pagina ùn esiste micca.",
