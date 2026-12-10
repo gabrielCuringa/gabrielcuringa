@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { contact } from "@/content/shared";
 
 /** LinkedIn's mark, drawn in lucide's outline style: lucide no longer ships brand icons. */
@@ -32,19 +32,13 @@ export const ContactLinks = ({ newTabLabel }: { newTabLabel: string }) => {
         </a>
       </li>
       <li>
-        <a href={`tel:${contact.phoneHref}`} className={linkClass}>
-          <Phone className="size-5 text-on-dark-muted" aria-hidden />
-          {contact.phone}
-        </a>
-      </li>
-      <li>
         <a href={contact.linkedin} className={linkClass}>
           <LinkedinIcon className="size-5 text-on-dark-muted" />
           {contact.linkedinLabel}
         </a>
       </li>
       <li>
-        {/* Quieter than the three ways to reach out: where to meet, not how to write. */}
+        {/* Quieter than the ways to reach out: where to meet, not how to write. */}
         <a
           href={contact.address.mapsUrl}
           target="_blank"

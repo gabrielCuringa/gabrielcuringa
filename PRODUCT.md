@@ -17,7 +17,7 @@ Both evaluate a freelancer before a first call. They need to see what he does, h
 
 A one-page showcase site for Gabriel Curinga, an independent mobile and web software engineer working in Corsica and remotely. It presents his services, his method and his client work.
 
-**Success:** the visitor gets in touch by email or phone for a first conversation with no commitment. There is no booking tool or form yet.
+**Success:** the visitor gets in touch by email (or LinkedIn) for a first conversation with no commitment. There is no booking tool or form yet.
 
 ## Positioning
 
@@ -44,7 +44,7 @@ A one-page showcase site for Gabriel Curinga, an independent mobile and web soft
   - Corsican copy is pending review by a native speaker.
   - English and Corsican lag behind French until a translation pass.
 - **Implementation:** a single route under `[lang]` (Next.js App Router). All copy lives in the dictionaries; nothing is hard-coded in components.
-- **Contact:** email and phone only (in `src/content/shared.ts`).
+- **Contact:** email and LinkedIn, plus the workplace address; no phone number on the site (in `src/content/shared.ts`).
 - **Open decisions:**
   - the technology tags for each project (`stack` is still a TODO);
   - whether to add a booking tool later.

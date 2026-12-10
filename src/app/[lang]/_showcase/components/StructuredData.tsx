@@ -34,7 +34,6 @@ export const StructuredData = async ({
         url: pageUrl,
         image: `${siteUrl}${ogImagePath(locale)}`,
         email: contact.email,
-        telephone: contact.phoneHref,
         address: {
           "@type": "PostalAddress",
           streetAddress: `${contact.address.place}, ${contact.address.street}`,
