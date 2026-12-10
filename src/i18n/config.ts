@@ -26,8 +26,20 @@ export const localeNames: Record<Locale, string> = {
 export const hasLocale = (value: string): value is Locale =>
   (locales as readonly string[]).includes(value);
 
+/** Open Graph locale codes (language_TERRITORY), for link previews. */
+export const ogLocales: Record<Locale, string> = {
+  fr: "fr_FR",
+  en: "en_GB",
+  co: "co_FR",
+};
+
 /** Public URL for a locale: French lives at the root, the others under their prefix. */
 export function localePath(locale: Locale, hash = ""): string {
   const base = locale === defaultLocale ? "/" : `/${locale}`;
   return `${base}${hash}`;
+}
+
+/** The link preview served by `app/[lang]/og-image/route.tsx`, at its public URL (French without a prefix). */
+export function ogImagePath(locale: Locale): string {
+  return `${locale === defaultLocale ? "" : `/${locale}`}/og-image`;
 }

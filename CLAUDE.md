@@ -31,6 +31,8 @@ Before calling a change done, run the type check and lint. For visual changes, l
 ```
 src/
   app/[lang]/          layout, page, not-found: the only route, under the [lang] root param
+  app/[lang]/og-image/ link preview (Open Graph, X) drawn with next/og; fonts in src/assets/fonts
+  app/robots.ts, app/sitemap.ts   on `siteUrl` (src/site-url.ts, from the SITE_URL env var: see .env.example); JSON-LD is _showcase/components/StructuredData
   proxy.ts             French at the root (/), /fr → / redirect, /en prefixed, unpublished locales (/co) → French
   i18n/                config (locales), get-dictionary, types (Dictionary), dictionaries/*.json, LocaleProvider, LocaleLink
   content/shared.ts    data that is NOT translated: contact, clients, mockup layouts, display order

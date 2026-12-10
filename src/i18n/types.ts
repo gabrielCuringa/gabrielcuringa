@@ -135,6 +135,12 @@ export type Dictionary = {
     /** Group names; the technologies themselves are not translated. */
     items: Record<SkillGroupId, { title: string }>;
   };
-  contact: { title: string; lead: string; footer: string };
+  contact: {
+    title: string;
+    lead: string;
+    footer: string;
+    /** Read after the address link by screen readers: it opens Google Maps in a new tab. */
+    newTab: string;
+  };
   notFound: { title: string; back: string };
 };
