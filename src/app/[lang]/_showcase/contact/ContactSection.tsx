@@ -3,9 +3,17 @@ import { Reveal } from "@/common/components/Reveal";
 import type { Dictionary } from "@/i18n/types";
 import { ContactLinks } from "./components/ContactLinks";
 
-export const ContactSection = ({ contact }: { contact: Dictionary["contact"] }) => {
+export const ContactSection = ({
+  contact,
+}: {
+  contact: Dictionary["contact"];
+}) => {
   return (
-    <section id="contact" aria-labelledby="contact-title" className="screen-section flex flex-col">
+    <section
+      id="contact"
+      aria-labelledby="contact-title"
+      className="screen-section flex flex-col"
+    >
       <div className="flex flex-1 flex-col bg-surface-dark [--ring:var(--background)]">
         <Reveal className="mx-auto flex w-full max-w-7xl flex-1 flex-col px-5 pt-14 pb-8 md:px-8 md:pt-20">
           <div className="flex flex-1 flex-col justify-center gap-10 md:flex-row md:items-center md:justify-between">
@@ -23,7 +31,9 @@ export const ContactSection = ({ contact }: { contact: Dictionary["contact"] }) 
             </div>
             <ContactLinks newTabLabel={contact.newTab} />
           </div>
-          <p className="mt-14 border-t border-white/10 pt-6 text-sm text-on-dark-muted">{contact.footer}</p>
+          <p className="mt-14 border-t border-white/10 pt-6 text-sm text-on-dark-muted">
+            {contact.footer}
+          </p>
         </Reveal>
       </div>
     </section>
